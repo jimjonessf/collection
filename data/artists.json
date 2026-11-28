@@ -30023,23 +30023,6 @@
    }
   }
  },
- "The Cult": {
-  "name": "The Cult",
-  "wiki_url": null,
-  "summary": "An obscure American funk group of the 1970s whose only known album, The Mail Must Go Through, came out in 1976 on Starburst Records, a label apparently based in Las Vegas. The record became a sought-after collectible and was reissued in 2021.",
-  "studio_albums": [
-   {
-    "year": 1976,
-    "title": "The Mail Must Go Through"
-   }
-  ],
-  "bea": {
-   "id": 1192,
-   "r": {
-    "love": 1257
-   }
-  }
- },
  "Coldplay": {
   "name": "Coldplay",
   "wiki_url": "https://en.wikipedia.org/wiki/Coldplay",
@@ -50723,6 +50706,113 @@
     "monstermovie": 1304,
     "soonoverbabaluma": 5175,
     "flowmotion": 16482
+   }
+  }
+ },
+ "Book Of Love": {
+  "name": "Book Of Love",
+  "wiki_url": "https://en.wikipedia.org/wiki/Book_of_Love_(band)",
+  "summary": "American synth-pop band formed in New York City in 1983, led by singer Susan Ottaviano with keyboardists Ted Ottaviano, Lauren Roselli and Jade Lee. They first toured opening for Depeche Mode in 1985 and 1986, and are known for club hits like \"Boy\", \"I Touch Roses\" and \"Pretty Boys and Pretty Girls\".",
+  "studio_albums": [
+   {
+    "year": 1986,
+    "title": "Book of Love",
+    "sp": "55egvXrYk8zuETwYpwMt53"
+   },
+   {
+    "year": 1988,
+    "title": "Lullaby",
+    "sp": "61J6Ijn5yv8GEzWqpty6bL"
+   },
+   {
+    "year": 1991,
+    "title": "Candy Carol",
+    "sp": "5wKp2ZCDqPYfxMMod63cWk"
+   },
+   {
+    "year": 1993,
+    "title": "Lovebubble",
+    "sp": "7FbiYiqefKRyqChlZtPEeB"
+   }
+  ]
+ },
+ "The Cult (Las Vegas)": {
+  "name": "The Cult (Las Vegas)",
+  "wiki_url": null,
+  "summary": "An obscure Las Vegas funk group (not the English rock band The Cult) of the 1970s whose only known album, The Mail Must Go Through, came out in 1976 on Starburst Records, a label apparently based in Las Vegas. The record became a sought-after collectible and was reissued in 2021.",
+  "studio_albums": [
+   {
+    "year": 1976,
+    "title": "The Mail Must Go Through",
+    "sp": "4Ornr8s2zRQYD6edlYJzhv"
+   }
+  ]
+ },
+ "The Cult": {
+  "name": "The Cult",
+  "wiki_url": "https://en.wikipedia.org/wiki/The_Cult",
+  "summary": "English rock band formed in Bradford in 1983 by singer Ian Astbury and guitarist Billy Duffy. A post-punk and gothic rock band in the mid-1980s with \"She Sells Sanctuary\", they broke through in the US in the late 1980s as a hard rock band with \"Love Removal Machine\".",
+  "studio_albums": [
+   {
+    "year": 1984,
+    "title": "Dreamtime",
+    "sp": "2NxYFMNlkOK5jEjwX5tjNF"
+   },
+   {
+    "year": 1985,
+    "title": "Love",
+    "sp": "2hallpchkYldMa5lGGf1Ko"
+   },
+   {
+    "year": 1987,
+    "title": "Electric",
+    "sp": "40P0nhd8xLFpuWt6TmR4lB"
+   },
+   {
+    "year": 1989,
+    "title": "Sonic Temple",
+    "sp": "1mq4iXRVf8lo5kAkeMa9aV"
+   },
+   {
+    "year": 1991,
+    "title": "Ceremony",
+    "sp": "6ckEkG8qjoqfjK9O4iVwnT"
+   },
+   {
+    "year": 1994,
+    "title": "The Cult",
+    "sp": "6DWAI5BiZZKs50z6XrRNtj"
+   },
+   {
+    "year": 2001,
+    "title": "Beyond Good and Evil",
+    "sp": "1pYantsBzMCZvnTS0BlOIC"
+   },
+   {
+    "year": 2007,
+    "title": "Born into This",
+    "sp": "6gUZ6338XeXJpAcBhsnKEy"
+   },
+   {
+    "year": 2012,
+    "title": "Choice of Weapon",
+    "sp": "2njChX5TQFjKGZwp1jNGYn"
+   },
+   {
+    "year": 2016,
+    "title": "Hidden City",
+    "sp": "4dEF6WUfe0P9fMzKc2N5is"
+   },
+   {
+    "year": 2022,
+    "title": "Under the Midnight Sun",
+    "sp": "6yUltme6Sb7ErFkqJ1TgQh"
+   }
+  ],
+  "bea": {
+   "id": 1192,
+   "r": {
+    "love": 1257
    }
   }
  }
