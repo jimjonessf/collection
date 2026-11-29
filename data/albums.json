@@ -24985,11 +24985,11 @@
   "vinylColor": "",
   "medium": "Vinyl & CD",
   "cdNote": "CD listed in your My CDs playlist",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/14/8b/a7148bb0-e047-c071-86e1-c0ef502b28a2/17UMGIM90292.rgb.jpg/1400x1400bb.jpg",
+  "coverHi": "",
   "rpm": "33",
   "ct": [
-   "naked",
-   "faces"
+   "words",
+   "black_white"
   ],
   "cdAcquired": "1990-01-01",
   "cdAcqLabel": "1990 - 2005"
