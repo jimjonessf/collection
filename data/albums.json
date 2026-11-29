@@ -7436,8 +7436,11 @@
   "spAlbum": "1CLpXneJv4okGKLwp7LKh8",
   "vinylColor": "",
   "medium": "CD",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/c0/90/b4c090fc-d30a-bf31-d4c6-cfb57afd1ee6/mzi.ouikkoiy.jpg/1400x1400bb.jpg",
-  "acqLabel": "1990 - 2005"
+  "coverHi": "",
+  "acqLabel": "1990 - 2005",
+  "ct": [
+   "words"
+  ]
  },
  {
   "id": "ALB0033",
