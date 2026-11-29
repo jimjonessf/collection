@@ -9740,8 +9740,8 @@
    {
     "id": "ALB1262",
     "catno": "WB-2007",
-    "discogs": "",
-    "acquired": "2026-11-21",
+    "discogs": "https://www.discogs.com/release/38376567-Funkadelic-Maggot-Brain",
+    "acquired": "2026-11-29",
     "label": "Westbound Records",
     "edition": "Reissue",
     "reissue": 2026,
@@ -203875,17 +203875,22 @@
  {
   "id": "ALB1229",
   "artist": "Amyl & The Sniffers",
-  "title": "Truth Or Consequence (Live From El Coyote)",
+  "title": "Truth Or Consequence Live Album",
   "year": 2026,
-  "label": "Not On Label",
-  "catno": "none",
+  "label": "Rough Trade",
+  "catno": "RT0618LP",
   "edition": "Original",
   "reissue": "",
-  "type": "",
-  "personnel": [],
+  "type": "Live Album",
+  "personnel": [
+   "Amy Taylor – vocals",
+   "Declan Mehrtens – guitar, keyboards, vocals",
+   "Gus Romer – bass, vocals",
+   "Bryce Wilson – drums, vocals"
+  ],
   "discs": "",
-  "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/38402973-Amyl-and-The-Sniffers-Truth-Or-Consequence-Live-From-El-Coyote",
+  "acquired": "2026-11-29",
+  "discogs": "https://www.discogs.com/release/38333778-Amyl-The-Sniffers-Truth-Or-Consequence-Live-Album",
   "genres": [
    "Rock",
    "Folk, World, & Country"
@@ -203898,98 +203903,98 @@
   "cover": "covers/ALB1229.jpg",
   "tracks": [
    {
-    "p": "1",
+    "p": "A1",
     "t": "Big Dreams",
     "d": "3:01",
     "sp": "5yEI9qEX0TJcPkJOVVNTvF",
     "src": "Discogs"
    },
    {
-    "p": "2",
+    "p": "A2",
     "t": "Hertz",
     "d": "2:57",
     "sp": "7rpbF38QGW2HFewRiRg9BA",
     "src": "Discogs"
    },
    {
-    "p": "3",
+    "p": "A3",
     "t": "Bailing On Me",
     "d": "2:30",
     "sp": "67eC59SlPgniu0KJb7KzPp",
     "src": "Discogs"
    },
    {
-    "p": "4",
+    "p": "A4",
     "t": "Jerkin'",
     "d": "2:45",
     "sp": "67wp7UN3snnvVsCKVt0oHg",
     "src": "Discogs"
    },
    {
-    "p": "5",
+    "p": "A5",
     "t": "Fella",
     "d": "2:42",
     "sp": "39nwTGKX1b1DXHuLDsLDzn",
     "src": "Discogs"
    },
    {
-    "p": "6",
+    "p": "A6",
     "t": "Chewing Gum",
     "d": "3:52",
     "sp": "5wn9lYbD54JqAnly1aa88H",
     "src": "Discogs"
    },
    {
-    "p": "7",
+    "p": "A7",
     "t": "Facts",
     "d": "3:17",
     "sp": "32hWaN9p1Wx6nqBh5rrPM0",
     "src": "Discogs"
    },
    {
-    "p": "8",
+    "p": "B8",
     "t": "Caltex Cowgirl",
     "d": "3:37",
     "sp": "0mEjpvaQtISrYHoPzWDPLg",
     "src": "Discogs"
    },
    {
-    "p": "9",
+    "p": "B9",
     "t": "Snakes",
     "d": "2:33",
     "sp": "6Fx2PhHGG8WhLpJAXXh28U",
     "src": "Discogs"
    },
    {
-    "p": "10",
-    "t": "Me And The Girls (Are Drunk At The Pig Farm)",
+    "p": "B10",
+    "t": "Me & The Girls (Are Drunk At The Pigfarm)",
     "d": "2:13",
     "sp": "6EaedvdroFuvelLIuRwdfD",
     "src": "Discogs"
    },
    {
-    "p": "11",
+    "p": "B11",
     "t": "Little Bit Punk, Little Bit Country",
     "d": "2:41",
     "sp": "13sY6bCLjSyGvpEBTbrNpM",
     "src": "Discogs"
    },
    {
-    "p": "12",
-    "t": "Lights On The Hill",
+    "p": "B12",
+    "t": "Lights On The Hill (Slim Dusty Cover)",
     "d": "3:20",
     "sp": "6ezjJoSGYjbLWFZ2T57RNn",
     "src": "Discogs"
    },
    {
-    "p": "13",
+    "p": "B13",
     "t": "Bag Of Cocaine",
     "d": "2:59",
     "sp": "7bWGJj1sxHzz1zTFA4JpDF",
     "src": "Discogs"
    }
   ],
-  "released": "",
+  "released": "2026-09-04",
   "wiki": "",
   "about": "",
   "artistKey": "Amyl & The Sniffers",
@@ -204002,18 +204007,22 @@
   "artist": "Kings Of Leon",
   "title": "Only By The Night",
   "year": 2008,
-  "label": "The Control Group",
-  "catno": "CGO 053",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "label": "RCA",
+  "catno": "888751118911",
+  "edition": "Reissue",
+  "reissue": 2015,
+  "type": "4th Studio Album",
   "personnel": [
+   "Caleb Followill – vocals, guitar",
+   "Matthew Followill – guitar, vocals, keyboards",
+   "Jared Followill – bass, vocals",
+   "Nathan Followill – drums, vocals",
    "Angelo Petraglia – producer",
    "Jacquire King – producer"
   ],
-  "discs": "",
-  "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/1566490-Kings-Of-Leon-Only-By-The-Night",
+  "discs": "2LP",
+  "acquired": "2026-11-29",
+  "discogs": "https://www.discogs.com/release/7414473-Kings-Of-Leon-Only-By-The-Night",
   "genres": [
    "Rock",
    "Blues",
@@ -204023,7 +204032,7 @@
    "Southern Rock",
    "Indie Rock"
   ],
-  "notes": "",
+  "notes": "2015 reissue: 180 gram 2LP, gatefold.",
   "cover": "covers/ALB1230.jpg",
   "tracks": [
    {
@@ -204106,7 +204115,7 @@
    {
     "p": "D3",
     "t": "Frontier City",
-    "d": "",
+    "d": "3:39",
     "sp": "",
     "src": "not found"
    }
@@ -204129,32 +204138,34 @@
   "artist": "Foreigner",
   "title": "4",
   "year": 1981,
-  "label": "Atlantic",
-  "catno": "SD 16999",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "label": "Mobile Fidelity Sound Lab",
+  "catno": "MFSL 1-343",
+  "edition": "Reissue",
+  "reissue": 2013,
+  "type": "4th Studio Album",
   "personnel": [
-   "Mick Jones – lead guitar, keyboards, backing vocals, producer",
-   "Robert John \"Mutt\" Lange – producer",
+   "Lou Gramm – lead vocals, percussion",
+   "Mick Jones – guitars, keyboards, vocals, producer",
+   "Rick Wills – bass, vocals",
+   "Dennis Elliott – drums, vocals",
+   "Robert John \"Mutt\" Lange – producer, backing vocals",
    "Ian Lloyd – backing vocals",
    "Mark Rivera – backing vocals",
-   "\"Mutt\" Lange – backing vocals",
-   "Rick Wills – bass guitar, backing vocals",
-   "Dennis Elliott – drums, backing vocals",
-   "Lou Gramm – lead vocals, percussion",
    "Tom Dolby – synthesizer"
   ],
   "discs": "",
-  "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/5945027-Foreigner-4",
+  "acquired": "2026-11-29",
+  "discogs": "https://www.discogs.com/release/4701423-Foreigner-4",
   "genres": [
    "Rock"
   ],
   "styles": [
-   "Pop Rock"
+   "Pop Rock",
+   "Classic Rock",
+   "Hard Rock",
+   "AOR"
   ],
-  "notes": "",
+  "notes": "Mobile Fidelity Original Master Recording: numbered limited edition, remastered, gatefold.",
   "cover": "covers/ALB1231.jpg",
   "tracks": [
    {
@@ -204188,7 +204199,7 @@
    {
     "p": "A5",
     "t": "Luanne",
-    "d": "3:11",
+    "d": "3:25",
     "sp": "0t7szxjCNe2CCnlmIihHwS",
     "src": "Discogs"
    },
@@ -204247,21 +204258,21 @@
   "title": "Get Lucky",
   "year": 1981,
   "label": "Columbia",
-  "catno": "FC 37638",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "catno": "19439882381",
+  "edition": "Reissue",
+  "reissue": 2021,
+  "type": "2nd Studio Album",
   "personnel": [
-   "Paul Dean – guitar, vocals, producer",
-   "Bruce Fairbairn – producer",
    "Mike Reno – lead vocals",
+   "Paul Dean – guitar, vocals, producer",
+   "Doug Johnson – keyboards",
    "Scott Smith – bass",
-   "Matthew Frenette – drums",
-   "Doug Johnson – keyboards"
+   "Matt Frenette – drums",
+   "Bruce Fairbairn – producer"
   ],
   "discs": "",
-  "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/21605086-Loverboy-Get-Lucky",
+  "acquired": "2026-11-29",
+  "discogs": "https://www.discogs.com/release/20222644-Loverboy-Get-Lucky",
   "genres": [
    "Rock"
   ],
@@ -204270,13 +204281,13 @@
    "Pop Rock",
    "Arena Rock"
   ],
-  "notes": "",
+  "notes": "2021 black vinyl reissue (40th anniversary).",
   "cover": "covers/ALB1232.jpg",
   "tracks": [
    {
     "p": "A1",
     "t": "Working For The Weekend",
-    "d": "3:40",
+    "d": "3:39",
     "sp": "6pY88I8vkB0sY3Za4LuTYE",
     "src": "Discogs"
    },
@@ -204332,7 +204343,7 @@
    {
     "p": "B4",
     "t": "Take Me To The Top",
-    "d": "6:11",
+    "d": "6:10",
     "sp": "39d8ngyB0aaHVShUJgmCae",
     "src": "Discogs"
    }
@@ -204690,24 +204701,28 @@
   "year": 1980,
   "label": "4AD",
   "catno": "CAD 2901",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "edition": "Reissue",
+  "reissue": 2013,
+  "type": "Debut Studio Album",
   "personnel": [
+   "Peter Murphy – vocals",
+   "Daniel Ash – guitar, saxophone",
+   "David J – bass",
+   "Kevin Haskins – drums",
    "Bauhaus – producer"
   ],
   "discs": "",
-  "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/16005957-Bauhaus-In-The-Flat-Field",
+  "acquired": "2026-11-29",
+  "discogs": "https://www.discogs.com/release/4335433-Bauhaus-In-The-Flat-Field",
   "genres": [
    "Rock"
   ],
   "styles": [
-   "Post-Punk",
    "New Wave",
-   "Goth Rock"
+   "Goth Rock",
+   "Post-Punk"
   ],
-  "notes": "",
+  "notes": "2013 remastered US reissue.",
   "cover": "covers/ALB1236.jpg",
   "tracks": [
    {
