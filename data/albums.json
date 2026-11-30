@@ -215651,5 +215651,124 @@
    "faces",
    "black_white"
   ]
+ },
+ {
+  "id": "CD0450",
+  "artist": "Belle And Sebastian",
+  "title": "If You're Feeling Sinister",
+  "year": 1996,
+  "label": "Matador",
+  "catno": "OLE 296-2",
+  "edition": "CD",
+  "reissue": "",
+  "type": "2nd Studio Album",
+  "discs": "",
+  "acquired": "2026-11-30",
+  "discogs": "https://www.discogs.com/release/3078061-Belle-And-Sebastian-If-Youre-Feeling-Sinister",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Indie Pop",
+   "Indie Rock",
+   "Chamber Pop"
+  ],
+  "notes": "1998 US CD reissue (Matador, manufactured by Capitol).",
+  "cover": "covers/CD0450.jpg",
+  "released": "1996-11-18",
+  "wiki": "https://en.wikipedia.org/wiki/If_You%27re_Feeling_Sinister",
+  "about": "Belle and Sebastian's second album, recorded at CaVa Studios in Glasgow and produced by Tony Doogan. It came out on Jeepster in the UK in November 1996 and on Matador in the US in 1997, and is often named among the best albums of the 1990s (No. 14 on Pitchfork's Top 100 Albums of the 1990s).",
+  "personnel": [
+   "Tony Doogan – producer",
+   "Stuart Murdoch – lead vocals, guitar, piano",
+   "Stevie Jackson – guitar, vocals, harmonica",
+   "Isobel Campbell – cello, vocals, percussion, recorder",
+   "Stuart David – bass",
+   "Chris Geddes – keyboards, piano",
+   "Richard Colburn – drums",
+   "Sarah Martin – violin, recorder, percussion",
+   "Mick Cooke – trumpet (1, 6, 10)"
+  ],
+  "artistKey": "Belle And Sebastian",
+  "spAlbum": "3e9VtbXnl6tqrFKrnNyxaI",
+  "vinylColor": "",
+  "medium": "CD",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "The Stars Of Track And Field",
+    "d": "4:48",
+    "sp": "6q28LN1KJpsYqG5jNFy6rX",
+    "src": "Discogs"
+   },
+   {
+    "p": "2",
+    "t": "Seeing Other People",
+    "d": "3:48",
+    "sp": "3XKpwWlhg8sDQrtKqryE74",
+    "src": "Discogs"
+   },
+   {
+    "p": "3",
+    "t": "Me And The Major",
+    "d": "3:51",
+    "sp": "6LgLdukvV66FrzqPfgRngV",
+    "src": "Discogs"
+   },
+   {
+    "p": "4",
+    "t": "Like Dylan In The Movies",
+    "d": "4:14",
+    "sp": "2AXuXJT9Rg6SxlGh2lIGsP",
+    "src": "Discogs"
+   },
+   {
+    "p": "5",
+    "t": "The Fox In The Snow",
+    "d": "4:11",
+    "sp": "5isoPm20BjbeDOm2iZbT2P",
+    "src": "Discogs"
+   },
+   {
+    "p": "6",
+    "t": "Get Me Away From Here, I'm Dying",
+    "d": "3:25",
+    "sp": "0T3j1KHC2U00Gw4gaLQBh9",
+    "src": "Discogs"
+   },
+   {
+    "p": "7",
+    "t": "If You're Feeling Sinister",
+    "d": "5:21",
+    "sp": "4UMNkcouzvSn4Bm3YAxQEb",
+    "src": "Discogs"
+   },
+   {
+    "p": "8",
+    "t": "Mayfly",
+    "d": "3:42",
+    "sp": "1ov6Nnp8ej8aHI6lss1ZEn",
+    "src": "Discogs"
+   },
+   {
+    "p": "9",
+    "t": "The Boy Done Wrong Again",
+    "d": "4:17",
+    "sp": "7wAqT6YLsw5tXLNS0NLaLQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "10",
+    "t": "Judy And The Dream Of Horses",
+    "d": "3:40",
+    "sp": "2fYbwzIKDvNt6DVaMTXFCD",
+    "src": "Discogs"
+   }
+  ],
+  "ct": [
+   "words",
+   "faces",
+   "red"
+  ]
  }
 ]

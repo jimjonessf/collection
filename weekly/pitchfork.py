@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "weekly", "pitchfork.json")
 UA = "TheCollection/1.0 (personal record collection site; https://mrjonessf.com/music)"
 RETRY_DAYS = 30
+OLD_RETRY_DAYS = 180       # Discography albums older than 12 years without a review: checked again only twice a year
 MAX_MINUTES = 50          # stop in time to save; the next run carries on
 TODAY = dt.date.today()
 START = time.time()
@@ -217,7 +218,9 @@ YEAR = {}   # New Releases album -> its release year
 
 
 def nr_targets(albums):
-    """(artist, title, key) of the New Releases albums (last 12 years) not in the collection, newest first."""
+    """(artist, title, key) of the albums not in the collection that the site lists: New Releases and every Discography row.
+    Order: the last 12 years first (newest first), then 1995-2014, then older albums (Nov 30, 2026: Discography rows of every
+    year, not just the last 12, so older albums get their Pitchfork reviews too, such as Sunday Reviews and reissue reviews)."""
     artists = json.load(open(os.path.join(ROOT, "data", "artists.json")))
     try:
         newrel = json.load(open(os.path.join(ROOT, "weekly", "new_releases.json")))
@@ -229,14 +232,15 @@ def nr_targets(albums):
     rows = []
     for k, art in artists.items():
         for s in art.get("studio_albums") or []:
-            if int(s.get("year") or 0) >= first and s.get("type") not in ("EP", "Compilation", "Remixes"):
+            if int(s.get("year") or 0) and s.get("type") not in ("EP", "Compilation", "Remixes"):
                 rows.append((int(s["year"]), name(k), s["title"]))
     for k, lst in (newrel.get("albums") or {}).items():
         for r in lst:
             if int(r.get("year") or 0) >= first and not r.get("archival") and (not r.get("live") or (r.get("vinyl") and not CONCERT.search(r["title"]))):
                 rows.append((int(r["year"]), name(k), r["title"]))
     out, seen = [], set()
-    for y, artist, title in sorted(rows, reverse=True):
+    era = lambda y: 0 if y >= first else (1 if y >= 1995 else 2)
+    for y, artist, title in sorted(rows, key=lambda r: (era(r[0]), -r[0], r[1], r[2])):
         k = key(artist) + "|" + key(title)
         if k not in seen and (key(artist), key(title)) not in owned and "various" not in artist.lower():
             seen.add(k); out.append((artist, title, k)); YEAR[k] = y
@@ -315,8 +319,11 @@ def main():
     early = lambda k, h: h.get("y") and YEAR.get(k) and int(h["y"]) < YEAR[k] - 1
     for k in [k for k, v in nr.items() if early(k, v)]:
         del nr[k]
-    todo_nr = [t for t in targets if t[2] not in nr and nr_tried.get(t[2], "") <= old]
-    print(f"New Releases: {len(nr)} reviews already found, {len(todo_nr)} to look up.")
+    # albums from the last 12 years are looked at again after RETRY_DAYS; older ones (rarely newly reviewed) after OLD_RETRY_DAYS
+    old_long = (TODAY - dt.timedelta(days=OLD_RETRY_DAYS)).isoformat()
+    recent = TODAY.year - 11
+    todo_nr = [t for t in targets if t[2] not in nr and nr_tried.get(t[2], "") <= (old if YEAR.get(t[2], 0) >= recent else old_long)]
+    print(f"New Releases and Discography: {len(nr)} reviews already found, {len(todo_nr)} to look up.")
     n_nr = 0
     for i, (artist, title, k) in enumerate(todo_nr, 1):
         hit = None
