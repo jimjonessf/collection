@@ -130,23 +130,16 @@ def albums_of(mbid):
             return out
 
 
-def vinyl_albums(mbid):
-    """The albums (MusicBrainz release groups) by this artist that have an official vinyl release. None if MusicBrainz didn't answer."""
-    vinyl, offset = set(), 0
-    while True:
-        d = mb("release", {"artist": mbid, "type": "album", "status": "official", "inc": "release-groups+media", "limit": 100, "offset": offset})
-        if not d:
-            return None if offset == 0 else vinyl
-        rels = d.get("releases", [])
-        for r in rels:
-            g = r.get("release-group") or {}
-            if g.get("id") and any("vinyl" in (m.get("format") or "").lower() for m in r.get("media") or []):
-                vinyl.add(g["id"])
-        offset += len(rels)
-        if not rels or offset >= d.get("release-count", 0):
-            return vinyl
+def on_vinyl(rg):
+    """Has this album (a MusicBrainz release group) come out on vinyl? One small look-up per album (Nov 30, 2026: the old way read
+    every release by the artist, which took so long for big catalogs that a run only got through 30 artists). None if no answer."""
+    d = mb("release", {"release-group": rg, "status": "official", "inc": "media", "limit": 100})
+    if not d:
+        return None
+    return any("vinyl" in (m.get("format") or "").lower() for r in d.get("releases") or [] for m in r.get("media") or [])
 
 
+VINYL_RECHECK_DAYS = 60     # a live album found not on vinyl is looked up again after this many days
 JOB_START = time.time()     # GitHub stops the whole job at 2 hours: everything below keeps well inside that
 
 
@@ -273,6 +266,8 @@ def main():
                         a["sp_tried"] = TODAY.isoformat()
             elif prev and prev.get("sp_tried"):
                 a["sp_tried"] = prev["sp_tried"]
+            if prev and prev.get("vchk"):
+                a["vchk"] = prev["vchk"]   # when it was last found not on vinyl
         if got:
             albums[key] = sorted(got, key=lambda a: a["date"])
             for a in got:
@@ -280,19 +275,19 @@ def main():
                     a["archival"] = True
         else:
             albums.pop(key, None)
-        # live albums count only once they're out on vinyl: one look through the artist's releases, only when a recent
-        # live album isn't known to be on vinyl yet (this used to come with the reissue check)
-        if any(a.get("live") and not a.get("vinyl") and not a.get("archival") for a in albums.get(key, [])) and time.time() - JOB_START < 90 * 60:
-            on_vinyl = vinyl_albums(info["mbid"])
-            if on_vinyl is not None:
-                for a in albums.get(key, []):
-                    if a["mb"] in on_vinyl:
-                        a["vinyl"] = True
-                    elif a.get("live") and not a.get("archival"):
-                        a["archival"] = True          # live albums count only when they come out on vinyl
-                for a in albums.get(key, []):
-                    if a.get("live") and CONCERT.search(a["title"]):
-                        a["archival"] = True
+        # live albums count only once they're out on vinyl: each live album not known to be on vinyl is looked up on its own,
+        # and one found not on vinyl is looked at again after VINYL_RECHECK_DAYS; concert recordings by their titles don't count
+        for a in albums.get(key, []):
+            if a.get("live") and CONCERT.search(a["title"]):
+                a["archival"] = True
+        again = (TODAY - dt.timedelta(days=VINYL_RECHECK_DAYS)).isoformat()
+        for a in albums.get(key, []):
+            if a.get("live") and not a.get("vinyl") and not a.get("archival") and a.get("vchk", "") <= again and time.time() - JOB_START < 95 * 60:
+                v = on_vinyl(a["mb"])
+                if v:
+                    a["vinyl"] = True; a.pop("vchk", None)
+                elif v is False:
+                    a["vchk"] = TODAY.isoformat()
         info["chk"] = TODAY.isoformat()
         report["live"] += [(key, a) for a in new_live if a.get("vinyl") and not a.get("archival")]
         if i % 50 == 0:
