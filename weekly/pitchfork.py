@@ -5,7 +5,8 @@ For every album it finds Pitchfork's review (any version of the album: the origi
 Sunday Review; any review Pitchfork wrote of the album is kept and shown with that album), with its score and the year it was published, and saves them to weekly/pitchfork.json. The album
 page shows an orange PITCHFORK button that links to the review.
 
-Where it looks:
+Where it looks (Dec 2, 2026: the artist pages first):
+  0. the artist's Pitchfork page, which lists every review Pitchfork has of the artist (older and reissue reviews too), then
   1. the album's Wikipedia article (its ratings box usually cites Pitchfork's review), then
   2. Pitchfork's usual review address (pitchfork.com/reviews/albums/artist-title/), checked against the page.
 The score and date are read from the review page itself; if Pitchfork can't be reached, Wikipedia's score is used.
@@ -261,6 +262,200 @@ def review_names(k, url):
     return EDITION_SQ.sub("", rest) == ""   # a self-titled album: nothing but edition words left
 
 
+# ------------------------------------------------------------------ Pitchfork artist pages (Dec 2, 2026)
+# Every review Pitchfork has of an artist is listed on its artist page (pitchfork.com/artists/3512-radiohead/?page=2 ...).
+# Reading those lists finds reviews that Wikipedia and the usual address miss: older reviews (pitchfork.com/reviews/albums/
+# 6656-kid-a/), Wikipedia articles that cite Pitchfork's old pitchforkmedia.com address, and reissue reviews
+# ("Kid A: Special Collectors Edition" goes with Kid A). Artist pages and reviews already read are remembered.
+ART_MINUTES = 38          # time for the artist pages each run; the rest of the hour goes to the album-by-album lookups below
+ART_RECHECK_DAYS = 28     # an artist's review list is read again after this many days (new reviews)
+ART_MISSING_DAYS = 120    # an artist Pitchfork has no page for is looked for again after this many days
+EDITION_WORDS = {"special", "collector", "collectors", "collector's", "edition", "deluxe", "expanded", "remaster", "remastered",
+                 "anniversary", "reissue", "super", "box", "set", "boxset", "legacy", "cd", "disc", "lp", "vinyl", "version",
+                 "bonus", "tracks", "year", "years", "the", "and", "&", "of", "re-issue", "mono", "stereo", "collector’s"}
+
+
+TAIL_WORDS = {"special", "collector", "collectors", "collector's", "collector’s", "edition", "deluxe", "expanded", "remaster",
+              "remastered", "reissue", "anniversary", "legacy", "super"}
+
+
+def unjs(s):
+    """A JSON string from the page's data (with its escapes) as plain text."""
+    try:
+        s = json.loads('"' + s + '"')
+    except Exception:
+        pass
+    return html_unescape(s).replace("*", "").strip()
+
+
+def html_unescape(s):
+    import html
+    return html.unescape(s)
+
+
+def edition_only(s):
+    w = re.findall(r"[a-z0-9'&]+", s.lower())
+    return bool(w) and all(x in EDITION_WORDS or re.fullmatch(r"\d+(st|nd|rd|th)?", x) for x in w)
+
+
+def hed_names(hed):
+    """The album names a review is about, from its headline: [(name key, exact)]. "Kid A: Special Collectors Edition"
+    -> kida (not exact), "In Rainbows [CD 2]" -> inrainbows (not exact); "Hail to the Thief (Live Recordings 2003-2009)" stays
+    a different album. A headline with " / " reviews several albums."""
+    out = []
+    for part in [p.strip() for p in hed.split(" / ") if p.strip()]:
+        out.append((key(part), True))
+        base = part
+        for _ in range(3):
+            m = re.match(r"^(.*?)\s*[\(\[]([^\)\]]*)[\)\]]\s*$", base) or re.match(r"^(.*?)\s*:\s*(.+)$", base)
+            if not m or not edition_only(m.group(2)):
+                break
+            base = m.group(1)
+        w = base.split()
+        while len(w) > 1 and w[-1].lower().strip("()[]") in TAIL_WORDS:   # "Kid A Special Collectors Edition"
+            w.pop()
+        base = " ".join(w)
+        if key(base) != key(part):
+            out.append((key(base), False))
+    return out
+
+
+def pf_artist_page(artist):
+    """Pitchfork's page for this artist (/artists/3512-radiohead/) from Pitchfork's search, or ''."""
+    st, body, _ = get("https://pitchfork.com/search/?" + urllib.parse.urlencode({"query": artist}))
+    if st != 200:
+        return None
+    want = {slug(artist), slug(re.sub(r"^the\s+", "", artist, flags=re.I))}
+    for m in re.finditer(r"/artists/(\d+)-([a-z0-9\-]+)/", body.replace("\\u002F", "/")):
+        if m.group(2) in want:
+            return f"/artists/{m.group(1)}-{m.group(2)}/"
+    return ""
+
+
+LIST_ITEM = re.compile(r'"source":\{"hed":"((?:[^"\\]|\\.)*)"[\s\S]{0,700}?"subHed":\{"name":"((?:[^"\\]|\\.)*)","url":"/?(reviews/albums/[^"]+)"')
+
+
+def pf_artist_reviews(page):
+    """[(review url, headline, artist named)] from every page of the artist's Pitchfork list, or None if it can't be read."""
+    out, seen = [], set()
+    for n in range(1, 40):
+        st, body, _ = get("https://pitchfork.com" + page + (f"?page={n}" if n > 1 else ""))
+        if st != 200:
+            return out if n > 1 else None
+        body = body.replace("\\u002F", "/")
+        new = 0
+        for m in LIST_ITEM.finditer(body):
+            u = "https://pitchfork.com/" + m.group(3).rstrip("/") + "/"
+            if u not in seen:
+                seen.add(u); new += 1
+                out.append([u, unjs(m.group(1)), unjs(m.group(2))])
+        if not new:
+            break
+        time.sleep(0.4)
+    return out
+
+
+def pf_review_scores(url):
+    """{"a": [[album headline, score], ...], "y": year published} from a review page, or None."""
+    st, body, _ = get(url)
+    if st != 200 or not body:
+        return None
+    body = body.replace("\\u002F", "/")
+    albums = []
+    for chunk in body.split('"albumId":')[1:]:   # one chunk per album the review covers; its score is in its own chunk
+        h = re.match(r'"[^"]*","dangerousHed":"((?:[^"\\]|\\.)*)"', chunk)
+        sc = re.search(r'"musicRating":\{[^}]*?"score":([\d.]+)', chunk[:3000])
+        if h and sc and real_score(sc.group(1)):
+            a = [unjs(h.group(1)), float(sc.group(1))]
+            if a not in albums:
+                albums.append(a)
+    if not albums:   # an older page layout: the review's one rating
+        r = read_review(url)
+        if not r or r[0] is None:
+            return None
+        hed = re.sub(r"\s*(album review|\| pitchfork).*$", "", r[2] or "", flags=re.I)
+        hed = hed.split(":", 1)[1] if ":" in hed else hed
+        albums = [[html_unescape(hed).strip(), float(r[0])]]
+        year = r[1]
+    else:
+        m = re.search(r'"datePublished":"(\d{4})', body) or re.search(r'"pubDate":"(\d{4})', body)
+        year = int(m.group(1)) if m else None
+    return {"a": albums, "y": year}
+
+
+def artist_index(data, albums, targets):
+    """Find reviews on the artists' Pitchfork pages for the albums in the collection (found) and the Discography and New
+    Releases albums (nr) that don't have one yet."""
+    t0 = time.time()
+    found, nr = data["found"], data["nr"]
+    pfa, pfr = data.setdefault("pfa", {}), data.setdefault("pfr", {})
+    # what each artist needs: album name key -> where a review goes
+    want = {}
+    for a in albums:
+        if "various" in (a.get("artist") or "").lower():
+            continue
+        ak = key(a.get("artist"))
+        t = re.sub(r"\s*[\(\[].*?[\)\]]", "", a.get("title", ""))
+        want.setdefault(ak, {"name": a.get("artist"), "n": 0, "t": {}})
+        want[ak]["n"] += 1
+        if a["id"] not in found:
+            want[ak]["t"].setdefault(key(t), []).append(("found", a["id"]))
+            want[ak]["t"].setdefault(key(a.get("title", "")), []).append(("found", a["id"]))
+    for artist, title, k in targets:
+        if k in nr:
+            continue
+        ak = key(artist)
+        want.setdefault(ak, {"name": artist, "n": 0, "t": {}})
+        want[ak]["t"].setdefault(key(re.sub(r"\s*[\(\[].*?[\)\]]", "", title)), []).append(("nr", k))
+    todo = [ak for ak in sorted(want, key=lambda k: -want[k]["n"]) if want[ak]["t"]]
+    recheck = (TODAY - dt.timedelta(days=ART_RECHECK_DAYS)).isoformat()
+    remiss = (TODAY - dt.timedelta(days=ART_MISSING_DAYS)).isoformat()
+    n_art = n_rev = n_hit = 0
+    for ak in todo:
+        if time.time() - t0 > ART_MINUTES * 60 or time.time() - START > MAX_MINUTES * 60:
+            print("Artist pages: out of time for this run; the next run carries on."); break
+        info = pfa.get(ak) or {}
+        fresh = info.get("d", "") > (recheck if info.get("p") else remiss)
+        if not fresh:
+            page = pf_artist_page(want[ak]["name"]) if not info.get("p") else info["p"]
+            time.sleep(0.4)
+            if page is None:
+                continue   # Pitchfork didn't answer: try next run
+            rv = pf_artist_reviews(page) if page else []
+            if rv is None:
+                continue
+            info = {"p": page, "d": TODAY.isoformat(), "rv": rv}
+            pfa[ak] = info; n_art += 1
+        for u, hed, who in info.get("rv") or []:
+            if key(who) != ak and ak not in key(who):   # a review on the page by someone else (a collaboration's other artist)
+                continue
+            names = hed_names(hed)
+            if not any(nk in want[ak]["t"] for nk, _ in names):
+                continue
+            if u not in pfr:
+                got = pf_review_scores(u)
+                time.sleep(0.4)
+                if not got:
+                    continue
+                pfr[u] = got; n_rev += 1
+            rev = pfr[u]
+            for album_hed, score in rev["a"]:
+                for nk, exact in hed_names(album_hed):
+                    for where, ident in want[ak]["t"].get(nk, []):
+                        box = found if where == "found" else nr
+                        old = box.get(ident)
+                        # an exact review of the album beats an edition's; among equals the original (earliest) review
+                        better = old is None or (old.get("_x") is False and exact) or (old.get("_x") == exact and old.get("_ai") and (rev.get("y") or 9999) < (old.get("y") or 9999))
+                        if better:
+                            box[ident] = {"u": u, "s": score, "y": rev.get("y"), "_x": exact, "_ai": 1}
+                            if old is None:
+                                n_hit += 1
+    for box in (found, nr):   # keep only what the site uses
+        for v in box.values():
+            v.pop("_x", None); v.pop("_ai", None)
+    print(f"Artist pages: {n_art} read, {n_rev} reviews read, {n_hit} reviews added to albums.")
+
+
 def main():
     albums = json.load(open(os.path.join(ROOT, "data", "albums.json")))
     try:
@@ -276,6 +471,8 @@ def main():
         data["check"] = 2
     for k in [k for k, v in found.items() if not real_score(v.get("s"))]:   # a wrong number was read as the score (first run): look again
         del found[k]; tried.pop(k, None)
+    data.setdefault("nr", {})
+    artist_index(data, albums, nr_targets(albums))   # Pitchfork's artist pages first: they find most reviews in the fewest requests
     old = (TODAY - dt.timedelta(days=RETRY_DAYS)).isoformat()
     rv_tried = data.setdefault("rv_tried", {})   # albums already checked at the usual reissue-review addresses
     todo = [a for a in albums if a["id"] not in found and tried.get(a["id"], "") <= old]
