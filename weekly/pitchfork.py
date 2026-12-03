@@ -272,7 +272,8 @@ ART_RECHECK_DAYS = 28     # an artist's review list is read again after this man
 ART_MISSING_DAYS = 120    # an artist Pitchfork has no page for is looked for again after this many days
 EDITION_WORDS = {"special", "collector", "collectors", "collector's", "edition", "deluxe", "expanded", "remaster", "remastered",
                  "anniversary", "reissue", "super", "box", "set", "boxset", "legacy", "cd", "disc", "lp", "vinyl", "version",
-                 "bonus", "tracks", "year", "years", "the", "and", "&", "of", "re-issue", "mono", "stereo", "collector’s"}
+                 "bonus", "tracks", "year", "years", "the", "and", "&", "of", "re-issue", "mono", "stereo", "mix", "remix",
+                 "remixed", "white", "album", "collector’s"}
 
 
 TAIL_WORDS = {"special", "collector", "collectors", "collector's", "collector’s", "edition", "deluxe", "expanded", "remaster",
@@ -296,6 +297,13 @@ def html_unescape(s):
 def edition_only(s):
     w = re.findall(r"[a-z0-9'&]+", s.lower())
     return bool(w) and all(x in EDITION_WORDS or re.fullmatch(r"\d+(st|nd|rd|th)?", x) for x in w)
+
+
+def base_title(t):
+    """The title without a bracketed edition note ("Rumours (Super Deluxe Edition)" -> "Rumours"); other brackets stay
+    ("Dance Fever (Live At Madison Square Garden)" is a different album from Dance Fever)."""
+    m = re.match(r"^(.*?)\s*[\(\[]([^\)\]]*)[\)\]]\s*$", t or "")
+    return m.group(1) if m and edition_only(m.group(2)) else (t or "")
 
 
 def hed_names(hed):
@@ -407,17 +415,24 @@ def artist_index(data, albums, targets):
     t0 = time.time()
     found, nr = data["found"], data["nr"]
     pfa, pfr = data.setdefault("pfa", {}), data.setdefault("pfr", {})
-    if data.get("pfa_v") != 2:   # Dec 2: artists whose page wasn't found the first time are looked for again (better name matching)
+    if data.get("pfa_v") == 2:   # Dec 3: a live or other bracketed album ("Dance Fever (Live At Madison Square Garden)") had been given
+        bt = {a["id"]: a.get("title", "") for a in albums}   # the studio album's review: take those back (looked up again below)
+        for i in [i for i, v in found.items() if i in bt and v.get("u") in pfr]:
+            names = {nk for h, _ in pfr[found[i]["u"]]["a"] for nk, _ in hed_names(h)}
+            if not names & {key(bt[i]), key(base_title(bt[i]))}:
+                del found[i]
+        data["pfa_v"] = 3
+    if data.get("pfa_v") not in (2, 3):   # Dec 2: artists whose page wasn't found the first time are looked for again (better name matching)
         for k in [k for k, v in pfa.items() if not v.get("p")]:
             del pfa[k]
-        data["pfa_v"] = 2
+        data["pfa_v"] = 3
     # what each artist needs: album name key -> where a review goes
     want = {}
     for a in albums:
         if "various" in (a.get("artist") or "").lower():
             continue
         ak = key(a.get("artist"))
-        t = re.sub(r"\s*[\(\[].*?[\)\]]", "", a.get("title", ""))
+        t = base_title(a.get("title", ""))
         want.setdefault(ak, {"name": a.get("artist"), "n": 0, "t": {}})
         want[ak]["n"] += 1
         if a["id"] not in found:
@@ -428,7 +443,7 @@ def artist_index(data, albums, targets):
             continue
         ak = key(artist)
         want.setdefault(ak, {"name": artist, "n": 0, "t": {}})
-        want[ak]["t"].setdefault(key(re.sub(r"\s*[\(\[].*?[\)\]]", "", title)), []).append(("nr", k))
+        want[ak]["t"].setdefault(key(base_title(title)), []).append(("nr", k))
     todo = [ak for ak in sorted(want, key=lambda k: -want[k]["n"]) if want[ak]["t"]]
     recheck = (TODAY - dt.timedelta(days=ART_RECHECK_DAYS)).isoformat()
     remiss = (TODAY - dt.timedelta(days=ART_MISSING_DAYS)).isoformat()
@@ -584,7 +599,7 @@ def main():
     data.pop("ri_tried", None)
     by_name = {}
     for a in albums:
-        for t in dict.fromkeys([a.get("title", ""), re.sub(r"\s*[\(\[].*?[\)\]]", "", a.get("title", ""))]):
+        for t in dict.fromkeys([a.get("title", ""), base_title(a.get("title", ""))]):
             by_name.setdefault(key(a.get("artist")) + "|" + key(t), a["id"])
     n_att = 0
     for k, v in nr.items():   # a review found for the album under its name (New Releases, Discography, a reissue) also goes on your copy's page
