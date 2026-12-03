@@ -90557,6 +90557,28 @@
   "rpm": "33",
   "ct": [
    "red"
+  ],
+  "versions": [
+   {
+    "id": "ALB0741",
+    "catno": "081227882389",
+    "discogs": "https://www.discogs.com/release/22895393-The-Cure-Pornography",
+    "acquired": "2022-05-24",
+    "label": "Elektra",
+    "edition": "Reissue",
+    "reissue": 2022,
+    "color": "Picture Disc"
+   },
+   {
+    "id": "ALB1274",
+    "catno": "081227981617",
+    "discogs": "https://www.discogs.com/release/17992876-The-Cure-Pornography",
+    "acquired": "2026-12-03",
+    "label": "Fiction Records",
+    "edition": "Reissue",
+    "reissue": 2021,
+    "color": ""
+   }
   ]
  },
  {
@@ -204491,22 +204513,26 @@
   "artist": "The Sisters Of Mercy",
   "title": "Floodland",
   "year": 1987,
-  "label": "Elektra",
-  "catno": "60762-1",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
-  "personnel": [],
+  "label": "Mobile Fidelity Sound Lab",
+  "catno": "MOFI 1-021",
+  "edition": "Reissue",
+  "reissue": 2013,
+  "type": "2nd Studio Album",
+  "personnel": [
+   "Andrew Eldritch – vocals, synthesizers, sequencer, guitar, bass",
+   "Patricia Morrison – bass, vocals",
+   "\"Doktor Avalanche\" – drum machine"
+  ],
   "discs": "",
   "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/11811888-The-Sisters-Of-Mercy-Floodland",
+  "discogs": "https://www.discogs.com/release/5096910-The-Sisters-Of-Mercy-Floodland",
   "genres": [
    "Rock"
   ],
   "styles": [
    "Goth Rock"
   ],
-  "notes": "",
+  "notes": "Mobile Fidelity Original Master Recording, limited and numbered (2013).",
   "cover": "covers/ALB1234.jpg",
   "tracks": [
    {
@@ -204580,10 +204606,10 @@
   "artist": "The Cult",
   "title": "Love",
   "year": 1985,
-  "label": "Sire",
-  "catno": "9 25359-1",
-  "edition": "Original",
-  "reissue": "",
+  "label": "Beggars Banquet",
+  "catno": "BBQ 2270 LP",
+  "edition": "Reissue",
+  "reissue": 2023,
   "type": "2nd Studio Album",
   "personnel": [
    "Steve Brown – producer, engineer",
@@ -204598,7 +204624,7 @@
   ],
   "discs": "",
   "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/8981111-The-Cult-Love",
+  "discogs": "https://www.discogs.com/release/24751463-The-Cult-Love",
   "genres": [
    "Rock"
   ],
@@ -204607,7 +204633,7 @@
    "Alternative Rock",
    "Hard Rock"
   ],
-  "notes": "US pressing on Sire (specialty press).",
+  "notes": "2023 Beggars Banquet reissue in a gatefold sleeve with a lyric inner sleeve.",
   "cover": "covers/ALB1235.jpg",
   "tracks": [
    {
@@ -204808,14 +204834,20 @@
   "title": "Mud",
   "year": 2026,
   "label": "Island Records",
-  "catno": "0881061197447",
+  "catno": "881061197461",
   "edition": "Original",
   "reissue": "",
-  "type": "",
-  "personnel": [],
+  "type": "3rd Studio Album",
+  "personnel": [
+   "Remi Wolf – vocals, percussion, drums, synthesizers, guitar, ambience",
+   "Solomonophonic – drums, synthesizers, guitar, bass, vocals, organ",
+   "Jack DeMeo – vocals, guitar, bass, banjo, synthesizers, piano",
+   "Josh Conway – bass, vocals, piano, percussion, drums",
+   "Jamie McLaughlin – guitar, percussion"
+  ],
   "discs": "",
   "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/38665299-Remi-Wolf-Mud",
+  "discogs": "https://www.discogs.com/release/38694618-Remi-Wolf-Mud",
   "genres": [
    "Rock",
    "Pop"
@@ -204824,7 +204856,7 @@
    "Indie Pop",
    "Indie Rock"
   ],
-  "notes": "",
+  "notes": "Signed cover. Bubblegum Pink vinyl with a poster and insert.",
   "cover": "covers/ALB1237.jpg",
   "tracks": [
    {
@@ -204923,22 +204955,28 @@
   "artist": "Nothing But Thieves",
   "title": "Stray Dogs",
   "year": 2026,
-  "label": "RCA",
-  "catno": "19958453491",
+  "label": "Sony Music",
+  "catno": "19958453501",
   "edition": "Original",
   "reissue": "",
-  "type": "",
-  "personnel": [],
+  "type": "5th Studio Album",
+  "personnel": [
+   "Conor Mason – vocals",
+   "Philip Blake – bass",
+   "Dominic Craik – guitar",
+   "Joe Langridge-Brown – guitar, vocals",
+   "James Price – drums"
+  ],
   "discs": "",
   "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/38521071-Nothing-But-Thieves-Stray-Dogs",
+  "discogs": "https://www.discogs.com/release/38538414-Nothing-But-Thieves-Stray-Dogs",
   "genres": [
    "Rock"
   ],
   "styles": [
    "Pop Rock"
   ],
-  "notes": "",
+  "notes": "Direct-to-consumer exclusive with an alternate album cover, on cream marbled vinyl.",
   "cover": "covers/ALB1238.jpg",
   "tracks": [
    {
@@ -205031,7 +205069,7 @@
   "about": "",
   "artistKey": "Nothing But Thieves",
   "spAlbum": "4N31AIbwVZbbfDe48xbGnY",
-  "vinylColor": "Pink Rose",
+  "vinylColor": "Cream Marbled",
   "medium": "Vinyl",
   "rpm": "33",
   "ct": [
@@ -205044,21 +205082,26 @@
   "title": "Fudge",
   "year": 2026,
   "label": "Polydor",
-  "catno": "7595962",
+  "catno": "7595965",
   "edition": "Original",
   "reissue": "",
-  "type": "",
-  "personnel": [],
+  "type": "5th Studio Album",
+  "personnel": [
+   "Michael Kiwanuka – vocals, guitar, bass",
+   "Joe Connell – drums, piano, vocals, percussion, guitar, bass",
+   "Simone Daley Richards, Emily Holligan, Mikel Bryan-Taylor – vocals",
+   "Desrine Ewart, Searah Hall – vocals"
+  ],
   "discs": "",
   "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/38794587-Michael-Kiwanuka-Fudge",
+  "discogs": "https://www.discogs.com/release/38794683-Michael-Kiwanuka-Fudge",
   "genres": [
    "Rock",
    "Funk / Soul",
    "Blues"
   ],
   "styles": [],
-  "notes": "",
+  "notes": "Limited edition on Green Mint vinyl: two LPs (side D etched) in a gatefold sleeve with a lyric sheet.",
   "cover": "covers/ALB1239.jpg",
   "tracks": [
    {
@@ -205112,16 +205155,16 @@
    },
    {
     "p": "B4",
-    "t": "You Sent Me Flying",
+    "t": "Move In My Direction",
     "d": "",
-    "sp": "27BSBjFLwsYJgg8lXDgpng",
+    "sp": "01yummdKhZEynO3xvhZ23V",
     "src": "not found"
    },
    {
     "p": "C1",
-    "t": "Move In My Direction",
+    "t": "You Sent Me Flying",
     "d": "",
-    "sp": "01yummdKhZEynO3xvhZ23V",
+    "sp": "27BSBjFLwsYJgg8lXDgpng",
     "src": "not found"
    },
    {
@@ -205151,7 +205194,7 @@
   "about": "Michael Kiwanuka's fifth album, released in October 2026. Written alongside Small Changes, it is his first since a stroke earlier that year and his first in years without Danger Mouse and Inflo.",
   "artistKey": "Michael Kiwanuka",
   "spAlbum": "4Qy4QeE6QL941JsIyEVqF2",
-  "vinylColor": "",
+  "vinylColor": "Green Mint",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/87/68/8a8768b3-d686-dac5-25da-fca1ea373114/25UMGIM95889.rgb.jpg/1400x1400bb.jpg",
   "rpm": "33",
