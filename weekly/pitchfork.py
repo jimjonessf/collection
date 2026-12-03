@@ -321,15 +321,33 @@ def hed_names(hed):
 
 
 def pf_artist_page(artist):
-    """Pitchfork's page for this artist (/artists/3512-radiohead/) from Pitchfork's search, or ''."""
-    st, body, _ = get("https://pitchfork.com/search/?" + urllib.parse.urlencode({"query": artist}))
-    if st != 200:
-        return None
-    want = {slug(artist), slug(re.sub(r"^the\s+", "", artist, flags=re.I))}
-    for m in re.finditer(r"/artists/(\d+)-([a-z0-9\-]+)/", body.replace("\\u002F", "/")):
-        if m.group(2) in want:
-            return f"/artists/{m.group(1)}-{m.group(2)}/"
-    return ""
+    """(Pitchfork's page for this artist, like /artists/3512-radiohead/, or '';
+        the artist's reviews found in Pitchfork's search results [(url, headline, artist named)]), or None if Pitchfork didn't answer.
+    Dec 2: names are compared without punctuation (R.E.M. -> /artists/3556-rem/, AC/DC -> /artists/22438-acdc/); for an artist
+    with no Pitchfork page in the search results (Amyl and the Sniffers, SAULT, Dire Straits) the reviews listed in the search
+    results are used; names with + or / are also searched with them as words (Florence + the Machine)."""
+    queries = list(dict.fromkeys([artist, re.sub(r"\s+", " ", re.sub(r"[^\w']+", " ", artist.replace("+", " and ").replace("&", " and "))).strip()]))
+    wkey = lambda x: "".join(words(x))   # without punctuation, "the" or "and": Florence + the Machine = florence-and-the-machine
+    want = {wkey(artist)}
+    page, found, answered = "", [], False
+    for q in queries:
+        st, body, _ = get("https://pitchfork.com/search/?" + urllib.parse.urlencode({"query": q}))
+        if st != 200:
+            continue
+        answered = True
+        body = body.replace("\\u002F", "/")
+        for m in re.finditer(r"/artists/(\d+)-([a-z0-9\-]+)/", body):
+            if wkey(m.group(2).replace("-", " ")) in want:
+                page = f"/artists/{m.group(1)}-{m.group(2)}/"; break
+        if page:
+            break
+        for m in LIST_ITEM.finditer(body):
+            if wkey(unjs(m.group(2))) in want:
+                u = "https://pitchfork.com/" + m.group(3).rstrip("/") + "/"
+                if u not in [f[0] for f in found]:
+                    found.append([u, unjs(m.group(1)), unjs(m.group(2))])
+        time.sleep(0.4)
+    return (page, found) if answered else None
 
 
 LIST_ITEM = re.compile(r'"source":\{"hed":"((?:[^"\\]|\\.)*)"[\s\S]{0,700}?"subHed":\{"name":"((?:[^"\\]|\\.)*)","url":"/?(reviews/albums/[^"]+)"')
@@ -389,6 +407,10 @@ def artist_index(data, albums, targets):
     t0 = time.time()
     found, nr = data["found"], data["nr"]
     pfa, pfr = data.setdefault("pfa", {}), data.setdefault("pfr", {})
+    if data.get("pfa_v") != 2:   # Dec 2: artists whose page wasn't found the first time are looked for again (better name matching)
+        for k in [k for k, v in pfa.items() if not v.get("p")]:
+            del pfa[k]
+        data["pfa_v"] = 2
     # what each artist needs: album name key -> where a review goes
     want = {}
     for a in albums:
@@ -417,18 +439,20 @@ def artist_index(data, albums, targets):
         info = pfa.get(ak) or {}
         fresh = info.get("d", "") > (recheck if info.get("p") else remiss)
         if not fresh:
-            page = pf_artist_page(want[ak]["name"]) if not info.get("p") else info["p"]
-            time.sleep(0.4)
-            if page is None:
-                continue   # Pitchfork didn't answer: try next run
-            rv = pf_artist_reviews(page) if page else []
+            if info.get("p"):
+                page, from_search = info["p"], []
+            else:
+                got = pf_artist_page(want[ak]["name"])
+                time.sleep(0.4)
+                if got is None:
+                    continue   # Pitchfork didn't answer: try next run
+                page, from_search = got
+            rv = pf_artist_reviews(page) if page else from_search
             if rv is None:
                 continue
             info = {"p": page, "d": TODAY.isoformat(), "rv": rv}
             pfa[ak] = info; n_art += 1
         for u, hed, who in info.get("rv") or []:
-            if key(who) != ak and ak not in key(who):   # a review on the page by someone else (a collaboration's other artist)
-                continue
             names = hed_names(hed)
             if not any(nk in want[ak]["t"] for nk, _ in names):
                 continue
