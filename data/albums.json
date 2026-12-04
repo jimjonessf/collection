@@ -43800,7 +43800,7 @@
    "Hard Rock"
   ],
   "notes": "",
-  "cover": "",
+  "cover": "covers/ALB0333.jpg",
   "tracks": [
    {
     "p": "A1",
@@ -43879,7 +43879,10 @@
   "artistKey": "Bob Nick",
   "spAlbum": "",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "ct": [
+   "black_white"
+  ]
  },
  {
   "id": "ALB0334",
@@ -52231,10 +52234,10 @@
   "artist": "The Jimi Hendrix Experience",
   "title": "Are You Experienced?",
   "year": 1967,
-  "label": "Reprise Records",
-  "catno": "RS6261",
-  "edition": "Original",
-  "reissue": "",
+  "label": "Analogue Productions",
+  "catno": "UHQR 0005",
+  "edition": "Reissue",
+  "reissue": 2022,
   "type": "Debut Album",
   "personnel": [
    "Jimi Hendrix – guitars, vocals, piano",
@@ -52242,8 +52245,8 @@
    "Mitch Mitchell – drums, percussion, backing vocals"
   ],
   "discs": "",
-  "acquired": "2021-08-20",
-  "discogs": "https://www.discogs.com/release/12715885-The-Jimi-Hendrix-Experience-Are-You-Experienced",
+  "acquired": "2022-07-01",
+  "discogs": "https://www.discogs.com/release/22748618-The-Jimi-Hendrix-Experience-Are-You-Experienced",
   "genres": [
    "Rock",
    "Blues"
@@ -52253,7 +52256,7 @@
    "Blues Rock",
    "Acid Rock"
   ],
-  "notes": "",
+  "notes": "Analogue Productions UHQR: 200g Clarity vinyl, numbered deluxe box.",
   "cover": "covers/ALB0411.jpg",
   "tracks": [
    {
@@ -52343,29 +52346,7 @@
   "medium": "Vinyl & CD",
   "cdNote": "CD listed in your My CDs playlist",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/67/45/006745f5-95d5-5a06-35ed-d515e9cfd7d8/dj.tbwlxwoh.jpg/1400x1400bb.jpg",
-  "versions": [
-   {
-    "id": "ALB0411",
-    "catno": "RS6261",
-    "discogs": "https://www.discogs.com/release/12715885-The-Jimi-Hendrix-Experience-Are-You-Experienced",
-    "acquired": "2021-08-20",
-    "label": "Reprise Records",
-    "edition": "Original",
-    "reissue": ""
-   },
-   {
-    "id": "ALB0768",
-    "catno": "UHQR 0005",
-    "discogs": "https://www.discogs.com/release/22748618-The-Jimi-Hendrix-Experience-Are-You-Experienced",
-    "acquired": "2022-07-01",
-    "label": "Analogue Productions",
-    "edition": "Reissue",
-    "reissue": 2022
-   }
-  ],
-  "alsoIds": [
-   "ALB0768"
-  ],
+  "versions": null,
   "rpm": "33"
  },
  {
@@ -92920,7 +92901,32 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/49/59/72/49597255-dd87-f30d-9e75-5cb0ecfda118/00602567823490.rgb.jpg/1400x1400bb.jpg",
-  "rpm": "45"
+  "rpm": "45",
+  "versions": [
+   {
+    "id": "ALB0758",
+    "catno": "APB 1483-45",
+    "discogs": "https://www.discogs.com/release/3132225-Muddy-Waters-Folk-Singer",
+    "acquired": "2022-06-20",
+    "label": "Analogue Productions",
+    "edition": "Reissue",
+    "reissue": 2011,
+    "color": ""
+   },
+   {
+    "id": "ALB1280",
+    "catno": "UD1S 2-023",
+    "discogs": "https://www.discogs.com/release/22385077-Muddy-Waters-Folk-Singer",
+    "acquired": "2026-12-03",
+    "label": "Mobile Fidelity Sound Lab",
+    "edition": "Reissue",
+    "reissue": 2022,
+    "color": ""
+   }
+  ],
+  "alsoIds": [
+   "ALB1280"
+  ]
  },
  {
   "id": "ALB0759",
@@ -111442,10 +111448,10 @@
   "artist": "Michael Jackson",
   "title": "Off The Wall",
   "year": 1979,
-  "label": "Epic",
-  "catno": "FE 35745",
+  "label": "Mobile Fidelity Sound Lab",
+  "catno": "UD1S 2-061",
   "edition": "Reissue",
-  "reissue": 2016,
+  "reissue": 2025,
   "type": "5th Studio Album",
   "personnel": [
    "Michael Jackson – lead vocals (all tracks), background vocals (1–6, 9, 10), co-producer (1, 3, 4), percussion (1, 3), vocal arrangements (1, 3, 4, 6), rhythm and percussion arrangements (1, 3)",
@@ -111460,7 +111466,7 @@
   ],
   "discs": "",
   "acquired": "2023-10-04",
-  "discogs": "https://www.discogs.com/release/10712909-Michael-Jackson-Off-The-Wall",
+  "discogs": "https://www.discogs.com/release/32890278-Michael-Jackson-Off-The-Wall",
   "genres": [
    "Funk / Soul",
    "Pop"
@@ -111472,7 +111478,7 @@
    "Funk",
    "Boogie"
   ],
-  "notes": "",
+  "notes": "Mobile Fidelity UltraDisc One-Step: two 180g 45 rpm LPs in a box, limited and numbered.",
   "cover": "covers/ALB0898.jpg",
   "tracks": [
    {
@@ -111490,56 +111496,56 @@
     "src": "Discogs"
    },
    {
-    "p": "A3",
+    "p": "B1",
     "t": "Working Day And Night",
     "d": "5:12",
     "sp": "6BdiFsPMPkSEEO4fFXFVWX",
     "src": "Discogs"
    },
    {
-    "p": "A4",
+    "p": "B2",
     "t": "Get On The Floor",
     "d": "4:44",
     "sp": "78XG7U0UueeC86XpzF9O7f",
     "src": "Discogs"
    },
    {
-    "p": "B1",
+    "p": "C1",
     "t": "Off The Wall",
     "d": "4:04",
     "sp": "3zYpRGnnoegSpt3SguSo3W",
     "src": "Discogs"
    },
    {
-    "p": "B2",
+    "p": "C2",
     "t": "Girlfriend",
     "d": "3:04",
     "sp": "1nCV2d1RAch7t2kRmwet5N",
     "src": "Discogs"
    },
    {
-    "p": "B3",
+    "p": "C3",
     "t": "She's Out Of My Life",
     "d": "3:36",
     "sp": "6NGsHLZYGVAkXTFr75WWnn",
     "src": "Discogs"
    },
    {
-    "p": "B4",
+    "p": "D1",
     "t": "I Can't Help It",
     "d": "4:27",
     "sp": "1HibhNhwk2tljwC4BGGLXV",
     "src": "Discogs"
    },
    {
-    "p": "B5",
+    "p": "D2",
     "t": "It's The Falling In Love",
     "d": "3:46",
     "sp": "0CeE7kE8zAnfKIVpdmOaJl",
     "src": "Discogs"
    },
    {
-    "p": "B6",
+    "p": "D3",
     "t": "Burn This Disco Out",
     "d": "3:38",
     "sp": "6aCs8gCrp4yrwvw7ylhau2",
@@ -111555,7 +111561,7 @@
   "medium": "Vinyl",
   "persSrc": "Wikipedia",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/fe/a3/0cfea324-57c1-d530-5248-9bb591bbd7bf/074643574525.jpg/1400x1400bb.jpg",
-  "rpm": "33"
+  "rpm": "45"
  },
  {
   "id": "ALB0899",
@@ -145644,152 +145650,6 @@
   "ct": [
    "animal"
   ],
-  "acqLabel": "1990 - 2005"
- },
- {
-  "id": "CD0037",
-  "artist": "Eric Clapton",
-  "title": "Unplugged",
-  "year": 1992,
-  "label": "Reprise Records",
-  "catno": "9 45024-2",
-  "edition": "CD",
-  "reissue": "",
-  "type": "Live Album",
-  "personnel": [
-   "Eric Clapton – lead vocals, acoustic guitar, dobro, kazoo",
-   "Andy Fairweather Low – acoustic guitar, mandolin, harmonica",
-   "Chuck Leavell – acoustic piano, harmonium",
-   "Nathan East – acoustic bass, backing vocals, kazoo",
-   "Steve Ferrone – drums, percussion",
-   "Ray Cooper – percussion",
-   "Katie Kissoon – backing vocals. kazoo",
-   "Tessa Niles – backing vocals, kazoo"
-  ],
-  "discs": "",
-  "acquired": "1992-01-01",
-  "discogs": "https://www.discogs.com/release/28952824-Eric-Clapton-Unplugged",
-  "genres": [
-   "Rock",
-   "Blues"
-  ],
-  "styles": [
-   "Blues Rock",
-   "Classic Rock",
-   "Acoustic"
-  ],
-  "notes": "",
-  "cover": "covers/CD0037.jpg",
-  "tracks": [
-   {
-    "p": "1",
-    "t": "Signe",
-    "d": "3:13",
-    "sp": "7d1knggour980ADiRlAcGo",
-    "src": "Discogs"
-   },
-   {
-    "p": "2",
-    "t": "Before You Accuse Me",
-    "d": "3:44",
-    "sp": "63FLIj5L2qTI2nSArBny5p",
-    "src": "Discogs"
-   },
-   {
-    "p": "3",
-    "t": "Hey Hey",
-    "d": "3:16",
-    "sp": "0qxtcJppuSsxsKmOIGbmpN",
-    "src": "Discogs"
-   },
-   {
-    "p": "4",
-    "t": "Tears In Heaven",
-    "d": "4:36",
-    "sp": "3UqHlIBI771FNCiLY5MKrp",
-    "src": "Discogs"
-   },
-   {
-    "p": "5",
-    "t": "Lonely Stranger",
-    "d": "5:27",
-    "sp": "09wkXiaJ2KJYX9M3SmToF8",
-    "src": "Discogs"
-   },
-   {
-    "p": "6",
-    "t": "Nobody Knows You When You're Down & Out",
-    "d": "3:49",
-    "sp": "7sVxm1I8G8tTznXeirDEXm",
-    "src": "Discogs"
-   },
-   {
-    "p": "7",
-    "t": "Layla",
-    "d": "4:46",
-    "sp": "5phbwzg5d2MqNAoc0435Zu",
-    "src": "Discogs"
-   },
-   {
-    "p": "8",
-    "t": "Running On Faith",
-    "d": "6:30",
-    "sp": "2QWYJC0osgjCvPA0VqcMlv",
-    "src": "Discogs"
-   },
-   {
-    "p": "9",
-    "t": "Walkin' Blues",
-    "d": "3:37",
-    "sp": "7FjiZVgNVYJvaawlkxaq0i",
-    "src": "Discogs"
-   },
-   {
-    "p": "10",
-    "t": "Alberta",
-    "d": "3:42",
-    "sp": "713D0u0XMewrhWIQwjrlrd",
-    "src": "Discogs"
-   },
-   {
-    "p": "11",
-    "t": "San Francisco Bay Blues",
-    "d": "3:23",
-    "sp": "6v8CskmNAAvz9tvxKfO8i1",
-    "src": "Discogs"
-   },
-   {
-    "p": "12",
-    "t": "Malted Milk",
-    "d": "3:36",
-    "sp": "4vzySxUnrJN0D9ztZFN2Q6",
-    "src": "Discogs"
-   },
-   {
-    "p": "13",
-    "t": "Old Love",
-    "d": "7:52",
-    "sp": "0XuDj6qH64RUAljehbd8O3",
-    "src": "Discogs"
-   },
-   {
-    "p": "14",
-    "t": "Rollin' & Tumblin'",
-    "d": "4:12",
-    "sp": "7gHPfD86MHr94DFFQziO4Z",
-    "src": "Discogs"
-   }
-  ],
-  "released": "1992-08-25",
-  "wiki": "https://en.wikipedia.org/wiki/Unplugged_(Eric_Clapton_album)",
-  "about": "Recorded for MTV before a small audience at Bray Studios in January 1992, this acoustic Eric Clapton set topped the US chart, won multiple Grammys and is often cited as the best-selling live album ever.",
-  "artistKey": "Eric Clapton",
-  "spAlbum": "2lORE9lVX7YUCZfiFVnKWa",
-  "vinylColor": "",
-  "medium": "CD",
-  "cdYear": "1992",
-  "persSrc": "Wikipedia",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4c/5b/17/4c5b1760-0131-ee21-94eb-ca4c28e7bbbb/603497907472.jpg/1400x1400bb.jpg",
   "acqLabel": "1990 - 2005"
  },
  {
@@ -192260,10 +192120,10 @@
   "artist": "Janis Joplin",
   "title": "Pearl",
   "year": 1971,
-  "label": "Columbia",
-  "catno": "KC 30322",
-  "edition": "",
-  "reissue": "",
+  "label": "Mobile Fidelity Sound Lab",
+  "catno": "UD1S 2-013",
+  "edition": "Reissue",
+  "reissue": 2021,
   "type": "2nd Studio Album",
   "personnel": [
    "Paul A. Rothchild – producer",
@@ -192276,7 +192136,7 @@
   ],
   "discs": "",
   "acquired": "2022-01-01",
-  "discogs": "https://www.discogs.com/release/6827639-Janis-Joplin-Pearl",
+  "discogs": "https://www.discogs.com/release/20749435-Janis-Joplin-Pearl",
   "genres": [
    "Rock"
   ],
@@ -192285,7 +192145,7 @@
    "Soul",
    "Vocal"
   ],
-  "notes": "",
+  "notes": "Mobile Fidelity UltraDisc One-Step: two 180g 45 rpm LPs in a box, limited and numbered.",
   "cover": "covers/ALB1212.jpg",
   "tracks": [
    {
@@ -192303,56 +192163,56 @@
     "src": "Discogs"
    },
    {
-    "p": "A3",
+    "p": "B1",
     "t": "A Woman Left Lonely",
     "d": "3:26",
     "sp": "5NXI6TWg0mQRmbGPHzkoHk",
     "src": "Discogs"
    },
    {
-    "p": "A4",
+    "p": "B2",
     "t": "Half Moon",
     "d": "3:50",
     "sp": "2bD8JWzDBOnSeUcsjVU2SD",
     "src": "Discogs"
    },
    {
-    "p": "A5",
+    "p": "B3",
     "t": "Buried Alive In The Blues",
     "d": "2:23",
     "sp": "1irx6ITISFfwiSqZuBGzSf",
     "src": "Discogs"
    },
    {
-    "p": "B1",
+    "p": "C1",
     "t": "My Baby",
     "d": "3:43",
     "sp": "21VU4WIu7EXD68EWGzPUn7",
     "src": "Discogs"
    },
    {
-    "p": "B2",
+    "p": "C2",
     "t": "Me & Bobby McGee",
     "d": "4:28",
     "sp": "1IqFh00G2kvvMm8pRMpehA",
     "src": "Discogs"
    },
    {
-    "p": "B3",
+    "p": "D1",
     "t": "Mercedes Benz",
     "d": "1:45",
     "sp": "1MntHPLU1T7a9W4tojbg8g",
     "src": "Discogs"
    },
    {
-    "p": "B4",
+    "p": "D2",
     "t": "Trust Me",
     "d": "3:14",
     "sp": "6EhE4bTkyFHzupV4bzG8Eu",
     "src": "Discogs"
    },
    {
-    "p": "B5",
+    "p": "D3",
     "t": "Get It While You Can",
     "d": "3:22",
     "sp": "3dOfHE5J4Qsj1hJ35vnfn4",
@@ -192367,7 +192227,7 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/9d/87/169d87fe-76ee-1c50-d186-14ac71ab237e/886443610538.jpg/1400x1400bb.jpg",
-  "rpm": "33"
+  "rpm": "45"
  },
  {
   "id": "ALB1213",
@@ -215526,6 +215386,1577 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "rpm": "45"
+ },
+ {
+  "id": "ALB1275",
+  "artist": "Grateful Dead",
+  "title": "Boston Music Hall - Boston, MA - June 11, 1976",
+  "year": 2026,
+  "label": "Rhino Records",
+  "catno": "R1 728628",
+  "edition": "Original",
+  "reissue": "",
+  "type": "Live Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-03",
+  "discogs": "https://www.discogs.com/release/37105461-Grateful-Dead-Boston-Music-Hall-Boston-MA-June-11-1976",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ],
+  "notes": "Record Store Day 2026: five 180g LPs in a box, limited to 7,600, with a liner-notes insert. Recorded live at the Boston Music Hall on June 11, 1976.",
+  "cover": "covers/ALB1275.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Might As Well",
+    "d": "6:09",
+    "sp": "4J4hfEIqi9n4cwOgo7KcuH",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "Mama Tried",
+    "d": "3:24",
+    "sp": "17SDcYC8voTlNR8kylcwiY",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "Tennessee Jed",
+    "d": "9:03",
+    "sp": "2abOIJ1Zu45xxtede2NQ3C",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "Cassidy",
+    "d": "4:30",
+    "sp": "1piPxjI8rK78kxc0lPChok",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "Candyman",
+    "d": "8:37",
+    "sp": "6N5tBalyyOacqPOuBRsMuv",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Big River",
+    "d": "5:41",
+    "sp": "5qFxt5CzOTvVXeLRESrjtF",
+    "src": "Discogs"
+   },
+   {
+    "p": "C1",
+    "t": "Scarlet Begonias",
+    "d": "10:36",
+    "sp": "0Z908zetumAWNKysajJgzH",
+    "src": "Discogs"
+   },
+   {
+    "p": "C2",
+    "t": "Looks Like Rain",
+    "d": "8:11",
+    "sp": "6I4C8UgcVrYWenKPP30USW",
+    "src": "Discogs"
+   },
+   {
+    "p": "D1",
+    "t": "It Must Have Been The Roses",
+    "d": "7:23",
+    "sp": "53Y1Yz2ZFFMmrlA2ii3xp3",
+    "src": "Discogs"
+   },
+   {
+    "p": "D2",
+    "t": "Lazy Lightning",
+    "d": "2:53",
+    "sp": "3UMJYnbnqa8g9lfy4DJe6h",
+    "src": "Discogs"
+   },
+   {
+    "p": "D3",
+    "t": "Supplication",
+    "d": "4:52",
+    "sp": "2Cu7Doh5uDy31cRe53qbJb",
+    "src": "Discogs"
+   },
+   {
+    "p": "E1",
+    "t": "Brown-Eyed Women",
+    "d": "6:09",
+    "sp": "1hqxM6mh8vqeiPm5kiXVPd",
+    "src": "Discogs"
+   },
+   {
+    "p": "E2",
+    "t": "Promised Land",
+    "d": "3:37",
+    "sp": "0kF0L2SekPw3AXv7TOSmz6",
+    "src": "Discogs"
+   },
+   {
+    "p": "F1",
+    "t": "St. Stephen",
+    "d": "9:44",
+    "sp": "7kFCt1VhGjrQa31Incq8CY",
+    "src": "Discogs"
+   },
+   {
+    "p": "F2",
+    "t": "Dancing In The Street",
+    "d": "12:10",
+    "sp": "1QaFyx21ToghonlpI5RQeR",
+    "src": "Discogs"
+   },
+   {
+    "p": "G1",
+    "t": "The Music Never Stopped",
+    "d": "5:47",
+    "sp": "2s9bbIO5M7y7htrgunwgyq",
+    "src": "Discogs"
+   },
+   {
+    "p": "G2",
+    "t": "Ship Of Fools",
+    "d": "7:29",
+    "sp": "0wpU1VqD2O3ixOXJ1sSxQY",
+    "src": "Discogs"
+   },
+   {
+    "p": "G3",
+    "t": "Samson And Delilah",
+    "d": "6:03",
+    "sp": "6Nwc8DeGE8hKZLohuRtSFU",
+    "src": "Discogs"
+   },
+   {
+    "p": "H",
+    "t": "Sugaree",
+    "d": "10:40",
+    "sp": "1eUYjxUF6c1mmifuWVoPFF",
+    "src": "Discogs"
+   },
+   {
+    "p": "I1",
+    "t": "Sugar Magnolia",
+    "d": "6:29",
+    "sp": "6ML9ujSGTBpXbUj2wKu0Y4",
+    "src": "Discogs"
+   },
+   {
+    "p": "I2",
+    "t": "Eyes Of The World",
+    "d": "13:20",
+    "sp": "1auGP6VVts3s2NlsPTIAmQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "J1",
+    "t": "Stella Blue",
+    "d": "10:56",
+    "sp": "7tk2DJ6gXIwZC9XxN9X0WW",
+    "src": "Discogs"
+   },
+   {
+    "p": "J2",
+    "t": "Sunshine Daydream",
+    "d": "3:29",
+    "sp": "5VwlYUNrQd4lMuN0tXBGAD",
+    "src": "Discogs"
+   },
+   {
+    "p": "J3",
+    "t": "Johnny B. Goode",
+    "d": "4:14",
+    "sp": "5BvXYHOf4jvsGU4WRA7FbU",
+    "src": "Discogs"
+   }
+  ],
+  "released": "2026-04-18",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Grateful Dead",
+  "spAlbum": "6ukuXFqk6IlHEOcvgIu4Zl",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "green",
+   "words"
+  ]
+ },
+ {
+  "id": "ALB1276",
+  "artist": "Willie Nelson",
+  "title": "The Story Of Willie Nelson",
+  "year": 2022,
+  "label": "Vinyl Me, Please",
+  "catno": "VMP-A013",
+  "edition": "Original",
+  "reissue": "",
+  "type": "Compilation",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-03",
+  "discogs": "https://www.discogs.com/release/23793644-Willie-Nelson-The-Story-Of-Willie-Nelson",
+  "genres": [
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Country"
+  ],
+  "notes": "Vinyl Me, Please Anthology: nine 180g colored LPs in a box, first edition limited to 1,500, cut by Bernie Grundman. Seven albums: Country Willie (His Own Songs) (1965), Yesterday's Wine (1971), Red Headed Stranger (1975), Stardust (1978), Always On My Mind (1982), Across The Borderline (1993) and Heroes (2012).",
+  "cover": "covers/ALB1276.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "One Day At A Time",
+    "d": "2:30",
+    "sp": "0AAsZvbbE1dGnveap3LJnz",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "My Own Peculiar Way",
+    "d": "2:54",
+    "sp": "5e24GUwOFzNKOQB7W8uVYj",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "Night Life",
+    "d": "2:21",
+    "sp": "4txDflQgXUI6nSwQocX0dM",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "Funny How Time Slips Away",
+    "d": "2:36",
+    "sp": "0VNcFhrDzk1eo3Sadakw7y",
+    "src": "Discogs"
+   },
+   {
+    "p": "A5",
+    "t": "Healing Hands Of Time",
+    "d": "2:16",
+    "sp": "5EsvzAz9gri0BVC9pCrqjv",
+    "src": "Discogs"
+   },
+   {
+    "p": "A6",
+    "t": "Darkness On The Face Of The Earth",
+    "d": "2:23",
+    "sp": "7c5x7UPpM7DDB5ittjBoS0",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "Hello Walls",
+    "d": "2:10",
+    "sp": "43OVfd7ETJgDU1fNm0jPS2",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Are You Sure",
+    "d": "2:08",
+    "sp": "5V8z9gdxo3OAeFXySGLUk0",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "Mr. Record Man",
+    "d": "2:11",
+    "sp": "5DOeFOQ5y3YJtoR5JGlA1A",
+    "src": "Discogs"
+   },
+   {
+    "p": "B4",
+    "t": "It Should Be Easier Now",
+    "d": "2:40",
+    "sp": "7LPXf0FqPNqQvhcEjvETDp",
+    "src": "Discogs"
+   },
+   {
+    "p": "B5",
+    "t": "So Much To Do",
+    "d": "2:01",
+    "sp": "14V1IzC9AaeRFtuXMxXJNH",
+    "src": "Discogs"
+   },
+   {
+    "p": "B6",
+    "t": "Within Your Crowd",
+    "d": "2:03",
+    "sp": "4TB3C4sdXXB94dR7ZOlMa8",
+    "src": "Discogs"
+   },
+   {
+    "p": "C1",
+    "t": "Intro - Willie Nelson And Band, Medley: Where's The Show; Let Me Be A Man",
+    "d": "",
+    "sp": "1UYARpwP7YPHai8cYjjVNa",
+    "src": "Discogs"
+   },
+   {
+    "p": "C2",
+    "t": "In God's Eyes",
+    "d": "",
+    "sp": "7qe4znif1nZxXiryfUkuYi",
+    "src": "Discogs"
+   },
+   {
+    "p": "C3",
+    "t": "Family Bible",
+    "d": "",
+    "sp": "5FDMpFA94dfrlMbAnnfxD1",
+    "src": "Discogs"
+   },
+   {
+    "p": "C4",
+    "t": "It's Not For Me To Understand",
+    "d": "",
+    "sp": "5eVoP9UBnqxvEYMTwbEH8z",
+    "src": "Discogs"
+   },
+   {
+    "p": "C5",
+    "t": "Medley: These Are Difficult Times; Remember The Good Times",
+    "d": "",
+    "sp": "3WJF5w4y8Acbvki8eC27ee",
+    "src": "Discogs"
+   },
+   {
+    "p": "D1",
+    "t": "Summer Of Roses",
+    "d": "",
+    "sp": "299unuPuF0UUmFjxONVN8J",
+    "src": "Discogs"
+   },
+   {
+    "p": "D2",
+    "t": "December Day",
+    "d": "",
+    "sp": "0a44O4CxxJ0ruoB0fCqc2l",
+    "src": "Discogs"
+   },
+   {
+    "p": "D3",
+    "t": "Yesterday's Wine",
+    "d": "",
+    "sp": "23mRjZpoLzYobRfC4XdVq3",
+    "src": "Discogs"
+   },
+   {
+    "p": "D4",
+    "t": "Me & Paul",
+    "d": "",
+    "sp": "4vcDnnuHUmombz20IRkzRO",
+    "src": "Discogs"
+   },
+   {
+    "p": "D5",
+    "t": "Goin' Home",
+    "d": "",
+    "sp": "3CeGv1dqo35EOVFJuk6lvw",
+    "src": "Discogs"
+   },
+   {
+    "p": "E1",
+    "t": "Time Of The Preacher",
+    "d": "2:24",
+    "sp": "3QFRiKaJAUl7nYnrjnEZ84",
+    "src": "Discogs"
+   },
+   {
+    "p": "E2",
+    "t": "I Couldn't Believe It Was True",
+    "d": "1:32",
+    "sp": "4OXBjxTVtXTXgYarf05SPM",
+    "src": "Discogs"
+   },
+   {
+    "p": "E3",
+    "t": "Time Of The Preacher Theme",
+    "d": "1:12",
+    "sp": "4ieACgFoxXvxl8fHOTsfis",
+    "src": "Discogs"
+   },
+   {
+    "p": "E4",
+    "t": "Medley: Blue Rock Montana / Red Headed Stranger",
+    "d": "1:32",
+    "sp": "0Pbswf0Ou38MzQxuoBUnKL",
+    "src": "Discogs"
+   },
+   {
+    "p": "E5",
+    "t": "Blue Eyes Crying In The Rain",
+    "d": "2:17",
+    "sp": "2uRVPeQbsEpRQD0DKr1WTo",
+    "src": "Discogs"
+   },
+   {
+    "p": "E6",
+    "t": "Red Headed Stranger",
+    "d": "3:57",
+    "sp": "5buJ3E5gcaJvM3wRgwenFi",
+    "src": "Discogs"
+   },
+   {
+    "p": "E7",
+    "t": "Time Of The Preacher Theme",
+    "d": "0:25",
+    "sp": "0W2rFllig0g4turAl9N2aj",
+    "src": "Discogs"
+   },
+   {
+    "p": "E8",
+    "t": "Just As I Am",
+    "d": "1:45",
+    "sp": "1PORoQb3Fdo4i4ooz4CpYq",
+    "src": "Discogs"
+   },
+   {
+    "p": "F1",
+    "t": "Denver",
+    "d": "0:55",
+    "sp": "6tUusq5keNmGvTV2cFTwaC",
+    "src": "Discogs"
+   },
+   {
+    "p": "F2",
+    "t": "O'er The Waves",
+    "d": "0:48",
+    "sp": "4Y78VMMBlZr359aYD2xKeY",
+    "src": "Discogs"
+   },
+   {
+    "p": "F3",
+    "t": "Down Yonder",
+    "d": "1:53",
+    "sp": "648CreAa2IFMs9t1B8669C",
+    "src": "Discogs"
+   },
+   {
+    "p": "F4",
+    "t": "Can I Sleep In Your Arms",
+    "d": "5:22",
+    "sp": "09L0YbNtphz1xkv1PAOM1f",
+    "src": "Discogs"
+   },
+   {
+    "p": "F5",
+    "t": "Remember Me",
+    "d": "2:50",
+    "sp": "4EZyOclvM6qbLdiKEbot4l",
+    "src": "Discogs"
+   },
+   {
+    "p": "F6",
+    "t": "Hands On The Wheel",
+    "d": "4:20",
+    "sp": "6C8nBZQw7yyPQ1jkelFYX5",
+    "src": "Discogs"
+   },
+   {
+    "p": "F7",
+    "t": "Bandera",
+    "d": "2:18",
+    "sp": "0PFSwgsWdePTE6tQw5MIb8",
+    "src": "Discogs"
+   },
+   {
+    "p": "G1",
+    "t": "Stardust",
+    "d": "3:50",
+    "sp": "7iyd0aOJ2J54hENgLeGxCk",
+    "src": "Discogs"
+   },
+   {
+    "p": "G2",
+    "t": "Georgia On My Mind",
+    "d": "4:19",
+    "sp": "5GOFil3Umfp4yB75U2Ah4e",
+    "src": "Discogs"
+   },
+   {
+    "p": "G3",
+    "t": "Blue Skies",
+    "d": "3:32",
+    "sp": "33LQxf2T3Jbgw3XQ1H3LMY",
+    "src": "Discogs"
+   },
+   {
+    "p": "G4",
+    "t": "All Of Me",
+    "d": "3:52",
+    "sp": "4cen5a0z9D3ryLbCte2tCQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "G5",
+    "t": "Unchained Melody",
+    "d": "3:48",
+    "sp": "3hfPI0akrkb0t0zaRf5nJC",
+    "src": "Discogs"
+   },
+   {
+    "p": "H1",
+    "t": "September Song",
+    "d": "4:32",
+    "sp": "0HBc7nSv7tT4KXktKAaNYx",
+    "src": "Discogs"
+   },
+   {
+    "p": "H2",
+    "t": "On The Sunny Side Of The Street",
+    "d": "2:35",
+    "sp": "56IA2zZQwSUW6t7heX8gtn",
+    "src": "Discogs"
+   },
+   {
+    "p": "H3",
+    "t": "Moonlight In Vermont",
+    "d": "3:23",
+    "sp": "0Otg6s8ps1OkdRkD5KmepW",
+    "src": "Discogs"
+   },
+   {
+    "p": "H4",
+    "t": "Don't Get Around Much Anymore",
+    "d": "2:30",
+    "sp": "0Mt7UFxCdP6wk8fcQX2TpY",
+    "src": "Discogs"
+   },
+   {
+    "p": "H5",
+    "t": "Someone To Watch Over Me",
+    "d": "4:01",
+    "sp": "6K2h64Ul4sv6HAJGNxoorf",
+    "src": "Discogs"
+   },
+   {
+    "p": "I1",
+    "t": "Do Right Woman, Do Right Man",
+    "d": "2:55",
+    "sp": "6mgZsYvJJ9p0Z9obmmwiMd",
+    "src": "Discogs"
+   },
+   {
+    "p": "I2",
+    "t": "Always On My Mind",
+    "d": "3:32",
+    "sp": "2xYQTU2bbg6WVAmpY1eae4",
+    "src": "Discogs"
+   },
+   {
+    "p": "I3",
+    "t": "A Whiter Shade Of Pale",
+    "d": "4:01",
+    "sp": "5kasp970WaEFd64YK4G7wE",
+    "src": "Discogs"
+   },
+   {
+    "p": "I4",
+    "t": "Let It Be Me",
+    "d": "3:29",
+    "sp": "6sQkTCSV4OvhzXlSJawlhx",
+    "src": "Discogs"
+   },
+   {
+    "p": "I5",
+    "t": "Staring Each Other Down",
+    "d": "2:15",
+    "sp": "3aelaNfmcCiJVF7TFhXVH7",
+    "src": "Discogs"
+   },
+   {
+    "p": "J1",
+    "t": "Bridge Over Troubled Water",
+    "d": "4:37",
+    "sp": "5mAYolGYg4vPTmxCOJEWow",
+    "src": "Discogs"
+   },
+   {
+    "p": "J2",
+    "t": "Old Fords And A Natural Stone",
+    "d": "2:29",
+    "sp": "2DLlyufdU0v7cFTfkAyir0",
+    "src": "Discogs"
+   },
+   {
+    "p": "J3",
+    "t": "Permanently Lonely",
+    "d": "2:39",
+    "sp": "6aq8odA9WXSRXb2cDs2BMh",
+    "src": "Discogs"
+   },
+   {
+    "p": "J4",
+    "t": "Last Thing I Needed First Thing This Morning",
+    "d": "4:12",
+    "sp": "6BNuTgvDtNl2VH6XDkR3mR",
+    "src": "Discogs"
+   },
+   {
+    "p": "J5",
+    "t": "The Party's Over",
+    "d": "2:50",
+    "sp": "4DmrfN1GygQpnBHvjeoerw",
+    "src": "Discogs"
+   },
+   {
+    "p": "K1",
+    "t": "American Tune",
+    "d": "",
+    "sp": "6E6bwTECCKZzpxwBHuX5ob",
+    "src": "Discogs"
+   },
+   {
+    "p": "K2",
+    "t": "Getting Over You",
+    "d": "",
+    "sp": "1XA8PeKpr20BPvfgRgcd9Z",
+    "src": "Discogs"
+   },
+   {
+    "p": "K3",
+    "t": "(The) Most Unoriginal Sin",
+    "d": "",
+    "sp": "6IrSrcQh7lHN7t9M6VAZOi",
+    "src": "Discogs"
+   },
+   {
+    "p": "L1",
+    "t": "Don't Give Up",
+    "d": "",
+    "sp": "2mpoL077tfqBaEKZkPUOsM",
+    "src": "Discogs"
+   },
+   {
+    "p": "L2",
+    "t": "Heartland",
+    "d": "",
+    "sp": "6Ybykgx5AQDDDhZfVTAW3W",
+    "src": "Discogs"
+   },
+   {
+    "p": "L3",
+    "t": "Across The Borderline",
+    "d": "",
+    "sp": "0Vw0CEUJR866lNgTnOvpvQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "M1",
+    "t": "Graceland",
+    "d": "",
+    "sp": "6KRuBpMlAvHJuMKyHO32G4",
+    "src": "Discogs"
+   },
+   {
+    "p": "M2",
+    "t": "Farther Down The Line",
+    "d": "",
+    "sp": "4JMFXb21KHtLaydi22eKPh",
+    "src": "Discogs"
+   },
+   {
+    "p": "M3",
+    "t": "Valentine",
+    "d": "",
+    "sp": "6IHHQryaAWPRA4fXXHbbeb",
+    "src": "Discogs"
+   },
+   {
+    "p": "M4",
+    "t": "What Was It You Wanted",
+    "d": "",
+    "sp": "7oOvznREmLq8rdXz4iJiDW",
+    "src": "Discogs"
+   },
+   {
+    "p": "N1",
+    "t": "I Love The Life I Live",
+    "d": "",
+    "sp": "1eBBApr6kffixPnYJf1VmP",
+    "src": "Discogs"
+   },
+   {
+    "p": "N2",
+    "t": "If I Were The Man You Wanted",
+    "d": "",
+    "sp": "0NVkXzDHLMxXDGEEyeBczV",
+    "src": "Discogs"
+   },
+   {
+    "p": "N3",
+    "t": "She's Not For You",
+    "d": "",
+    "sp": "5yHKdbthvOcI82D7BEMzdI",
+    "src": "Discogs"
+   },
+   {
+    "p": "N4",
+    "t": "Still Is Still Moving To Me",
+    "d": "",
+    "sp": "25KGhrFfFD9VdxHEe4Hona",
+    "src": "Discogs"
+   },
+   {
+    "p": "O1",
+    "t": "A Horse Called Music",
+    "d": "4:37",
+    "sp": "1GvAxLz92kEem0DfN2VeIt",
+    "src": "Discogs"
+   },
+   {
+    "p": "O2",
+    "t": "Roll Me Up",
+    "d": "3:25",
+    "sp": "4FphdrrHaX3vXpT1eOrTHR",
+    "src": "Discogs"
+   },
+   {
+    "p": "O3",
+    "t": "That's All There Is To This Song",
+    "d": "3:02",
+    "sp": "2HAOr5gispr1DJXF43PBcP",
+    "src": "Discogs"
+   },
+   {
+    "p": "O4",
+    "t": "No Place To Fly",
+    "d": "5:07",
+    "sp": "7kVKvMZumLPnRxKx90Jy88",
+    "src": "Discogs"
+   },
+   {
+    "p": "P1",
+    "t": "Every Time He Drinks He Thinks Of Her",
+    "d": "2:48",
+    "sp": "7jS9HqqCHPYaiQo7UsmWQb",
+    "src": "Discogs"
+   },
+   {
+    "p": "P2",
+    "t": "Come On Up To The House",
+    "d": "5:16",
+    "sp": "64tU1RoiGhCy9L8b2gxAto",
+    "src": "Discogs"
+   },
+   {
+    "p": "P3",
+    "t": "Hero",
+    "d": "4:38",
+    "sp": "5nYLXzRNKFmet7SyMVugKA",
+    "src": "Discogs"
+   },
+   {
+    "p": "P4",
+    "t": "My Window Faces The South",
+    "d": "2:33",
+    "sp": "2Y6XlNjiBPzn7GdBLXnSlv",
+    "src": "Discogs"
+   },
+   {
+    "p": "Q1",
+    "t": "The Sound Of Your Memory",
+    "d": "6:10",
+    "sp": "666gackYUvctVoOi1UON1w",
+    "src": "Discogs"
+   },
+   {
+    "p": "Q2",
+    "t": "Cold War With You",
+    "d": "4:04",
+    "sp": "0VCZSB4rMcs8NbkAQsoL1q",
+    "src": "Discogs"
+   },
+   {
+    "p": "Q3",
+    "t": "Just Breathe",
+    "d": "4:02",
+    "sp": "3rIgqH7rTzpB7Gtvo6oDsA",
+    "src": "Discogs"
+   },
+   {
+    "p": "R1",
+    "t": "Home In San Antone",
+    "d": "4:09",
+    "sp": "16BsUWjP4ihY3vcPXlstQg",
+    "src": "Discogs"
+   },
+   {
+    "p": "R2",
+    "t": "Come On Back Jesus",
+    "d": "3:24",
+    "sp": "2UIZY9hrFJRaiVSHu9uSBg",
+    "src": "Discogs"
+   },
+   {
+    "p": "R3",
+    "t": "The Scientist",
+    "d": "5:03",
+    "sp": "0QH6EfMThSv5jfFnlSJmcc",
+    "src": "Discogs"
+   }
+  ],
+  "released": "2022-07-01",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Willie Nelson",
+  "spAlbum": "",
+  "vinylColor": "Yellow, Burgundy, Tan, Blue, Teal, Red & Cream",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "faces",
+   "words"
+  ]
+ },
+ {
+  "id": "ALB1277",
+  "artist": "Bruce Springsteen & The E Street Band",
+  "title": "Live/1975-85",
+  "year": 1986,
+  "label": "Columbia",
+  "catno": "C5X 40558",
+  "edition": "Original",
+  "reissue": "",
+  "type": "Live Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-03",
+  "discogs": "https://www.discogs.com/release/1333395-Bruce-Springsteen-The-E-Street-Band-Live1975-85",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Folk Rock"
+  ],
+  "notes": "Five-LP box set, US pressing.",
+  "cover": "covers/ALB1277.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Thunder Road",
+    "d": "5:41",
+    "sp": "42oticCEgoN1HXz09pyCv5",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "Adam Raised A Cain",
+    "d": "5:25",
+    "sp": "4PFilYdhg23EyNYNDKieUi",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "Spirit In The Night",
+    "d": "6:22",
+    "sp": "6JWBNwpKHWQF4J8PM9cvM6",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "4th Of July, Asbury Park (Sandy)",
+    "d": "6:29",
+    "sp": "2btdb2jPG8dPZIyx98D5OG",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "Paradise By The \"C\"",
+    "d": "3:34",
+    "sp": "3Or9IOMwJeupDtCH3ugiZN",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Fire",
+    "d": "3:12",
+    "sp": "7lqDKfbqbWpDvoPPxz6xTN",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "Growin' Up",
+    "d": "7:57",
+    "sp": "4yEBlYhwi1CKSsERj4epTL",
+    "src": "Discogs"
+   },
+   {
+    "p": "B4",
+    "t": "It's Hard To Be A Saint In The City",
+    "d": "4:37",
+    "sp": "3XvwJxLvtp04LOCiDdpD8D",
+    "src": "Discogs"
+   },
+   {
+    "p": "C1",
+    "t": "Backstreets",
+    "d": "7:27",
+    "sp": "3QuNEhbj4KvC9xfFkNJYI1",
+    "src": "Discogs"
+   },
+   {
+    "p": "C2",
+    "t": "Rosalita (Come Out Tonight)",
+    "d": "9:59",
+    "sp": "45YCWXQgGS9tejjZswjnTS",
+    "src": "Discogs"
+   },
+   {
+    "p": "C3",
+    "t": "Raise Your Hand",
+    "d": "5:10",
+    "sp": "5j8uFHcUV2KH6IebmwuXXH",
+    "src": "Discogs"
+   },
+   {
+    "p": "D1",
+    "t": "Hungry Heart",
+    "d": "4:28",
+    "sp": "6fOMAc2LXPILAWUWeh41Ro",
+    "src": "Discogs"
+   },
+   {
+    "p": "D2",
+    "t": "Two Hearts",
+    "d": "3:05",
+    "sp": "1xJ7QEBsrlcxrE2Jp8Zm0u",
+    "src": "Discogs"
+   },
+   {
+    "p": "D3",
+    "t": "Cadillac Ranch",
+    "d": "4:50",
+    "sp": "1onZ5D8uw2K36DDZFDgR15",
+    "src": "Discogs"
+   },
+   {
+    "p": "D4",
+    "t": "You Can Look (But You Better Not Touch)",
+    "d": "3:51",
+    "sp": "4pN2nnujPBIGzvbi2NL4RA",
+    "src": "Discogs"
+   },
+   {
+    "p": "D5",
+    "t": "Independence Day",
+    "d": "5:09",
+    "sp": "6D1WziNORIl7j60KUyCUCk",
+    "src": "Discogs"
+   },
+   {
+    "p": "E1",
+    "t": "Badlands",
+    "d": "5:15",
+    "sp": "6XWbxpB5Z060gHrBgsKKAv",
+    "src": "Discogs"
+   },
+   {
+    "p": "E2",
+    "t": "Because The Night",
+    "d": "5:18",
+    "sp": "24qoogZedlX1wdR4AbzTSB",
+    "src": "Discogs"
+   },
+   {
+    "p": "E3",
+    "t": "Candy's Room",
+    "d": "3:09",
+    "sp": "7hXy7Oc0XfODlcR8ESR9up",
+    "src": "Discogs"
+   },
+   {
+    "p": "E4",
+    "t": "Darkness On The Edge Of Town",
+    "d": "4:28",
+    "sp": "1xUHhK1nJCKtSqHVy0cTZq",
+    "src": "Discogs"
+   },
+   {
+    "p": "E5",
+    "t": "Racing In The Street",
+    "d": "8:13",
+    "sp": "5NmRaidQfwrwdUzL0cF0SV",
+    "src": "Discogs"
+   },
+   {
+    "p": "F1",
+    "t": "This Land Is Your Land",
+    "d": "4:17",
+    "sp": "4MvJlIpDpdZi4sCXvAhrym",
+    "src": "Discogs"
+   },
+   {
+    "p": "F2",
+    "t": "Nebraska",
+    "d": "4:16",
+    "sp": "3X0vVnN14DDQQStSTysJDs",
+    "src": "Discogs"
+   },
+   {
+    "p": "F3",
+    "t": "Johnny 99",
+    "d": "4:21",
+    "sp": "5TQQvGoLY2IopeOv3HeEML",
+    "src": "Discogs"
+   },
+   {
+    "p": "F4",
+    "t": "Reason To Believe",
+    "d": "5:15",
+    "sp": "5FGivvInxAfath01ActnPG",
+    "src": "Discogs"
+   },
+   {
+    "p": "G1",
+    "t": "Born In The U.S.A.",
+    "d": "6:07",
+    "sp": "2DGhuqg4PkU4N1ubtJhQQb",
+    "src": "Discogs"
+   },
+   {
+    "p": "G2",
+    "t": "Seeds",
+    "d": "5:13",
+    "sp": "7zdz1ZxlgLwRY6i2Ij2ACG",
+    "src": "Discogs"
+   },
+   {
+    "p": "G3",
+    "t": "The River",
+    "d": "11:37",
+    "sp": "31UJsGtQSom5H0cNCdPD8u",
+    "src": "Discogs"
+   },
+   {
+    "p": "H1",
+    "t": "War",
+    "d": "4:51",
+    "sp": "1sTeIjsjonMTTQyffRgehj",
+    "src": "Discogs"
+   },
+   {
+    "p": "H2",
+    "t": "Darlington County",
+    "d": "5:12",
+    "sp": "60gHwCwD6z2N89LwcHZjHt",
+    "src": "Discogs"
+   },
+   {
+    "p": "H3",
+    "t": "Working On The Highway",
+    "d": "3:59",
+    "sp": "7DECMQwZ7q39LQcV5nMoHh",
+    "src": "Discogs"
+   },
+   {
+    "p": "H4",
+    "t": "The Promised Land",
+    "d": "5:32",
+    "sp": "2aQ7xE574vKgMnvIhXncRy",
+    "src": "Discogs"
+   },
+   {
+    "p": "I1",
+    "t": "Cover Me",
+    "d": "6:58",
+    "sp": "6fxIgKUXu6b4UQmX3Gbdap",
+    "src": "Discogs"
+   },
+   {
+    "p": "I2",
+    "t": "I'm On Fire",
+    "d": "4:23",
+    "sp": "2AjlFU9FurC0YAiLvnsobC",
+    "src": "Discogs"
+   },
+   {
+    "p": "I3",
+    "t": "Bobby Jean",
+    "d": "4:27",
+    "sp": "4uoV8sEttEqRUe4cPePNXf",
+    "src": "Discogs"
+   },
+   {
+    "p": "I4",
+    "t": "My Hometown",
+    "d": "5:08",
+    "sp": "5nq3vs6IDlHVeoi5GVu67w",
+    "src": "Discogs"
+   },
+   {
+    "p": "J1",
+    "t": "Born To Run",
+    "d": "5:02",
+    "sp": "4NlTkpLl3et1aXKP9H46y8",
+    "src": "Discogs"
+   },
+   {
+    "p": "J2",
+    "t": "No Surrender",
+    "d": "4:42",
+    "sp": "6CjcVKEAKpcA4rjQWvX3CK",
+    "src": "Discogs"
+   },
+   {
+    "p": "J3",
+    "t": "Tenth Avenue Freeze-Out",
+    "d": "4:18",
+    "sp": "4PexmWxmftd3ggYweZ56XB",
+    "src": "Discogs"
+   },
+   {
+    "p": "J4",
+    "t": "Jersey Girl",
+    "d": "6:31",
+    "sp": "3kqC9r9ilM63AogQ47RVpu",
+    "src": "Discogs"
+   }
+  ],
+  "released": "1986-11-10",
+  "wiki": "https://en.wikipedia.org/wiki/Live/1975%E2%80%9385",
+  "about": "",
+  "artistKey": "Bruce Springsteen",
+  "spAlbum": "4Hbe1M0BDbgMwbw6Tw2fmD",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "faces",
+   "words"
+  ]
+ },
+ {
+  "id": "ALB1278",
+  "artist": "Pink Floyd",
+  "title": "Live From The Los Angeles Sports Arena, April 26th, 1975",
+  "year": 2026,
+  "label": "Columbia",
+  "catno": "19802990901",
+  "edition": "Original",
+  "reissue": "",
+  "type": "Live Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-03",
+  "discogs": "https://www.discogs.com/release/37098792-Pink-Floyd-Live-From-The-Los-Angeles-Sports-Arena-April-26th-1975",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock"
+  ],
+  "notes": "Record Store Day 2026: four clear LPs in a box, limited to 15,400. Recorded live at the Los Angeles Memorial Sports Arena on April 26, 1975.",
+  "cover": "covers/ALB1278.jpg",
+  "tracks": [
+   {
+    "p": "A",
+    "t": "Raving And Drooling",
+    "d": "12:27",
+    "src": "Discogs"
+   },
+   {
+    "p": "B",
+    "t": "You've Got To Be Crazy",
+    "d": "13:40",
+    "src": "Discogs"
+   },
+   {
+    "p": "C1",
+    "t": "Shine On You Crazy Diamond (Pts. 1-5)",
+    "d": "12:52",
+    "src": "Discogs"
+   },
+   {
+    "p": "C2",
+    "t": "Have A Cigar",
+    "d": "4:43",
+    "src": "Discogs"
+   },
+   {
+    "p": "D",
+    "t": "Shine On You Crazy Diamond (Pts. 6-9)",
+    "d": "13:33",
+    "src": "Discogs"
+   },
+   {
+    "p": "E1",
+    "t": "Speak To Me",
+    "d": "3:23",
+    "src": "Discogs"
+   },
+   {
+    "p": "E2",
+    "t": "Breathe (In The Air)",
+    "d": "2:54",
+    "src": "Discogs"
+   },
+   {
+    "p": "E3",
+    "t": "On The Run",
+    "d": "4:32",
+    "src": "Discogs"
+   },
+   {
+    "p": "E4",
+    "t": "Time",
+    "d": "6:42",
+    "src": "Discogs"
+   },
+   {
+    "p": "F1",
+    "t": "The Great Gig In The Sky",
+    "d": "6:09",
+    "src": "Discogs"
+   },
+   {
+    "p": "F2",
+    "t": "Money",
+    "d": "8:08",
+    "src": "Discogs"
+   },
+   {
+    "p": "F3",
+    "t": "Us And Them",
+    "d": "8:00",
+    "src": "Discogs"
+   },
+   {
+    "p": "G1",
+    "t": "Any Colour You Like",
+    "d": "8:34",
+    "src": "Discogs"
+   },
+   {
+    "p": "G2",
+    "t": "Brain Damage",
+    "d": "3:38",
+    "src": "Discogs"
+   },
+   {
+    "p": "G3",
+    "t": "Eclipse",
+    "d": "2:28",
+    "src": "Discogs"
+   },
+   {
+    "p": "H",
+    "t": "Echoes",
+    "d": "22:40",
+    "src": "Discogs"
+   }
+  ],
+  "released": "2026-04-18",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Pink Floyd",
+  "spAlbum": "",
+  "vinylColor": "Clear",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "words",
+   "red"
+  ]
+ },
+ {
+  "id": "ALB1279",
+  "artist": "Eric Clapton",
+  "title": "Unplugged",
+  "year": 1992,
+  "label": "Mobile Fidelity Sound Lab",
+  "catno": "UD1S 2-020",
+  "edition": "Reissue",
+  "reissue": 2022,
+  "type": "Live Album",
+  "personnel": [
+   "Eric Clapton – lead vocals, acoustic guitar, dobro, kazoo",
+   "Andy Fairweather Low – acoustic guitar, mandolin, harmonica",
+   "Chuck Leavell – acoustic piano, harmonium",
+   "Nathan East – acoustic bass, backing vocals, kazoo",
+   "Steve Ferrone – drums, percussion",
+   "Ray Cooper – percussion",
+   "Katie Kissoon – backing vocals. kazoo",
+   "Tessa Niles – backing vocals, kazoo"
+  ],
+  "discs": "",
+  "acquired": "2026-12-03",
+  "discogs": "https://www.discogs.com/release/23252561-Eric-Clapton-Unplugged",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Classic Rock",
+   "Acoustic"
+  ],
+  "notes": "Mobile Fidelity UltraDisc One-Step: two 180g 45 rpm LPs in a box, limited and numbered.",
+  "cover": "covers/CD0037.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Signe",
+    "d": "3:13",
+    "sp": "7d1knggour980ADiRlAcGo",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "Before You Accuse Me",
+    "d": "3:44",
+    "sp": "63FLIj5L2qTI2nSArBny5p",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "Hey Hey",
+    "d": "3:16",
+    "sp": "0qxtcJppuSsxsKmOIGbmpN",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "Tears In Heaven",
+    "d": "4:36",
+    "sp": "3UqHlIBI771FNCiLY5MKrp",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "Lonely Stranger",
+    "d": "5:27",
+    "sp": "09wkXiaJ2KJYX9M3SmToF8",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Nobody Knows You When You're Down & Out",
+    "d": "3:49",
+    "sp": "7sVxm1I8G8tTznXeirDEXm",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "Layla",
+    "d": "4:46",
+    "sp": "5phbwzg5d2MqNAoc0435Zu",
+    "src": "Discogs"
+   },
+   {
+    "p": "C1",
+    "t": "Running On Faith",
+    "d": "6:30",
+    "sp": "2QWYJC0osgjCvPA0VqcMlv",
+    "src": "Discogs"
+   },
+   {
+    "p": "C2",
+    "t": "Walkin' Blues",
+    "d": "3:37",
+    "sp": "7FjiZVgNVYJvaawlkxaq0i",
+    "src": "Discogs"
+   },
+   {
+    "p": "C3",
+    "t": "Alberta",
+    "d": "3:42",
+    "sp": "713D0u0XMewrhWIQwjrlrd",
+    "src": "Discogs"
+   },
+   {
+    "p": "C4",
+    "t": "San Francisco Bay Blues",
+    "d": "3:23",
+    "sp": "6v8CskmNAAvz9tvxKfO8i1",
+    "src": "Discogs"
+   },
+   {
+    "p": "D1",
+    "t": "Malted Milk",
+    "d": "3:36",
+    "sp": "4vzySxUnrJN0D9ztZFN2Q6",
+    "src": "Discogs"
+   },
+   {
+    "p": "D2",
+    "t": "Old Love",
+    "d": "7:52",
+    "sp": "0XuDj6qH64RUAljehbd8O3",
+    "src": "Discogs"
+   },
+   {
+    "p": "D3",
+    "t": "Rollin' & Tumblin'",
+    "d": "4:12",
+    "sp": "7gHPfD86MHr94DFFQziO4Z",
+    "src": "Discogs"
+   }
+  ],
+  "released": "1992-08-25",
+  "wiki": "https://en.wikipedia.org/wiki/Unplugged_(Eric_Clapton_album)",
+  "about": "Recorded for MTV before a small audience at Bray Studios in January 1992, this acoustic Eric Clapton set topped the US chart, won multiple Grammys and is often cited as the best-selling live album ever.",
+  "artistKey": "Eric Clapton",
+  "spAlbum": "2lORE9lVX7YUCZfiFVnKWa",
+  "vinylColor": "",
+  "medium": "Vinyl & CD",
+  "rpm": "45",
+  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4c/5b/17/4c5b1760-0131-ee21-94eb-ca4c28e7bbbb/603497907472.jpg/1400x1400bb.jpg",
+  "persSrc": "Wikipedia",
+  "alsoIds": [
+   "CD0037"
+  ],
+  "cdId": "CD0037",
+  "cdAcquired": "1992-01-01",
+  "cdAcqLabel": "1990 - 2005"
+ },
+ {
+  "id": "ALB1281",
+  "artist": "Black Pumas",
+  "title": "Black Pumas",
+  "year": 2019,
+  "label": "ATO Records",
+  "catno": "ATO0584",
+  "edition": "Reissue",
+  "reissue": 2022,
+  "type": "Debut Album",
+  "personnel": [
+   "Eric Burton – vocals (all), guitar (1:2, 1:5, 1:6, 1:9, 2:1, 2:2), keyboards (2:3)",
+   "Adrian Quesada – guitar (1:1–1:9, 2:1–2:11), keyboards (1:1–1:4, 1:7, 2:3), bass guitar (2:3)",
+   "Alexis Buffum – violin (1:1, 1:5, 2:7, 2:8)",
+   "Scott Davis – bass guitar (1:1, 1:3, 1:4, 1:7, 2:2, 2:4, 2:6, 2:10)",
+   "Trevor Nealon – keyboards (1:1, 1:3, 1:4, 1:7, 1:8, 2:2, 2:4)",
+   "John Speice – drums (1:1), bass guitar (1:8, 2:2, 2:4)",
+   "Stephen Bidwell – drums (1:2, 1:5, 1:6, 1:9, 2:5–2:11)",
+   "Brendan Bond – bass guitar (1:2, 1:5, 1:6, 1:9, 2:5, 2:7–2:9, 2:11)",
+   "Eric Burton – vocals, guitar",
+   "Adrian Quesada – guitar, producer, engineering, mixing"
+  ],
+  "discs": "",
+  "acquired": "2026-12-03",
+  "discogs": "https://www.discogs.com/release/22983104-Black-Pumas-Black-Pumas",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Psychedelic",
+   "Soul"
+  ],
+  "notes": "7-Inch Collector's Edition (Record Store Day 2022, limited to 4,500): the album as six 45 rpm 7-inch singles with new artwork and a 28-page hardcover book, plus remixes by Pete Rock and BADBADNOTGOOD.",
+  "cover": "covers/ALB1281.jpg",
+  "tracks": [
+   {
+    "p": "1A",
+    "t": "Colors",
+    "d": "4:07",
+    "sp": "6d4FWjx72iuRWzn1HwywLK",
+    "src": "Discogs"
+   },
+   {
+    "p": "1B",
+    "t": "Black Moon Rising",
+    "d": "3:42",
+    "sp": "2LTah3NcoIJI9WHJW3VIlC",
+    "src": "Discogs"
+   },
+   {
+    "p": "2A",
+    "t": "Know You Better",
+    "d": "4:10",
+    "sp": "03Yo5FRYVfTB2EuiyOmHLe",
+    "src": "Discogs"
+   },
+   {
+    "p": "2B",
+    "t": "Fire",
+    "d": "4:06",
+    "sp": "4j5x8nURU1SNMFvVxcJj65",
+    "src": "Discogs"
+   },
+   {
+    "p": "3A",
+    "t": "OCT 33",
+    "d": "4:50",
+    "sp": "4YKSJHezbvr4e0026rz8Zo",
+    "src": "Discogs"
+   },
+   {
+    "p": "3B",
+    "t": "Stay Gold",
+    "d": "4:35",
+    "sp": "175WogRnWRskQtBrtAeUjc",
+    "src": "Discogs"
+   },
+   {
+    "p": "4A",
+    "t": "Old Man",
+    "d": "3:17",
+    "sp": "4zwMdPMhBHuPSbbZ29OdGB",
+    "src": "Discogs"
+   },
+   {
+    "p": "4B",
+    "t": "Confines",
+    "d": "3:10",
+    "sp": "3sdKNYLmW8KTTrMydShiO5",
+    "src": "Discogs"
+   },
+   {
+    "p": "5A",
+    "t": "Touch The Sky",
+    "d": "4:27",
+    "sp": "7GatRcyMDn5qX61851iS6i",
+    "src": "Discogs"
+   },
+   {
+    "p": "5B",
+    "t": "Sweet Conversations",
+    "d": "3:23",
+    "sp": "1I4bmEIz532tFy4TcMuZob",
+    "src": "Discogs"
+   },
+   {
+    "p": "6A",
+    "t": "Colors (Pete Rock Remix)",
+    "d": "4:58",
+    "src": "Discogs"
+   },
+   {
+    "p": "6B",
+    "t": "Black Moon Rising (BADBADNOTGOOD Remix)",
+    "d": "3:47",
+    "src": "Discogs"
+   }
+  ],
+  "released": "2022-04-23",
+  "wiki": "https://en.wikipedia.org/wiki/Black_Pumas_(album)",
+  "about": "The self-titled first album by Austin psychedelic soul duo Black Pumas, released by ATO Records and produced by Adrian Quesada with Jon Kaplan. A deluxe version was nominated for Album of the Year at the Grammys, and the single Colors also drew major nominations.",
+  "artistKey": "Black Pumas",
+  "spAlbum": "4KJGypBUe7ANibtri1msUe",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "45",
+  "ct": [
+   "animal",
+   "words"
+  ]
  },
  {
   "id": "CD0449",
