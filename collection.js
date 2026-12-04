@@ -167,6 +167,9 @@ const isCD = a => mediaOf(a).cd;   // owned on CD (alone or alongside vinyl)
 const mediaLabel = a => { const m = mediaOf(a); return m.vinyl && m.cd ? 'Vinyl & CD' : m.cd ? 'CD' : 'Vinyl'; };
 // Colored vinyl: any vinyl pressing Discogs lists with a color (clear, splatter and picture discs included)
 const isColored = a => hasVinyl(a) && !!String(a.vinylColor || '').trim();
+// record speed (a.rpm: "33", "45" or "33 & 45"; a box with records at both speeds counts for each)
+const RPM_V = { '33': '33⅓ rpm', '45': '45 rpm' };
+const rpmIs = v => a => hasVinyl(a) && String(a.rpm || '').split(/\s*&\s*/).includes(v);
 // a combined album page counts every record copy it holds (two copies of 1989 = 2 records)
 const recCopies = a => hasVinyl(a) ? Math.max(1, (a.versions || []).length) : 0;
 const colCopies = a => !hasVinyl(a) ? 0 : a.versions ? Math.max(isColored(a) ? 1 : 0, a.versions.filter(v => String(v.color || '').trim()).length) : (isColored(a) ? 1 : 0);
@@ -594,6 +597,7 @@ function renderShelf(){
   const genres = {}; ALBUMS.forEach(a => a.genres.forEach(g => genres[g]=(genres[g]||0)+1));
   const decades = {}; ALBUMS.forEach(a => { if (a.decade) decades[a.decade]=(decades[a.decade]||0)+1; });
   const formats = { Vinyl: sumBy(ALBUMS, recCopies), 'Colored Vinyl': sumBy(ALBUMS, colCopies), CD: ALBUMS.filter(isCD).length };
+  const speeds = { '33': ALBUMS.filter(rpmIs('33')).length, '45': ALBUMS.filter(rpmIs('45')).length };
   $('#view').innerHTML = `
     <div class="tools">
       <div class="field grow"><label class="label" for="q">Search</label>
@@ -612,6 +616,7 @@ function renderShelf(){
           <span class="chip-gap" aria-hidden="true"></span>
           <div class="rest">
           ${['Vinyl','Colored Vinyl','CD'].map(f => `<button class="chip" data-v="${f}" aria-pressed="${state.format.includes(f)}"${formats[f]?'':' disabled'}>${f}<small>${formats[f]}</small></button>`).join('')}
+           ${[['33','33⅓ RPM','gk-org'],['45','45 RPM','gk-pnk']].map(([v, w, c]) => `<button class="chip nchip blue rpm ${c}" data-v="${v}" aria-pressed="${state.format.includes(v)}" title="${w.replace(' RPM',' rpm')} records · ${speeds[v]} albums"${speeds[v]?'':' disabled'}><span class="w sm" data-t="${w}">${w}</span></button>`).join('')}
           </div>
         </div></div>
       <div class="filter-row"><span class="label">Favorites</span>
@@ -748,11 +753,13 @@ function equalizeChips(){
 function fillGrid(){
   const q = sfold(state.q.trim());
   // an album must match EVERY selected button, in the same row or different rows (Rock + 70s = rock albums from the 70s)
-  const fmtOk = f => f==='CD' ? isCD : f==='Colored Vinyl' ? isColored : hasVinyl;
-  const list = sorted(ALBUMS.filter(a => state.format.every(f => fmtOk(f)(a)) &&
+  const fmtOk = f => f==='CD' ? isCD : f==='Colored Vinyl' ? isColored : f in RPM_V ? rpmIs(f) : hasVinyl;
+  // the speed buttons combine with Vinyl / Colored Vinyl (and each other: 33⅓ + 45 = records at either speed)
+  const spd = state.format.filter(f => f in RPM_V), fmts = state.format.filter(f => !(f in RPM_V));
+  const list = sorted(ALBUMS.filter(a => fmts.every(f => fmtOk(f)(a)) && (!spd.length || spd.some(f => rpmIs(f)(a))) &&
     state.genre.every(g => a.genres.includes(g) || a.styles.includes(g)) && state.decade.every(d => a.decade === d) && (!state.style || a.styles.includes(state.style)) && (!state.person || personOf(state.person).ids.has(a.id)) && (!state.fav.length || state.fav.includes(String(starsOf(a)))) && state.best.every(k => a.best.some(b => b.list === k)) && state.newyr.every(y => +a.year === +y) && state.cover.every(c => (a.ct || []).includes(c)) &&
     (!q || qHas(sfold([a.artist,ARTIST_AKA[a.artistKey]||'',a.title,a.label,a.catno,a.year,decadeWords(a),...a.genres,...a.styles,...a.tracks.map(t=>t.t),...a.personnel].join(' ')), q))));
-  const filt = [state.format.join(' + '), state.fav.map(n => n === '5' ? 'mrjonessf Top 100' : `${n} star${n === '1' ? '' : 's'}`).join(' + '), state.genre.join(' + '), state.decade.join(' + '), state.style, state.person ? personOf(state.person).name : '', state.best.map(k => (BEST_LISTS.find(L => L.key === k) || {}).name).join(' + '), state.newyr.map(y => `New releases ${y}`).join(''), state.cover.map(c => COVER_ART.find(x => x[0] === c)[1]).join(' + ')].filter(Boolean).join(' · ');
+  const filt = [state.format.map(f => RPM_V[f] || f).join(' + '), state.fav.map(n => n === '5' ? 'mrjonessf Top 100' : `${n} star${n === '1' ? '' : 's'}`).join(' + '), state.genre.join(' + '), state.decade.join(' + '), state.style, state.person ? personOf(state.person).name : '', state.best.map(k => (BEST_LISTS.find(L => L.key === k) || {}).name).join(' + '), state.newyr.map(y => `New releases ${y}`).join(''), state.cover.map(c => COVER_ART.find(x => x[0] === c)[1]).join(' + ')].filter(Boolean).join(' · ');
   setShuffleList(list, [state.q.trim() ? `“${state.q.trim()}”` : '', filt].filter(Boolean).join(' · ') || 'All albums');
   decadeWall(list);
   $('#grid').innerHTML = list.length ? list.map(card).join('')
