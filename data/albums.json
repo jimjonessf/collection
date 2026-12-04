@@ -52345,7 +52345,6 @@
   "vinylColor": "",
   "medium": "Vinyl & CD",
   "cdNote": "CD listed in your My CDs playlist",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/67/45/006745f5-95d5-5a06-35ed-d515e9cfd7d8/dj.tbwlxwoh.jpg/1400x1400bb.jpg",
   "versions": null,
   "rpm": "33"
  },
@@ -111560,7 +111559,6 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "persSrc": "Wikipedia",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/fe/a3/0cfea324-57c1-d530-5248-9bb591bbd7bf/074643574525.jpg/1400x1400bb.jpg",
   "rpm": "45"
  },
  {
@@ -192226,7 +192224,6 @@
   "spAlbum": "3j7nicLAWXM0Fb08q9XGyf",
   "vinylColor": "",
   "medium": "Vinyl",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/9d/87/169d87fe-76ee-1c50-d186-14ac71ab237e/886443610538.jpg/1400x1400bb.jpg",
   "rpm": "45"
  },
  {
@@ -216222,6 +216219,47 @@
   "ct": [
    "faces",
    "words"
+  ],
+  "boxAlbums": [
+   {
+    "t": "Country Willie (His Own Songs)",
+    "y": 1965,
+    "from": "A1",
+    "id": "ALB1220"
+   },
+   {
+    "t": "Yesterday's Wine",
+    "y": 1971,
+    "from": "C1",
+    "id": "ALB0907"
+   },
+   {
+    "t": "Red-Headed Stranger",
+    "y": 1975,
+    "from": "E1"
+   },
+   {
+    "t": "Stardust",
+    "y": 1978,
+    "from": "G1",
+    "id": "ALB0374"
+   },
+   {
+    "t": "Always on My Mind",
+    "y": 1982,
+    "from": "I1"
+   },
+   {
+    "t": "Across the Borderline",
+    "y": 1993,
+    "from": "K1",
+    "id": "ALB1221"
+   },
+   {
+    "t": "Heroes",
+    "y": 2012,
+    "from": "O1"
+   }
   ]
  },
  {
@@ -216709,7 +216747,7 @@
    "Acoustic"
   ],
   "notes": "Mobile Fidelity UltraDisc One-Step: two 180g 45 rpm LPs in a box, limited and numbered.",
-  "cover": "covers/CD0037.jpg",
+  "cover": "covers/ALB1279.jpg",
   "tracks": [
    {
     "p": "A1",
@@ -216818,7 +216856,6 @@
   "vinylColor": "",
   "medium": "Vinyl & CD",
   "rpm": "45",
-  "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4c/5b/17/4c5b1760-0131-ee21-94eb-ca4c28e7bbbb/603497907472.jpg/1400x1400bb.jpg",
   "persSrc": "Wikipedia",
   "alsoIds": [
    "CD0037"
