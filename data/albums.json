@@ -216992,6 +216992,138 @@
   ]
  },
  {
+  "id": "ALB1282",
+  "artist": "John Summit",
+  "title": "CTRL ESCAPE",
+  "year": 2026,
+  "label": "Experts Only",
+  "catno": "EO102D",
+  "edition": "Original",
+  "reissue": "",
+  "type": "2nd Studio Album",
+  "personnel": [
+   "John Summit – producer",
+   "Julia Church, Røhaan, Julia Wolf, Absolutely, Nija, Feid, Ilsey Juber, Lavinia, Kilimanjaro – vocals",
+   "Devault, The Chainsmokers – co-producers"
+  ],
+  "discs": "",
+  "acquired": "2026-12-05",
+  "discogs": "https://www.discogs.com/release/37997016-John-Summit-CTRL-ESCAPE",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Dance-pop"
+  ],
+  "notes": "First pressing on Sky Blue vinyl, limited, sold only through John Summit's merch store.",
+  "cover": "covers/ALB1282.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "STATUS:AWAY",
+    "d": "3:26",
+    "sp": "2s5rlDHeqN61tJCooYADwA",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "SHADES OF BLUE",
+    "d": "3:22",
+    "sp": "6Pr51Pbeeu9PXskLUBfaBf",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "SATA",
+    "d": "3:02",
+    "sp": "4uxbFGaFDirIal7cjQ7A28",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "WITH ME",
+    "d": "3:03",
+    "sp": "2LwVs4VcKzTgeqM0QaXDvh",
+    "src": "Discogs"
+   },
+   {
+    "p": "A5",
+    "t": "DON'T BELIEVE IT",
+    "d": "3:07",
+    "sp": "5TbTOkgK8UAjtjIuIVPAjE",
+    "src": "Discogs"
+   },
+   {
+    "p": "A6",
+    "t": "LIGHTS GO OUT",
+    "d": "2:38",
+    "sp": "50yPAveJ176wLk73SsyV3g",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "MESS W/ ME",
+    "d": "4:09",
+    "sp": "1211TKQbMrkMQ2dAM3X1MJ",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "CHICA 305",
+    "d": "3:08",
+    "sp": "2MrNfZBXqgVgf1crWhjuhE",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "ALL THE TIME",
+    "d": "2:58",
+    "sp": "4krcWtZK3AsVE1Jl4oqH8w",
+    "src": "Discogs"
+   },
+   {
+    "p": "B4",
+    "t": "OOO",
+    "d": "0:59",
+    "sp": "5e6ndApWWRWuon137f3ZnH",
+    "src": "Discogs"
+   },
+   {
+    "p": "B5",
+    "t": "SHADOWS",
+    "d": "3:21",
+    "sp": "273ESJO18WuQ1u0EdiY1rq",
+    "src": "Discogs"
+   },
+   {
+    "p": "B6",
+    "t": "TIME WITH YOU",
+    "d": "3:58",
+    "sp": "7cUbp94LSOVsWEIIm5Hj2s",
+    "src": "Discogs"
+   },
+   {
+    "p": "B7",
+    "t": "CYANIDE",
+    "d": "3:18",
+    "sp": "6f1mEDrve2XTLByOsIP8AT",
+    "src": "Discogs"
+   }
+  ],
+  "released": "2026-04-15",
+  "wiki": "",
+  "about": "",
+  "artistKey": "John Summit",
+  "spAlbum": "3M5cmrMP6IkqcrpHKOwO6e",
+  "vinylColor": "Sky Blue",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "faces",
+   "blue"
+  ]
+ },
+ {
   "id": "CD0449",
   "artist": "Book Of Love",
   "title": "Book Of Love",

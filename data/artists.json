@@ -51697,5 +51697,20 @@
     "underthemidnightsun": 15315
    }
   }
+ },
+ "John Summit": {
+  "name": "John Summit",
+  "wiki_url": "https://en.wikipedia.org/wiki/John_Summit",
+  "summary": "A Chicago-born DJ and house producer who rose to fame in the early 2020s with club hits like \"Deep End\" and \"Where You Are\", then moved from festival stages to arena headliner.",
+  "studio_albums": [
+   {
+    "year": 2024,
+    "title": "Comfort In Chaos"
+   },
+   {
+    "year": 2026,
+    "title": "CTRL ESCAPE"
+   }
+  ]
  }
 }
