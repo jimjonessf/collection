@@ -71143,7 +71143,32 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/82/14/7d/82147d51-f8d8-d666-eb40-478b235bc9be/00044797004421.rgb.jpg/1400x1400bb.jpg",
-  "rpm": "33"
+  "rpm": "33",
+  "versions": [
+   {
+    "id": "ALB0582",
+    "catno": "B0013029-01",
+    "discogs": "https://www.discogs.com/release/2591900-REM-Reckoning",
+    "acquired": "2021-11-17",
+    "label": "I.R.S. Records",
+    "edition": "Reissue",
+    "reissue": 2009,
+    "color": ""
+   },
+   {
+    "id": "ALB1283",
+    "catno": "199957881241",
+    "discogs": "https://www.discogs.com/release/38473959-REM-Reckoning",
+    "acquired": "2026-12-05",
+    "label": "I.R.S. Records",
+    "edition": "Reissue",
+    "reissue": 2026,
+    "color": ""
+   }
+  ],
+  "alsoIds": [
+   "ALB1283"
+  ]
  },
  {
   "id": "ALB0583",
@@ -205065,7 +205090,7 @@
   "catno": "19439-70588-1SLV1",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "6th Studio Album",
   "personnel": [
    "Rick Rubin – producer",
    "Julian Casablancas – vocals",
@@ -205170,13 +205195,15 @@
   "year": 2002,
   "label": "XL Recordings",
   "catno": "XLLP 163",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
-  "personnel": [],
+  "edition": "Reissue",
+  "reissue": 2023,
+  "type": "2nd Studio Album",
+  "personnel": [
+   "Peaches – vocals, all instruments, producer"
+  ],
   "discs": "",
   "acquired": "2026-10-01",
-  "discogs": "https://www.discogs.com/release/25042225-Peaches-The-Teaches-Of-Peaches",
+  "discogs": "https://www.discogs.com/release/26006317-Peaches-The-Teaches-Of-Peaches",
   "genres": [
    "Electronic",
    "Pop"
@@ -207503,16 +207530,19 @@
   "title": "The Low End Theory",
   "year": 1991,
   "label": "Jive",
-  "catno": "1418-1-JDJ",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "catno": "01241-41418-1",
+  "edition": "Reissue",
+  "reissue": 1996,
+  "type": "2nd Studio Album",
   "personnel": [
-   "A Tribe Called Quest – producer"
+   "Q-Tip – vocals, producer",
+   "Phife Dawg – vocals",
+   "Ali Shaheed Muhammad – DJ, producer",
+   "Jarobi White"
   ],
   "discs": "",
   "acquired": "2026-11-08",
-  "discogs": "https://www.discogs.com/release/1359165-A-Tribe-Called-Quest-The-Low-End-Theory",
+  "discogs": "https://www.discogs.com/release/4357136-A-Tribe-Called-Quest-The-Low-End-Theory",
   "genres": [
    "Hip Hop"
   ],
@@ -207540,72 +207570,86 @@
    },
    {
     "p": "A3",
-    "t": "Butter",
-    "d": "3:39",
-    "sp": "758mQT4zzlvBhy9PvNePwC",
-    "src": "Discogs"
-   },
-   {
-    "p": "A4",
-    "t": "Verses From The Abstract",
-    "d": "3:59",
-    "sp": "6zrsmzrMoxNkXEQLubCWtA",
-    "src": "Discogs"
-   },
-   {
-    "p": "A5",
     "t": "Rap Promoter",
     "d": "2:13",
     "sp": "6CCIqr8xROr3jTnXf4GI3B",
     "src": "Discogs"
    },
    {
-    "p": "A6",
-    "t": "Scenario",
-    "d": "4:10",
-    "sp": "0301nLjG0ti26rx5ZmfqtP",
+    "p": "A4",
+    "t": "Butter",
+    "d": "3:39",
+    "sp": "758mQT4zzlvBhy9PvNePwC",
     "src": "Discogs"
    },
    {
     "p": "B1",
+    "t": "Verses From The Abstract",
+    "d": "3:59",
+    "sp": "6zrsmzrMoxNkXEQLubCWtA",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Show Business",
+    "d": "3:53",
+    "sp": "2wS1PObRyCywHdmog5eOWW",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "Vibes And Stuff",
+    "d": "4:18",
+    "sp": "4MdEYuoGhG2RTG3erOiu2H",
+    "src": "Discogs"
+   },
+   {
+    "p": "C1",
     "t": "The Infamous Date Rape",
     "d": "2:54",
     "sp": "4hozY0uWh4hxvH2mP6EmSL",
     "src": "Discogs"
    },
    {
-    "p": "B2",
+    "p": "C2",
     "t": "Check The Rhime",
     "d": "3:36",
     "sp": "4HfxDJ0uLHTLe0fZrx0MbQ",
     "src": "Discogs"
    },
    {
-    "p": "B3",
+    "p": "C3",
     "t": "Everything Is Fair",
     "d": "2:59",
     "sp": "33d7n0d2Ou4wQ5AcLrLTav",
     "src": "Discogs"
    },
    {
-    "p": "B4",
+    "p": "D1",
     "t": "Jazz (We've Got)",
     "d": "4:09",
     "sp": "7AgMX97ljLm9BzszyyXEYZ",
     "src": "Discogs"
    },
    {
-    "p": "B5",
-    "t": "Showbusiness",
-    "d": "3:53",
-    "sp": "2wS1PObRyCywHdmog5eOWW",
+    "p": "D2",
+    "t": "Skypager",
+    "d": "2:13",
+    "sp": "1ora7jNRx7tv7yjANfGu1u",
     "src": "Discogs"
    },
    {
-    "p": "B6",
+    "p": "D3",
     "t": "What?",
     "d": "2:29",
     "sp": "2ZCwz8omYluRWa9QyznFAy",
+    "src": "Discogs"
+   },
+   {
+    "p": "D4",
+    "t": "Scenario",
+    "d": "4:10",
+    "sp": "0301nLjG0ti26rx5ZmfqtP",
     "src": "Discogs"
    }
   ],
@@ -207618,7 +207662,8 @@
   "medium": "Vinyl",
   "ct": [
    "naked"
-  ]
+  ],
+  "rpm": "33"
  },
  {
   "id": "ALB1248",
@@ -208290,18 +208335,21 @@
   "artist": "Siouxsie And The Banshees",
   "title": "Juju",
   "year": 1981,
-  "label": "PVC Records",
-  "catno": "PVC 8903",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "label": "Polydor",
+  "catno": "SATBLP04",
+  "edition": "Reissue",
+  "reissue": 2018,
+  "type": "4th Studio Album",
   "personnel": [
-   "Nigel Gray – producer",
-   "Siouxsie And The Banshees – producer, composed by"
+   "Siouxsie Sioux – vocals, guitar",
+   "Steven Severin – bass",
+   "Budgie – drums",
+   "John McGeoch – guitar",
+   "Nigel Gray – producer"
   ],
   "discs": "",
   "acquired": "2026-11-08",
-  "discogs": "https://www.discogs.com/release/22255966-Siouxsie-And-The-Banshees-Juju",
+  "discogs": "https://www.discogs.com/release/12393657-Siouxsie-And-The-Banshees-Juju",
   "genres": [
    "Rock"
   ],
@@ -208383,7 +208431,8 @@
   "artistKey": "Siouxsie And The Banshees",
   "spAlbum": "5OEum65e1HMGX51Ifu51Wb",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "rpm": "33"
  },
  {
   "id": "ALB1255",
@@ -208947,10 +208996,15 @@
   "year": 2006,
   "label": "Craft Recordings",
   "catno": "CR01315",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
-  "personnel": [],
+  "edition": "Reissue",
+  "reissue": 2026,
+  "type": "2nd Studio Album",
+  "personnel": [
+   "Amy Lee – vocals, piano, organ",
+   "Terry Balsamo, John LeCompt – guitar",
+   "Will Boyd – bass",
+   "Rocky Gray – drums"
+  ],
   "discs": "",
   "acquired": "2026-11-08",
   "discogs": "https://www.discogs.com/release/38995577-Evanescence-The-Open-Door",
@@ -209091,7 +209145,8 @@
   "artistKey": "Evanescence",
   "spAlbum": "7e6bE6fK6VLwgFpGlEhJmH",
   "vinylColor": "Ghost Blend (Transparent Grey)",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "rpm": "33"
  },
  {
   "id": "ALB1261",
