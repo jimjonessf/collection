@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Collection (black test)</title>
+<style>html,body{background:#0a0a0b}body{margin:0;padding:0 max(16px,4vw) 40px;color:#f3f0ea}
+.testbar{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ff7a3d;text-align:center;padding:10px 0}</style></head>
+<body>
+<div class="testbar">Test page · black background · not the live site</div>
+<div id="the-collection"></div>
+<script src="collection.js"></script>
+<script>
+// dress the site in the black theme as soon as it has drawn itself
+(async () => {
+  const css = await fetch('dark_theme.css?v=' + Date.now()).then(r => r.text());
+  const add = () => { const R = window.__COLLECTION_ROOT; if (!R) return setTimeout(add, 50);
+    const s = document.createElement('style'); s.id = 'dark-theme'; s.textContent = css; R.appendChild(s); };
+  add();
+})();
+</script>
+</body></html>
