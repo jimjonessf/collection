@@ -6,17 +6,20 @@
 .chip.nchip.mini.cbw[aria-pressed="false"],.chip.nchip.gk-wht[aria-pressed="false"],
 .chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"]{background:#121215;box-shadow:none}
 .chip.nchip[aria-pressed="false"]::before,.chip.nchip[aria-expanded="false"]::before,.chip.nchip.fav.top[aria-pressed="false"]::before,
-.chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"]::before{border:2.2px solid #232328;box-shadow:0 0 0 .7px #4a4a52,inset 0 0 0 .7px #4a4a52}
-.chip.nchip[aria-pressed="false"] .w,.chip.nchip[aria-expanded="false"] .w,.chip.nchip.fav[aria-pressed="false"] .w.fw{color:#1b1b1f;-webkit-text-stroke:.8px #8c8c94;text-shadow:none}
-.chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"]{color:#1b1b1f;-webkit-text-stroke:.8px #8c8c94}
-.chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"] small{-webkit-text-stroke:.6px #7c7c84}
-.chip.nchip[aria-expanded="false"] .arw path{stroke:#6a6a72}
-.chip.nchip.mini[aria-pressed="false"] svg.ic,.chip.nchip.fav[aria-pressed="false"] svg.st{stroke:#6a6a72}
-.chip.nchip.mini[aria-pressed="false"] .L,.chip.nchip.mini[aria-pressed="false"] .soul{-webkit-text-stroke:1px #6a6a72}
-.chip.nchip.mini[aria-pressed="false"] .spk::before,.chip.nchip.mini[aria-pressed="false"] .spk::after,.chip.nchip.mini[aria-pressed="false"] .soul::before,.chip.nchip.mini[aria-pressed="false"] .soul::after{color:#55555c}
+.chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"]::before{border:2.2px solid #3a3a41;box-shadow:0 0 0 .7px #9a9aa3,inset 0 0 0 .7px #9a9aa3}
+.chip.nchip[aria-pressed="false"] .w,.chip.nchip[aria-expanded="false"] .w,.chip.nchip.fav[aria-pressed="false"] .w.fw{color:#77777f;-webkit-text-stroke:.8px #c4c4cc;text-shadow:none}
+.chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"]{color:#77777f;-webkit-text-stroke:.8px #c4c4cc}
+.chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"] small{-webkit-text-stroke:.6px #b4b4bc}
+.chip.nchip[aria-expanded="false"] .arw path{stroke:#a4a4ac}
+.chip.nchip.mini[aria-pressed="false"] svg.ic,.chip.nchip.fav[aria-pressed="false"] svg.st{stroke:#a4a4ac}
+.chip.nchip.mini[aria-pressed="false"] .L,.chip.nchip.mini[aria-pressed="false"] .soul{-webkit-text-stroke:1px #a4a4ac}
+.chip.nchip.mini[aria-pressed="false"] .spk::before,.chip.nchip.mini[aria-pressed="false"] .spk::after,.chip.nchip.mini[aria-pressed="false"] .soul::before,.chip.nchip.mini[aria-pressed="false"] .soul::after{color:#8c8c94}
 .chip.nchip.fav.top[aria-pressed="false"]{background:#121215}
 .chip.nchip[aria-pressed="false"]:hover,.chip.nchip[aria-expanded="false"]:hover,.chip.nchip.fav.top[aria-pressed="false"]:hover,
 .chips[data-kind] .chip:not(.nchip):not(.row-more)[aria-pressed="false"]:hover{background:#1c1c21}
 /* green BestEverAlbums numbers: brighter on black */
 .beamini b{color:#4be37f;text-shadow:0 0 2px rgba(75,227,127,.9),0 0 7px rgba(75,227,127,.5)}
 .beamini.top b{border-color:#4be37f}
+/* album titles under each cover: full bright white, kept above the cover shadow */
+.meta-row{position:relative;z-index:2}
+.meta .t{color:#fff;-webkit-text-fill-color:#fff;font-weight:700}
