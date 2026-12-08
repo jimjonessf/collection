@@ -20,11 +20,19 @@ TODAY = dt.date.today()
 FIRST_YEAR = TODAY.year - 11          # New Releases shows the last 12 years, this year included
 RECHECK_MISSING_DAYS = 30            # artists MusicBrainz couldn't match are tried again after a month
 # names MusicBrainz knows an artist by today (the band renamed itself)
-SEARCH_AS = {"Dixie Chicks": "The Chicks"}
+SEARCH_AS = {"Dixie Chicks": "The Chicks", "Yaz": "Yazoo", "John Cougar": "John Mellencamp",
+             "Jello Biafra": "Jello Biafra and the Guantanamo School of Medicine"}
+# names with several artists in them ("Freddie Gibbs & Madlib", "Lee Perry And His Upsetters"), split into the artists
+SPLIT = re.compile(r"\s*(?:,|&|\+|/|\band\b|\bwith\b|\bfeaturing\b|\bfeat\.|\bmeets\b)\s*", re.I)
+# words a backing group adds to its leader's name ("Isao Suzuki Trio", "Dick Bright Orchestra")
+LEADER = re.compile(r"\s+(?:trio|quartet|quintet|sextett?e?|orchestra|band|all[- ]?stars)$", re.I)
+MATCH_VERSION = 2   # Dec 8, 2026: better artist matching (more candidates, "The", aliases, artists credited together)
 # archival releases (old recordings put out now) and classical works are left out of New Releases and Reissues
 ARCHIVAL = re.compile(r"\b(unreleased|outtakes?|rarities|from the vaults?|the vaults?|archives?|archival|broadcasts?|bbc sessions|radio sessions|"
                       r"bootleg series|demos?|lost (?:\w+ )?(?:tapes|recordings|sessions|album|reels|concerts?|broadcasts?)|previously unissued)\b|\bcomplete\b.*\bsessions?\b", re.I)
 LIVEISH = re.compile(r"\b(live|sessions?|concerts?|recordings?|tour|at the|in concert)\b", re.I)
+# classical works by their titles (composer names alone don't count: "Black Mozart" by Jon Batiste isn't classical)
+CLASSICAL_WORK = re.compile(r"\b(symphon(y|ies)|concertos?|sonatas?|op\.\s?\d|opus \d|bwv|requiem|cantatas?|string quartets?|oratorio)\b", re.I)
 CLASSICAL = re.compile(r"\b(symphon(y|ies|ic)|concertos?|sonatas?|op\.\s?\d|opus \d|bwv|requiem|cantatas?|string quartets?|oratorio|beethoven|mozart|bach|"
                        r"chopin|brahms|vivaldi|tchaikovsky|dvo[rř][aá]k|debussy|handel|schubert|mahler|haydn|rachmaninoff|stravinsky)\b", re.I)
 
@@ -84,21 +92,86 @@ def end_year(a):
     return int(e[:4]) if e[:4].isdigit() else 0
 
 
-def find_artist(name, known):
+def search_artists(name):
+    """MusicBrainz artists called this (by name or alias, with or without "The"). None when MusicBrainz didn't answer."""
+    base = re.sub(r"\s*\([^)]*\)\s*$", "", str(name)).strip()       # "The Cult (Las Vegas)" -> "The Cult"
+    want, out, seen, answered = fold(base), [], set(), False
+    for v in dict.fromkeys([base, re.sub(r"^the\s+", "", base, flags=re.I)]):
+        q = v.replace("\\", " ").replace('"', " ")
+        d = mb("artist/", {"query": f'artist:"{q}" OR alias:"{q}"', "limit": 25})
+        if d is None:
+            continue
+        answered = True
+        for a in d.get("artists", []):
+            if a["id"] in seen:
+                continue
+            seen.add(a["id"])
+            names = [a.get("name", ""), a.get("sort-name", "")] + [x.get("name", "") for x in a.get("aliases", []) or []]
+            if any(fold(n) == want for n in names):
+                out.append(a)
+    return out if answered else None
+
+
+def groups_of(mbid, pages=3):
+    """Up to 300 of an artist's release groups (their own and ones made with others), with who is credited. None if no answer."""
+    out, offset = [], 0
+    for _ in range(pages):
+        d = mb("release-group", {"artist": mbid, "inc": "artist-credits", "limit": 100, "offset": offset})
+        if d is None:
+            return out or None
+        g = d.get("release-groups", [])
+        out += g
+        offset += len(g)
+        if not g or offset >= d.get("release-group-count", 0):
+            break
+    return out
+
+
+def credited(g):
+    return [c["artist"]["id"] for c in g.get("artist-credit", []) or [] if isinstance(c, dict) and c.get("artist")]
+
+
+def find_artist(name, known, taken=()):
     """The MusicBrainz artist with this name who also made at least one album we know of (so a namesake isn't picked).
-    Returns (id, year the artist ended or 0)."""
+    Returns (info, answered): info is {"mbid", "end"}; for artists credited together ("Freddie Gibbs & Madlib") it is the first
+    artist plus "with": the others, so only albums they made together count; {"same": True} when that is just an artist already
+    checked under another name. answered is False when MusicBrainz didn't answer (try again next week)."""
     name = SEARCH_AS.get(name, name)
-    q = str(name).replace("\\", " ").replace('"', '\\"')
-    d = mb("artist/", {"query": f'artist:"{q}"', "limit": 8}) or {}
-    want = fold(name)
-    cands = [a for a in d.get("artists", [])
-             if int(a.get("score", 0)) >= 90 and any(fold(n) == want for n in [a.get("name", "")] + [x.get("name", "") for x in a.get("aliases", []) or []])]
-    for a in cands[:3]:
-        g = mb("release-group", {"artist": a["id"], "limit": 100}) or {}
-        titles = {bare(x.get("title", "")) for x in g.get("release-groups", [])} | {fold(x.get("title", "")) for x in g.get("release-groups", [])}
-        if titles & known:
-            return a["id"], end_year(a)
-    return None, 0
+    cands = search_artists(name)
+    if cands is None:
+        return None, False
+    for a in cands[:8]:
+        g = groups_of(a["id"])
+        if g is None:
+            return None, False
+        if any({fold(x.get("title", "")), bare(x.get("title", ""))} & known for x in g):
+            return ({"same": True} if a["id"] in taken else {"mbid": a["id"], "end": end_year(a)}), True
+    # several artists in one name: find the first one, then see who they made our albums with
+    plain = re.sub(r"\s*\([^)]*\)\s*$", "", str(name))
+    parts = [p.strip() for p in SPLIT.split(plain) if p and p.strip()]
+    lead = LEADER.sub("", parts[0]) if parts else ""
+    if not lead or (len(parts) < 2 and lead == parts[0]):
+        return None, True
+    cands = search_artists(lead)
+    if cands is None:
+        return None, False
+    for a in cands[:8]:
+        g = groups_of(a["id"])
+        if g is None:
+            return None, False
+        hits = [x for x in g if {fold(x.get("title", "")), bare(x.get("title", ""))} & known]
+        if not hits:
+            continue
+        # the album they made together: the others credited on it must be the other names in ours
+        rest = {fold(re.sub(r"^(?:his|her|their)\s+", "", LEADER.sub("", p), flags=re.I)) for p in parts[1:]}
+        def partners(x):
+            return {c["artist"]["id"] for c in x.get("artist-credit", []) or [] if isinstance(c, dict) and c.get("artist")
+                    and c["artist"]["id"] != a["id"] and (fold(c["artist"].get("name", "")) in rest or fold(c.get("name", "")) in rest)}
+        others = next((sorted(partners(x)) for x in hits if partners(x)), [])
+        if others:
+            return {"mbid": a["id"], "with": others, "end": end_year(a)}, True
+        return ({"same": True} if a["id"] in taken else {"mbid": a["id"], "end": end_year(a)}), True
+    return None, True
 
 
 def kind_ok(g):
@@ -107,11 +180,14 @@ def kind_ok(g):
     return g.get("primary-type") == "Album" and set(sec) <= {"Live"}
 
 
-def albums_of(mbid):
-    """New studio and live albums (first released from FIRST_YEAR on)."""
+def albums_of(mbid, together=None):
+    """New studio and live albums (first released from FIRST_YEAR on). together: other artists who must be credited too."""
     out, offset = [], 0
     while True:
-        d = mb("release-group", {"artist": mbid, "type": "album", "limit": 100, "offset": offset})
+        q = {"artist": mbid, "type": "album", "limit": 100, "offset": offset}
+        if together:
+            q["inc"] = "artist-credits"
+        d = mb("release-group", q)
         if not d:
             return None if offset == 0 else out
         groups = d.get("release-groups", [])
@@ -119,6 +195,8 @@ def albums_of(mbid):
             date = g.get("first-release-date") or ""
             if not kind_ok(g) or not date[:4].isdigit():
                 continue
+            if together and not set(together) <= set(credited(g)):
+                continue          # an album by just one of them
             if int(date[:4]) < FIRST_YEAR or date > TODAY.isoformat():
                 continue          # too old to matter here, or not out yet
             a = {"title": g["title"], "date": date, "year": int(date[:4]), "mb": g["id"]}
@@ -211,6 +289,8 @@ def main():
     recent = (TODAY - dt.timedelta(days=90)).isoformat()   # the weekly email lists only albums out in the last 3 months
     report = {"new": [], "live": []}
     found_ids, albums = state.get("artists", {}), state.get("albums", {})
+    if state.get("match_version", 1) < MATCH_VERSION:     # matching got better: look again for every artist not found before
+        found_ids = {k: v for k, v in found_ids.items() if v.get("mbid")}
     started = time.time()
     sp = Spotify()
     # artists checked longest ago go first, so a run that runs out of time is finished by the next one
@@ -223,28 +303,33 @@ def main():
             break
         info = found_ids.get(key, {})
         tracked = bool(info.get("mbid"))   # an artist checked for the first time reports nothing (it's all old news)
+        if info.get("same"):
+            continue                      # the same artist as another name in the collection: checked there
         if not info.get("mbid"):
             tried = info.get("tried", "")
-            if tried and (TODAY - dt.date.fromisoformat(tried)).days < RECHECK_MISSING_DAYS and key not in SEARCH_AS:
+            if tried and (TODAY - dt.date.fromisoformat(tried)).days < RECHECK_MISSING_DAYS:
                 continue
-            mbid, ended = find_artist(artists[key].get("name") or key, known.get(key, set()) - {""})
-            info = {"mbid": mbid, "end": ended} if mbid else {"tried": TODAY.isoformat()}
+            taken = {v["mbid"] for k, v in found_ids.items() if k != key and v.get("mbid") and not v.get("with")}
+            res, answered = find_artist(artists[key].get("name") or key, known.get(key, set()) - {""}, taken)
+            if not answered:
+                continue                  # MusicBrainz didn't answer: try again next week
+            info = res or {"tried": TODAY.isoformat()}
             found_ids[key] = info
-            if not mbid:
+            if not info.get("mbid"):
                 continue
         if "end" not in info:          # artists matched before this was tracked: look up once when they stopped
             info["end"] = end_year(mb("artist/" + info["mbid"], {}))
         if key in classical:
             albums.pop(key, None)
             continue                      # classical composers and orchestras: not part of New Releases
-        got = albums_of(info["mbid"])
+        got = albums_of(info["mbid"], info.get("with"))
         if got is None:
             continue                      # MusicBrainz didn't answer: keep last week's list
         old = {a["mb"]: a for a in albums.get(key, [])}
         new_live = []
         for a in got:
             # archival: put out after the artist died or broke up, or an old recording by its title ("Live in Paris (1971)", "The Lost Tapes")
-            if (info.get("end") and a["year"] > info["end"]) or archival_title(a["title"], a["year"]) or CLASSICAL.search(a["title"]):
+            if (info.get("end") and a["year"] > info["end"]) or archival_title(a["title"], a["year"]) or CLASSICAL_WORK.search(a["title"]):
                 a["archival"] = True
             prev = old.get(a["mb"])
             if prev is None:
@@ -293,7 +378,7 @@ def main():
         if i % 50 == 0:
             print(f"  {i}/{len(names)}")
     write_email(report, artists)
-    out = {"version": 2, "updated": TODAY.isoformat(), "first_year": FIRST_YEAR, "artists": found_ids, "albums": albums}
+    out = {"version": 2, "match_version": MATCH_VERSION, "updated": TODAY.isoformat(), "first_year": FIRST_YEAR, "artists": found_ids, "albums": albums}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(out, open(OUT, "w"), indent=0, ensure_ascii=False, sort_keys=True)
     total = sum(len(v) for v in albums.values())
@@ -327,7 +412,9 @@ def write_email(report, artists):
                 best[a["mb"]] = (key, a)
         items = sorted(best.values(), key=lambda x: (fold(artists.get(x[0], {}).get("name") or x[0]), x[1]["title"]))
         out += [f"## {title}", ""] + ([line(key, a, extra(a)) for key, a in items] or ["None this week."]) + [""]
-    out += ["See every year's lists on [The Collection](https://mrjonessf.com/music) under New Releases."]
+    out += ["See every year's lists on [The Collection](https://mrjonessf.com/music) under New Releases.", "",
+            # naming the owner makes GitHub send this as a "mention" email, which arrives even when emails for watched repositories are off
+            "@" + (os.environ.get("GITHUB_REPOSITORY_OWNER") or "jimjonessf")]
     open(path, "w").write("\n".join(out) + "\n")
     print(f"Weekly email: {len(report['new'])} new, {len(report['live'])} live.")
 
