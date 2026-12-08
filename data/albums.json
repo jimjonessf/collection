@@ -217695,5 +217695,271 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "rpm": "33"
+ },
+ {
+  "id": "CD0451",
+  "artist": "Child Seat",
+  "title": "Dancing At The Disco",
+  "year": 2024,
+  "label": "Moonboot! Records",
+  "catno": "MB002",
+  "edition": "CD",
+  "reissue": "",
+  "type": "Studio Album",
+  "discs": "",
+  "acquired": "2026-12-07",
+  "discogs": "https://www.discogs.com/release/36888083-Child-Seat-Dancing-At-The-Disco",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Alt-Pop",
+   "Indie Pop",
+   "Dream Pop"
+  ],
+  "notes": "CDr",
+  "cover": "covers/CD0451.jpg",
+  "released": "2024",
+  "wiki": "",
+  "personnel": [
+   "Josiah Mazzaschi – producer, recording, mixing, mastering",
+   "Madeleine Mathews – band member",
+   "Josiah Mazzaschi – band member",
+   "Allison Loewe – backing vocals"
+  ],
+  "artistKey": "Child Seat",
+  "spAlbum": "2UBtbvTqeCNPd2RXndEYtA",
+  "vinylColor": "",
+  "medium": "CD",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Intro",
+    "d": "1:15",
+    "sp": "4btl8dPOix6gHay2S43eHa",
+    "src": "Discogs"
+   },
+   {
+    "p": "2",
+    "t": "Something Good",
+    "d": "3:25",
+    "sp": "1fCANLIMPlssgEqy0kJel5",
+    "src": "Discogs"
+   },
+   {
+    "p": "3",
+    "t": "Money",
+    "d": "3:38",
+    "sp": "7dvGuYP8y982s8tOrzFgsd",
+    "src": "Discogs"
+   },
+   {
+    "p": "4",
+    "t": "Dancing At The Disco",
+    "d": "3:43",
+    "sp": "0ObbTtCrtzFoCqwPPYo0sN",
+    "src": "Discogs"
+   },
+   {
+    "p": "5",
+    "t": "Fool For Love",
+    "d": "4:33",
+    "sp": "0hVQPOrIZMAXmDbZBFfDCF",
+    "src": "Discogs"
+   },
+   {
+    "p": "6",
+    "t": "Anymore",
+    "d": "4:01",
+    "sp": "5bJ5eFuFqnw6yIYyJTMXSA",
+    "src": "Discogs"
+   },
+   {
+    "p": "7",
+    "t": "I Used To Turn You On",
+    "d": "4:07",
+    "sp": "3mD5wjesGBT2UvJNzzEYMG",
+    "src": "Discogs"
+   },
+   {
+    "p": "8",
+    "t": "Fever",
+    "d": "3:41",
+    "sp": "2lP2wPIpqEaDJBjjdxD8Tp",
+    "src": "Discogs"
+   },
+   {
+    "p": "9",
+    "t": "Know Me Now",
+    "d": "3:40",
+    "sp": "5qCz0K5JcQLFVvH3HNNNNK",
+    "src": "Discogs"
+   },
+   {
+    "p": "10",
+    "t": "Fucking Up A Good Thing",
+    "d": "4:09",
+    "sp": "1M3HsaK3PyIdwwe389NLcV",
+    "src": "Discogs"
+   },
+   {
+    "p": "11",
+    "t": "Dirty Thoughts",
+    "d": "3:15",
+    "sp": "05c6N48WfqL2eCpMtOAEYa",
+    "src": "Discogs"
+   },
+   {
+    "p": "12",
+    "t": "Out Of Time",
+    "d": "3:32",
+    "sp": "458dqwK11MdztRZ2OWVzvl",
+    "src": "Discogs"
+   },
+   {
+    "p": "13",
+    "t": "Sad Voyage",
+    "d": "4:37",
+    "sp": "1yT0WnCZ6I3A249ZiqviHQ",
+    "src": "Discogs"
+   }
+  ]
+ },
+ {
+  "id": "CD0452",
+  "artist": "Child Seat",
+  "title": "Hyperphantasia",
+  "year": 2026,
+  "label": "Moonboot! Records",
+  "catno": "MB003",
+  "edition": "CD",
+  "reissue": "",
+  "type": "Studio Album",
+  "discs": "",
+  "acquired": "2026-12-07",
+  "discogs": "https://www.discogs.com/release/36888421-Child-Seat-Hyperphantasia",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Alt-Pop",
+   "Indie Pop",
+   "Dream Pop"
+  ],
+  "notes": "",
+  "cover": "covers/CD0452.jpg",
+  "released": "2026",
+  "wiki": "",
+  "personnel": [
+   "Madeleine Mathews – band member, album art design",
+   "Josiah Mazzaschi – band member",
+   "Allison Loewe – backing vocals"
+  ],
+  "artistKey": "Child Seat",
+  "spAlbum": "5CYJTgHJmvWqjFBz0zapbJ",
+  "vinylColor": "",
+  "medium": "CD",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Hyperphantasia",
+    "d": "3:19",
+    "sp": "5JlFkcRV5U838Jr1Y7LGo5",
+    "src": "Discogs"
+   },
+   {
+    "p": "2",
+    "t": "Heart To Heart",
+    "d": "3:21",
+    "sp": "0dcKq9v0T9vGQcUXSlFikQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "3",
+    "t": "Stress",
+    "d": "3:41",
+    "sp": "4eLPmL3RZVkxkSnuzud78T",
+    "src": "Discogs"
+   },
+   {
+    "p": "4",
+    "t": "Magic For Myself",
+    "d": "3:57",
+    "sp": "2VLRGgBStqcPbU0a0TKeqj",
+    "src": "Discogs"
+   },
+   {
+    "p": "5",
+    "t": "Love Drug",
+    "d": "4:27",
+    "sp": "3Lz5xN9tSHKJsGvRe5FogX",
+    "src": "Discogs"
+   },
+   {
+    "p": "6",
+    "t": "Killing Energy",
+    "d": "3:59",
+    "sp": "5EwHQZYUtAJORHnU4F7n4s",
+    "src": "Discogs"
+   },
+   {
+    "p": "7",
+    "t": "My Broken Heart",
+    "d": "3:55",
+    "sp": "6lLLUWo46muaFXSNKwQKP0",
+    "src": "Discogs"
+   },
+   {
+    "p": "8",
+    "t": "Green Light",
+    "d": "3:51",
+    "sp": "5D4PgNQ9UvPwOdeSJ9Dhn6",
+    "src": "Discogs"
+   },
+   {
+    "p": "9",
+    "t": "Never Gonna Be You",
+    "d": "4:04",
+    "sp": "1SC7iWOFuysMYtRtOcpzjr",
+    "src": "Discogs"
+   },
+   {
+    "p": "10",
+    "t": "Make You Regret It",
+    "d": "3:38",
+    "sp": "3cQXlMDcyrdBuh4gfRQm2p",
+    "src": "Discogs"
+   },
+   {
+    "p": "11",
+    "t": "Do You Love Me Anymore?",
+    "d": "4:30",
+    "sp": "4JHEX1i5obpPiwBHDgErzg",
+    "src": "Discogs"
+   },
+   {
+    "p": "12",
+    "t": "Give It Up",
+    "d": "3:37",
+    "sp": "6CUbQ5ipSDJsK3WffhCuSI",
+    "src": "Discogs"
+   },
+   {
+    "p": "13",
+    "t": "Going Through The Motions",
+    "d": "4:24",
+    "sp": "0pWg2A0KYiqww2XK3yoPWk",
+    "src": "Discogs"
+   },
+   {
+    "p": "14",
+    "t": "Sweet Lies",
+    "d": "3:57",
+    "sp": "42p7AnPzZcUslXzBd6F5mk",
+    "src": "Discogs"
+   }
+  ]
  }
 ]
