@@ -191457,17 +191457,19 @@
   "artist": "Elvis Presley",
   "title": "Elvis' Golden Records",
   "year": 1958,
-  "label": "RCA Victor",
-  "catno": "LPM-1707",
-  "edition": "",
-  "reissue": "",
+  "label": "RCA",
+  "catno": "XLPE-1707",
+  "edition": "Reissue",
+  "reissue": 1978,
   "type": "Compilation",
   "personnel": [],
   "discs": "",
   "acquired": "2022-01-01",
-  "discogs": "https://www.discogs.com/release/1335462-Elvis-Presley-Elvis-Golden-Records",
+  "discogs": "https://www.discogs.com/release/2971070-Elvis-Presley-Elvis-Golden-Records",
   "genres": [
-   "Rock"
+   "Rock",
+   "Blues",
+   "Pop"
   ],
   "styles": [
    "Rock & Roll",
@@ -191580,7 +191582,7 @@
   "about": "An RCA Victor collection of Elvis Presley's hit singles from 1956 and 1957, released in March 1958 and often described as rock and roll's first greatest hits album. It peaked at number three on the Billboard pop albums chart and later earned multi-platinum certification.",
   "artistKey": "Elvis Presley",
   "spAlbum": "5hL3clqzt39jpLwmrmUT35",
-  "vinylColor": "",
+  "vinylColor": "Gold",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/79/3f/f6793f98-3807-89d4-929f-531e1ca56ed4/886444095471.jpg/1400x1400bb.jpg",
   "rpm": "33"
@@ -207674,7 +207676,7 @@
   "catno": "BS 2623",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "5th Studio Album",
   "personnel": [
    "Bob Ezrin – producer",
    "Rockin' Reggie Vincent – guitar, vocals"
@@ -207688,7 +207690,7 @@
   "styles": [
    "Hard Rock"
   ],
-  "notes": "",
+  "notes": "Original pressing, without the paper panties",
   "cover": "covers/ALB1248.jpg",
   "tracks": [
    {
@@ -207761,7 +207763,8 @@
   "artistKey": "Alice Cooper",
   "spAlbum": "0zKjnOsXxs63unPR6TWoHq",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "rpm": "33"
  },
  {
   "id": "ALB1249",
@@ -208106,20 +208109,21 @@
   "artist": "Radiohead",
   "title": "Pablo Honey",
   "year": 1993,
-  "label": "Capitol Records",
-  "catno": "PCS 7360",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "label": "XL Recordings",
+  "catno": "XLLP779",
+  "edition": "Reissue",
+  "reissue": 2016,
+  "type": "Debut Album",
   "personnel": [],
   "discs": "",
   "acquired": "2026-11-08",
-  "discogs": "https://www.discogs.com/release/12055207-Radiohead-Pablo-Honey",
+  "discogs": "https://www.discogs.com/release/8765909-Radiohead-Pablo-Honey",
   "genres": [
    "Rock"
   ],
   "styles": [
-   "Alternative Rock"
+   "Alternative Rock",
+   "Indie Rock"
   ],
   "notes": "",
   "cover": "covers/ALB1252.jpg",
@@ -208214,13 +208218,14 @@
   "about": "Pablo Honey is the debut studio album by the English rock band Radiohead, released on 22 February 1993 in the UK by Parlophone and on 20 April 1993 in the US by Capitol Records. It was produced by Sean Slade, Paul Q. Kolderie and Radiohead's co-manager Chris Hufford. Radiohead formed in 1985 at Abingdon School in Abingdon, Oxfordshire, and signed a recording contract with EMI in 1991. Their debut EP, Drill (1992), achieved little success.",
   "artistKey": "Radiohead",
   "spAlbum": "3gBVdu4a1MMJVMy6vwPEb8",
-  "vinylColor": "Yellow",
+  "vinylColor": "",
   "medium": "Vinyl",
   "ct": [
    "plant",
    "food",
    "yellow"
-  ]
+  ],
+  "rpm": "33"
  },
  {
   "id": "ALB1253",
@@ -208540,7 +208545,7 @@
   "catno": "SD 8275",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "Debut Album",
   "personnel": [
    "Brad Shapiro – producer",
    "Dave Crawford – producer",
@@ -208654,7 +208659,8 @@
   "ct": [
    "faces",
    "black_white"
-  ]
+  ],
+  "rpm": "33"
  },
  {
   "id": "ALB1257",
@@ -217464,5 +217470,230 @@
    "faces",
    "red"
   ]
+ },
+ {
+  "id": "ALB1284",
+  "artist": "Elvis Presley",
+  "title": "Pure Gold",
+  "year": 1975,
+  "label": "RCA",
+  "catno": "ANL1-0971(e)",
+  "edition": "Original",
+  "reissue": "",
+  "type": "Compilation",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-07",
+  "discogs": "https://www.discogs.com/release/2285720-Elvis-Presley-Pure-Gold",
+  "genres": [
+   "Pop",
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll",
+   "Rhythm & Blues",
+   "Ballad",
+   "Vocal"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1284.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Kentucky Rain",
+    "d": "3:20",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "Fever",
+    "d": "3:33",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "It's Impossible",
+    "d": "2:50",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "Jailhouse Rock",
+    "d": "2:30",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "A5",
+    "t": "Don't Be Cruel",
+    "d": "2:03",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "I Got A Woman",
+    "d": "2:24",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "All Shook Up",
+    "d": "1:58",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "Loving You",
+    "d": "2:15",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "B4",
+    "t": "In The Ghetto",
+    "d": "2:44",
+    "sp": "",
+    "src": "Discogs"
+   },
+   {
+    "p": "B5",
+    "t": "Love Me Tender",
+    "d": "2:45",
+    "sp": "",
+    "src": "Discogs"
+   }
+  ],
+  "released": "1975-03",
+  "wiki": "",
+  "about": "Pure Gold is a 1975 budget compilation of Elvis Presley hits on RCA, mixing 1950s rock and roll with later recordings such as \"Kentucky Rain\", \"In the Ghetto\" and \"It's Impossible\".",
+  "artistKey": "Elvis Presley",
+  "spAlbum": "",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33"
+ },
+ {
+  "id": "ALB1285",
+  "artist": "Roxy Music",
+  "title": "Avalon",
+  "year": 1982,
+  "label": "Warner Bros. Records",
+  "catno": "1-23686",
+  "edition": "Original",
+  "reissue": "",
+  "type": "8th Studio Album",
+  "personnel": [
+   "Rhett Davies – producer",
+   "Roxy Music – producer",
+   "Bob Clearmountain – mixing",
+   "Bryan Ferry – vocals, keyboards",
+   "Phil Manzanera – guitar",
+   "Andy Mackay – saxophone",
+   "Neil Hubbard – guitar",
+   "Alan Spenner – bass",
+   "Neil Jason – bass",
+   "Andy Newmark – drums",
+   "Jimmy Maelen – percussion",
+   "Fonzi Thornton – backing vocals"
+  ],
+  "discs": "",
+  "acquired": "2026-12-07",
+  "discogs": "https://www.discogs.com/release/332617-Roxy-Music-Avalon",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Art Rock"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1285.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "More Than This",
+    "d": "4:31",
+    "sp": "6N7gPTru90HYLRUIVDQ185",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "The Space Between",
+    "d": "4:28",
+    "sp": "45UhvXm5P2bXBJfmG4h0yW",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "Avalon",
+    "d": "4:15",
+    "sp": "7iWIdiJlKvJ4PjFYVrWLUU",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "India",
+    "d": "1:45",
+    "sp": "2mFQ1UwlVpbzHSDv0qnioP",
+    "src": "Discogs"
+   },
+   {
+    "p": "A5",
+    "t": "While My Heart Is Still Beating",
+    "d": "3:26",
+    "sp": "1fcz0bjCaoAo4APleIRTut",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "The Main Thing",
+    "d": "3:53",
+    "sp": "0jVedBb3lT4SYV77zrDdeQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Take A Chance With Me",
+    "d": "4:41",
+    "sp": "1i7udkWd7YzALjdYQnzqvM",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "To Turn You On",
+    "d": "4:14",
+    "sp": "0y74BqFLkaMbhZtywFJ1I4",
+    "src": "Discogs"
+   },
+   {
+    "p": "B4",
+    "t": "True To Life",
+    "d": "4:22",
+    "sp": "78xp7CjJ3Uqxa44QAMdBWJ",
+    "src": "Discogs"
+   },
+   {
+    "p": "B5",
+    "t": "Tara",
+    "d": "1:27",
+    "sp": "5oMNDwCx1Lr9BSL4WkkazM",
+    "src": "Discogs"
+   }
+  ],
+  "released": "1982-05",
+  "wiki": "https://en.wikipedia.org/wiki/Avalon_(Roxy_Music_album)",
+  "about": "Avalon is the eighth and final studio album by Roxy Music, released in 1982. Its smooth, atmospheric sound, led by \"More Than This\" and the title track, made it one of the band's most successful records and a touchstone of sophisticated 1980s pop.",
+  "artistKey": "Roxy Music",
+  "spAlbum": "3JXODSjT9mUz2lIb4YIErw",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33"
  }
 ]
