@@ -207775,7 +207775,7 @@
   "catno": "6E-276",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "6th Studio Album",
   "personnel": [
    "David Malloy – backing vocals, producer",
    "Eddie Rabbitt – acoustic guitar, vocals, harmony vocals",
@@ -207877,7 +207877,8 @@
   "artistKey": "Eddie Rabbitt",
   "spAlbum": "0bZj1q5JoFdce7tg98qxs8",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "rpm": "33"
  },
  {
   "id": "ALB1250",
@@ -207888,7 +207889,7 @@
   "catno": "SD 16014",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "10th Studio Album",
   "personnel": [
    "Dave Bascombe – producer",
    "Genesis – producer",
@@ -208003,13 +208004,14 @@
   "artistKey": "Genesis",
   "spAlbum": "7ryVZ5ca6GM3FAkmlrymgv",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "rpm": "33"
  },
  {
   "id": "ALB1251",
   "artist": "Mahalia Jackson",
   "title": "Recorded Live In Europe During Her Latest Concert Tour",
-  "year": 1961,
+  "year": 1962,
   "label": "Columbia",
   "catno": "CS 8526",
   "edition": "Original",
@@ -208102,7 +208104,8 @@
   "artistKey": "Mahalia Jackson",
   "spAlbum": "6C6TywfXYklc8cs7d2GWW6",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "rpm": "33"
  },
  {
   "id": "ALB1252",
@@ -208896,7 +208899,8 @@
   "medium": "Vinyl",
   "ct": [
    "blue"
-  ]
+  ],
+  "rpm": "33"
  },
  {
   "id": "ALB1259",
@@ -209272,7 +209276,8 @@
   "medium": "Vinyl",
   "ct": [
    "black_white"
-  ]
+  ],
+  "rpm": "33"
  },
  {
   "id": "CD0429",
@@ -217961,5 +217966,90 @@
     "src": "Discogs"
    }
   ]
+ },
+ {
+  "id": "ALB1286",
+  "artist": "Lafayette Afro Rock Band",
+  "title": "Malik",
+  "year": 1975,
+  "label": "Strut",
+  "catno": "STRUT299LPB",
+  "edition": "Reissue",
+  "reissue": 2024,
+  "type": "2nd Studio Album",
+  "personnel": [
+   "Pierre Jaubert – producer"
+  ],
+  "discs": "",
+  "acquired": "2026-12-08",
+  "discogs": "https://www.discogs.com/release/31102739-The-Lafayette-Afro-Rock-Band-Malik",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Afrobeat",
+   "Funk"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1286.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Djungi",
+    "d": "5:32",
+    "sp": "39ZEZXmGQ3mA87JdlMzV7f",
+    "src": "Discogs"
+   },
+   {
+    "p": "A2",
+    "t": "Raff",
+    "d": "3:31",
+    "sp": "12WYeXSN2WWDMLkxkdO3QM",
+    "src": "Discogs"
+   },
+   {
+    "p": "A3",
+    "t": "Conga",
+    "d": "4:48",
+    "sp": "3ON7Hff9T4dMmXQcrugxHH",
+    "src": "Discogs"
+   },
+   {
+    "p": "A4",
+    "t": "Avi-Vo",
+    "d": "2:36",
+    "sp": "4Mb0CwjkopiNurWg3kRAMv",
+    "src": "Discogs"
+   },
+   {
+    "p": "B1",
+    "t": "Malik",
+    "d": "4:53",
+    "sp": "2b3AmIK9HGQnXr6GJ4gA33",
+    "src": "Discogs"
+   },
+   {
+    "p": "B2",
+    "t": "Darkest Light",
+    "d": "6:15",
+    "sp": "6eDVnsVgEAjMdcczx4mpoq",
+    "src": "Discogs"
+   },
+   {
+    "p": "B3",
+    "t": "Baba Hya",
+    "d": "5:19",
+    "sp": "1KwWTQMdo9yNv3gyr5DRQ5",
+    "src": "Discogs"
+   }
+  ],
+  "released": "1975",
+  "wiki": "",
+  "about": "Malik is a 1975 album by Lafayette Afro Rock Band, an American funk group based in Paris. Its heavy drum breaks, especially on \"Darkest Light\", were later sampled widely in hip hop.",
+  "artistKey": "Lafayette Afro Rock Band",
+  "spAlbum": "2ntrZv73irqeBCKaPGt7cT",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33"
  }
 ]

@@ -51727,5 +51727,20 @@
     "title": "Hyperphantasia"
    }
   ]
+ },
+ "Lafayette Afro Rock Band": {
+  "name": "Lafayette Afro Rock Band",
+  "wiki_url": "https://en.wikipedia.org/wiki/Lafayette_Afro_Rock_Band",
+  "summary": "American funk band from Long Island that moved to Paris in the early 1970s, mixing funk with African rhythms. Their 1970s records, recorded with producer Pierre Jaubert, became prized sources of hip hop samples.",
+  "studio_albums": [
+   {
+    "year": 1973,
+    "title": "Soul Makossa"
+   },
+   {
+    "year": 1975,
+    "title": "Malik"
+   }
+  ]
  }
 }
