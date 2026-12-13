@@ -5,7 +5,7 @@
 <style>html,body{background:#0a0a0b}body{margin:0;padding:0 max(16px,3vw) 40px;color:#f3f0ea}
 .testbar{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ff7a3d;text-align:center;padding:10px 0}</style></head>
 <body>
-<div class="testbar">Test page · Option B2 · home page only · album links are switched off</div>
+<div class="testbar">Test page · Option B2 · home and album pages · other links are switched off</div>
 <div id="the-collection"></div>
 <script src="b2.js"></script>
 <script>
@@ -113,15 +113,13 @@
     if (left) { f.scrollTop += dy; e.preventDefault(); }
   }, { passive: false });
 
-  // album pages and other links are switched off on this test page (play buttons still play)
+  // album pages open (album covers, titles, shelf spines, album links); other pages (artists, LIVE, TOP SONGS) stay switched off
+  const isAlbum = h => /^#(ALB|CD)\d+/.test(h || '');
   R.addEventListener('click', e => {
     const a = e.target.closest('a[href]');
-    if (a && !e.target.closest('.filters')) { e.preventDefault(); e.stopPropagation(); return; }
-    // album covers, titles and shelf spines would open album pages: off here (the small play buttons still play)
-    const card = e.target.closest('#grid > *, #decWall');
-    if (card && !e.target.closest('button')) { e.preventDefault(); e.stopPropagation(); }
+    if (a && !e.target.closest('.filters') && !isAlbum(a.getAttribute('href')) && a.getAttribute('href') !== '#' && !/^https?:/.test(a.getAttribute('href'))) { e.preventDefault(); e.stopPropagation(); }
   }, true);
-  window.addEventListener('hashchange', () => { if (location.hash && location.hash !== '#') history.replaceState(null, '', location.pathname); });
+  window.addEventListener('hashchange', () => { if (location.hash && location.hash !== '#' && !isAlbum(location.hash)) history.replaceState(null, '', location.pathname); });
 })();
 </script>
 </body></html>
