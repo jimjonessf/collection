@@ -17,15 +17,17 @@
   let shelfOn = false;
   const expanded = new Set();
   const openRows = new Set();
+  const reopened = {};
 
   const dress = () => {
     const wrap = R.querySelector('.wrap'); if (!wrap) return;
     wrap.classList.toggle('b2-shelf-on', shelfOn);
     const filters = R.querySelector('.wrap.home .filters'); if (!filters) return;
     // open every row ("expand") once, so all the buttons show
+    // (every time the site closes a row, open it again, so the buttons never reshuffle; at most a few times a second)
     filters.querySelectorAll('.row-more[aria-expanded="false"]').forEach(b => {
-      const k = b.dataset.k || '';
-      if (!expanded.has(k)) { expanded.add(k); b.click(); }
+      const k = b.dataset.k || '', now = Date.now();
+      if (!expanded.has(k) || now - (reopened[k] || 0) > 400) { expanded.add(k); reopened[k] = now; b.click(); }
     });
     // names under the icon buttons (genre, album cover)
     filters.querySelectorAll('.chips[data-kind="genre"] .rest > .chip.mini, .chips[data-kind="cover"] .rest > .chip.mini').forEach(b => {
