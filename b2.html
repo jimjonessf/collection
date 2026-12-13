@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Collection (Option B2 test)</title>
+<style>html,body{background:#0a0a0b}body{margin:0;padding:0 max(16px,3vw) 40px;color:#f3f0ea}
+.testbar{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ff7a3d;text-align:center;padding:10px 0}</style></head>
+<body>
+<div class="testbar">Test page · Option B2 · home page only · album links are switched off</div>
+<div id="the-collection"></div>
+<script src="b2.js"></script>
+<script>
+/* Option B2 test page: dresses the home page with b2.css and adds a few controls. Delete b2.html, b2.js and b2.css to remove it. */
+(async () => {
+  const css = await fetch('b2.css?v=' + Date.now()).then(r => r.text());
+  const R = await new Promise(res => { const t = () => window.__COLLECTION_ROOT ? res(window.__COLLECTION_ROOT) : setTimeout(t, 50); t(); });
+  const st = document.createElement('style'); st.id = 'b2-theme'; st.textContent = css; R.appendChild(st);
+  let shelfOn = false;
+  const expanded = new Set();
+
+  const dress = () => {
+    const wrap = R.querySelector('.wrap'); if (!wrap) return;
+    wrap.classList.toggle('b2-shelf-on', shelfOn);
+    const filters = R.querySelector('.wrap.home .filters'); if (!filters) return;
+    // open every row ("expand") once, so all the buttons show
+    filters.querySelectorAll('.row-more[aria-expanded="false"]').forEach(b => {
+      const k = b.dataset.k || '';
+      if (!expanded.has(k)) { expanded.add(k); b.click(); }
+    });
+    // names under the icon buttons (genre, album cover)
+    filters.querySelectorAll('.chips[data-kind="genre"] .rest > .chip.mini, .chips[data-kind="cover"] .rest > .chip.mini').forEach(b => {
+      const nx = b.nextElementSibling;
+      if (nx && nx.classList.contains('b2lab')) return;
+      const name = (b.getAttribute('title') || b.getAttribute('aria-label') || '').split(/ · |:/)[0];
+      const lab = document.createElement('div'); lab.className = 'b2lab'; lab.textContent = name; b.after(lab);
+    });
+    // genre/cover grids: a name follows each button, so put button + name in one cell
+    filters.querySelectorAll('.chips[data-kind="genre"] .rest, .chips[data-kind="cover"] .rest').forEach(rest => {
+      [...rest.children].forEach(el => { if (el.classList.contains('chip') && el.classList.contains('mini')) {
+        const cell = document.createElement('div'); cell.className = 'b2cell'; cell.style.cssText = 'display:flex;flex-direction:column;gap:4px;min-width:0';
+        const lab = el.nextElementSibling; el.before(cell); cell.append(el); if (lab && lab.classList.contains('b2lab')) cell.append(lab);
+      }});
+    });
+    // genre's long list of styles (opened by expand): its own scrolling box under the genre icons
+    filters.querySelectorAll('.chips[data-kind="genre"] .rest').forEach(rest => {
+      const loose = [...rest.children].filter(el => el.classList.contains('chip'));
+      if (!loose.length) return;
+      let box = rest.querySelector('.b2styles');
+      if (!box) { box = document.createElement('div'); box.className = 'b2styles'; rest.append(box); }
+      loose.forEach(el => box.append(el));
+    });
+    // top bar: "Filters" + Clear all
+    if (!filters.querySelector('.b2bar')) {
+      const bar = document.createElement('div'); bar.className = 'b2bar';
+      bar.innerHTML = '<span class="ttl">Filters</span><button class="b2btn org" type="button" id="b2clear">CLEAR ALL</button>';
+      filters.prepend(bar);
+      bar.querySelector('#b2clear').addEventListener('click', () => {
+        const allBtns = () => [...R.querySelectorAll('.wrap.home .chips > .chip[data-v=""][aria-pressed="false"]')];
+        const step = () => { const b = allBtns()[0]; if (b) { b.click(); setTimeout(step, 30); } };
+        step();
+      });
+    }
+    const anyOn = R.querySelectorAll('.wrap.home .chips > .chip[data-v=""][aria-pressed="false"]').length;
+    const cb = filters.querySelector('#b2clear'); if (cb) cb.disabled = !anyOn;
+    // Shelf View, under Media
+    if (!filters.querySelector('.b2shelf')) {
+      const sh = document.createElement('div'); sh.className = 'b2shelf';
+      sh.innerHTML = '<button class="b2btn blu" type="button" id="b2shelfBtn" aria-pressed="false">SHELF VIEW</button><small>Shows the matching albums on the shelf above the covers</small>';
+      filters.append(sh);
+      sh.querySelector('#b2shelfBtn').addEventListener('click', e => {
+        shelfOn = !shelfOn; e.currentTarget.setAttribute('aria-pressed', String(shelfOn));
+        R.querySelector('.wrap').classList.toggle('b2-shelf-on', shelfOn);
+        window.dispatchEvent(new Event('resize'));
+      });
+    }
+    const sb = filters.querySelector('#b2shelfBtn'); if (sb) sb.setAttribute('aria-pressed', String(shelfOn));
+  };
+  new MutationObserver(() => { clearTimeout(dress.t); dress.t = setTimeout(dress, 30); }).observe(R, { childList: true, subtree: true });
+  dress();
+
+  // album pages and other links are switched off on this test page (play buttons still play)
+  R.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (a && !e.target.closest('.filters')) { e.preventDefault(); e.stopPropagation(); return; }
+    // album covers, titles and shelf spines would open album pages: off here (the small play buttons still play)
+    const card = e.target.closest('#grid > *, #decWall');
+    if (card && !e.target.closest('button')) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
+  window.addEventListener('hashchange', () => { if (location.hash && location.hash !== '#') history.replaceState(null, '', location.pathname); });
+})();
+</script>
+</body></html>
