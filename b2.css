@@ -69,4 +69,4 @@
 .wrap.home .b2head .b2exp{grid-column:2;height:28px;padding:0 12px;font-size:10px;letter-spacing:.18em}
 .wrap.home .filter-row.b2-open .chips .rest{max-height:none!important}
 /* search, sort, LIVE and TOP SONGS stay put at the top while the album covers scroll */
-.wrap.home #view > .tools{position:sticky;top:0;z-index:20;align-self:start;background:#0a0a0b;padding-top:10px;padding-bottom:12px;margin-bottom:0;box-shadow:0 10px 14px -10px rgba(0,0,0,.9)}
+.wrap.home #view > .tools{position:sticky;top:0;z-index:20;align-self:start;background:#0a0a0b;padding-top:10px;padding-bottom:30px;margin-bottom:0;box-shadow:0 10px 14px -10px rgba(0,0,0,.9)}
