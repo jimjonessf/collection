@@ -40,14 +40,6 @@
         const lab = el.nextElementSibling; el.before(cell); cell.append(el); if (lab && lab.classList.contains('b2lab')) cell.append(lab);
       }});
     });
-    // genre's long list of styles (opened by expand): its own scrolling box under the genre icons
-    filters.querySelectorAll('.chips[data-kind="genre"] .rest').forEach(rest => {
-      const loose = [...rest.children].filter(el => el.classList.contains('chip'));
-      if (!loose.length) return;
-      let box = rest.querySelector('.b2styles');
-      if (!box) { box = document.createElement('div'); box.className = 'b2styles'; rest.append(box); }
-      loose.forEach(el => box.append(el));
-    });
     // top bar: "Filters" + Clear all
     if (!filters.querySelector('.b2bar')) {
       const bar = document.createElement('div'); bar.className = 'b2bar';

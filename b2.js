@@ -587,9 +587,7 @@ const GENRE_SIGNS = [
 const SIGN_GENRES = GENRE_SIGNS.map(x => x[0]);
 const signChosen = () => state.genre.find(g => SIGN_GENRES.includes(g)) || '';
 const genreSign = ([g, cls, big, inner], counts) => { const n = counts[g] || 0, ch = signChosen();
-  return ch   // once a sign is chosen, all twelve become full-size signs: the chosen one lit, the rest off; clicking it again goes back to the small pictures
-    ? `<button class="chip nchip blue gbig ${cls}" data-v="${esc(g)}" aria-pressed="${g === ch}" title="${esc(big)} · ${n} albums${g === ch ? ' (click to go back)' : ''}"${n || g === ch ? '' : ' disabled'}><span class="w sm" data-t="${esc(big)}">${esc(big)}</span></button>`
-    : `<button class="chip nchip blue mini ${cls}" data-v="${esc(g)}" aria-pressed="${!ch}" title="${esc(g === 'Rap' ? 'Hip Hop' : g)} · ${n} albums"${n ? '' : ' disabled'}>${inner}</button>`; };
+  return `<button class="chip nchip blue mini ${cls}" data-v="${esc(g)}" aria-pressed="${!ch || g === ch}" title="${esc(g === 'Rap' ? 'Hip Hop' : g)} · ${n} albums"${n || g === ch ? '' : ' disabled'}>${inner}</button>`; };
 const HIDE_DECADES = ['50s','60s'];
 const BEST_SHOWN = ['rs','apple','pitchfork'];
 function renderShelf(){
@@ -661,14 +659,14 @@ function renderShelf(){
           <button class="chip nchip blue" data-v="" aria-pressed="${!state.newyr.length}" aria-label="All"><span class="w" data-t="ALL">ALL</span></button>
           ${moreBtn('newyr')}
           <div class="rest">
-          ${NEW_YEARS().filter((y, i, all) => isOpen('newyr') || i >= all.length - 6 || state.newyr.includes(String(y))).map(y=>{ const n=ALBUMS.filter(a=>+a.year===y).length; return `<button class="chip" data-v="${y}" aria-pressed="${state.newyr.includes(String(y))}">${y}<small>${n}</small></button>`; }).join('')}
+          ${NEW_YEARS().filter((y, i, all) => isOpen('newyr') || i >= all.length - 6 || state.newyr.includes(String(y))).reverse().map(y=>{ const n=ALBUMS.filter(a=>+a.year===y).length; return `<button class="chip" data-v="${y}" aria-pressed="${state.newyr.includes(String(y))}">${y}<small>${n}</small></button>`; }).join('')}
           </div>
         </div></div>
       <div class="filter-row"><span class="label">Album Cover</span>
         <div class="chips" role="group" aria-label="Filter by album cover" data-kind="cover">
           <button class="chip nchip blue" data-v="" aria-pressed="${!state.cover.length}" aria-label="All"><span class="w" data-t="ALL">ALL</span></button>
           ${moreBtn('cover')}
-          <div class="rest">${COVER_ART.filter(c => c[0] !== 'naked' || isOpen('cover') || state.cover.includes('naked')).map(coverBtn).join('')}</div>
+          <div class="rest">${COVER_ART.filter(c => c[0] !== 'naked').map(coverBtn).join('')}</div>
         </div></div>
       ${state.person ? `<div class="filter-row"><span class="label">Personnel</span>
         <div class="chips"><button class="chip" id="clearPerson" aria-pressed="true" title="Show everyone">${esc(personOf(state.person).name)}<small>${personOf(state.person).ids.size}</small> ×</button></div></div>` : ''}
