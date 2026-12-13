@@ -6,10 +6,10 @@
 .meta .t{color:#fff;-webkit-text-fill-color:#fff;font-weight:700}
 
 /* ---- layout: filters on the left (300px), search, shelf and covers on the right ---- */
-.wrap.home #view{display:grid;grid-template-columns:336px minmax(0,1fr);column-gap:0;align-items:start}
-.wrap.home #view > :not(.filters){margin-left:36px}
-.wrap.home #view > *{grid-column:2;min-width:0}
-.wrap.home #view > .filters{grid-column:1;grid-row:1 / span 30;align-self:start;position:sticky;top:0;max-height:100vh;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;display:flex;flex-direction:column;gap:22px;margin:0;padding:8px 36px 40px 4px;box-sizing:border-box;border-right:1px solid #26262e;scrollbar-width:thin;scrollbar-color:#4a4a56 transparent}
+.wrap.home #view:has(> .filters){display:grid;grid-template-columns:336px minmax(0,1fr);column-gap:0;align-items:start}
+.wrap.home #view:has(> .filters) > :not(.filters){margin-left:36px}
+.wrap.home #view:has(> .filters) > *{grid-column:2;min-width:0}
+.wrap.home #view:has(> .filters) > .filters{grid-column:1;grid-row:1 / span 30;align-self:start;position:sticky;top:0;max-height:100vh;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;display:flex;flex-direction:column;gap:22px;margin:0;padding:8px 36px 40px 4px;box-sizing:border-box;border-right:1px solid #26262e;scrollbar-width:thin;scrollbar-color:#4a4a56 transparent}
 .wrap.home .tools{flex-wrap:wrap}
 .wrap.home .filter-row{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:0}
 .wrap.home .filter-row:has(.chips[data-kind="format"]){order:90}                      /* Media goes to the bottom */
@@ -58,8 +58,8 @@
 /* shelf off unless Shelf View is on (any number of albums) */
 .wrap.home:not(.b2-shelf-on) #decWall{height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden;border:0!important}
 @media (max-width:900px){
-  .wrap.home #view{display:block}
-  .wrap.home #view > .filters{border-right:0;padding-right:0}
+  .wrap.home #view:has(> .filters){display:block}
+  .wrap.home #view:has(> .filters) > .filters{border-right:0;padding-right:0}
 }
 .b2cell:has(.chip .w) .b2lab{display:none}
 
@@ -69,4 +69,7 @@
 .wrap.home .b2head .b2exp{grid-column:2;height:28px;padding:0 12px;font-size:10px;letter-spacing:.18em}
 .wrap.home .filter-row.b2-open .chips .rest{max-height:none!important}
 /* search, sort, LIVE and TOP SONGS stay put at the top while the album covers scroll */
-.wrap.home #view > .tools{position:sticky;top:0;z-index:20;align-self:start;background:#0a0a0b;padding-top:10px;padding-bottom:30px;margin-bottom:0;box-shadow:0 10px 14px -10px rgba(0,0,0,.9)}
+.wrap.home #view:has(> .filters) > .tools{position:sticky;top:0;z-index:20;align-self:start;background:#0a0a0b;padding-top:10px;padding-bottom:30px;margin-bottom:0;box-shadow:0 10px 14px -10px rgba(0,0,0,.9)}
+/* LIVE / TOP SONGS sort buttons: all lit, the ones not chosen a little dimmer */
+.live-sort button[aria-pressed="false"]{filter:brightness(.8) saturate(.9)}
+.live-sort button[aria-pressed="false"]:hover{filter:brightness(.95)}
