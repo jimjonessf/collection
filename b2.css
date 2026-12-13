@@ -9,7 +9,7 @@
 .wrap.home #view{display:grid;grid-template-columns:336px minmax(0,1fr);column-gap:0;align-items:start}
 .wrap.home #view > :not(.filters){margin-left:36px}
 .wrap.home #view > *{grid-column:2;min-width:0}
-.wrap.home #view > .filters{grid-column:1;grid-row:1 / span 30;align-self:start;position:sticky;top:0;max-height:100vh;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:22px;margin:0;padding:8px 36px 40px 4px;box-sizing:border-box;border-right:1px solid #26262e;scrollbar-width:thin;scrollbar-color:#4a4a56 transparent}
+.wrap.home #view > .filters{grid-column:1;grid-row:1 / span 30;align-self:start;position:sticky;top:0;max-height:100vh;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;display:flex;flex-direction:column;gap:22px;margin:0;padding:8px 36px 40px 4px;box-sizing:border-box;border-right:1px solid #26262e;scrollbar-width:thin;scrollbar-color:#4a4a56 transparent}
 .wrap.home .tools{flex-wrap:wrap}
 .wrap.home .filter-row{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:0}
 .wrap.home .filter-row:has(.chips[data-kind="format"]){order:90}                      /* Media goes to the bottom */

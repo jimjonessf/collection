@@ -99,14 +99,18 @@
   dress();
 
   // the mouse wheel to the LEFT of the filter column (the page margin) scrolls the filter column too
+  // While the column hasn't reached the top of the window yet (the big photo still shows), the wheel first moves the
+  // page, so the whole column comes into view; scrolling back up past the column's top brings the photo back.
   window.addEventListener('wheel', e => {
     const f = R.querySelector('.wrap.home .filters'); if (!f) return;
-    if (e.composedPath().includes(f)) return;                 // over the column itself: it scrolls on its own
     const r = f.getBoundingClientRect();
-    if (e.clientX < r.left && e.clientY >= r.top && e.clientY <= r.bottom) {
-      f.scrollTop += e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY;
-      e.preventDefault();
-    }
+    const over = e.composedPath().includes(f);
+    const left = !over && e.clientX < r.left && e.clientY >= r.top && e.clientY <= r.bottom;
+    if (!over && !left) return;
+    const dy = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY;
+    if (dy > 0 && r.top > 1) { window.scrollBy(0, Math.min(dy, r.top)); e.preventDefault(); return; }
+    if (dy < 0 && f.scrollTop <= 0) { window.scrollBy(0, dy); e.preventDefault(); return; }
+    if (left) { f.scrollTop += dy; e.preventDefault(); }
   }, { passive: false });
 
   // album pages and other links are switched off on this test page (play buttons still play)
