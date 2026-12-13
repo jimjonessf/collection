@@ -633,7 +633,7 @@ function renderShelf(){
           <div class="rest">
           ${(gc => GENRE_SIGNS.map(x => genreSign(x, gc)).join(''))(Object.fromEntries(genreList(genres)))}
           ${(() => { const word = ([g,n]) => `<button class="chip" data-v="${esc(g)}" aria-pressed="${state.genre.includes(g)}"${n?'':' disabled'}>${tagLabel(g)}<small>${n}</small></button>`;
-            const list = genreList(genres).filter(([g]) => g !== signChosen());   // a chosen sign's genre shows only as the sign at the top
+            const list = genreList(genres).filter(([g]) => !GENRE_SIGNS.some(x => x[0] === g));   // a chosen sign's genre shows only as the sign at the top
             return isOpen('genre') ? '<span class="gbreak" aria-hidden="true"></span>' + list.map(word).join('') + moreBtn('genre')
               : list.filter(([g]) => state.genre.includes(g)).map(word).join(''); })()}
           </div>

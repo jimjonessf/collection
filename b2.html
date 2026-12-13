@@ -52,7 +52,12 @@
       const open = openRows.has(kind);
       row.classList.toggle('b2-open', open);
       let btn = head.querySelector('.b2exp');
-      const needs = open || rest.scrollHeight > rest.clientHeight + 4;
+      // measure the rows: a closed section shows exactly its first 4
+      const top0 = rest.getBoundingClientRect().top;
+      const tops = [...new Set([...rest.children].filter(el => el.offsetParent).map(el => Math.round(el.getBoundingClientRect().top - top0 + rest.scrollTop)))].sort((x, y) => x - y);
+      const cut = tops.length > 4 ? tops[4] - 3 : 0;
+      rest.style.maxHeight = (!open && cut) ? cut + 'px' : '';
+      const needs = tops.length > 4;
       if (!needs) { if (btn) btn.remove(); return; }
       if (!btn) {
         btn = document.createElement('button'); btn.type = 'button'; btn.className = 'b2btn blu b2exp';
@@ -90,6 +95,17 @@
   };
   new MutationObserver(() => { clearTimeout(dress.t); dress.t = setTimeout(dress, 30); }).observe(R, { childList: true, subtree: true });
   dress();
+
+  // the mouse wheel to the LEFT of the filter column (the page margin) scrolls the filter column too
+  window.addEventListener('wheel', e => {
+    const f = R.querySelector('.wrap.home .filters'); if (!f) return;
+    if (e.composedPath().includes(f)) return;                 // over the column itself: it scrolls on its own
+    const r = f.getBoundingClientRect();
+    if (e.clientX < r.left && e.clientY >= r.top && e.clientY <= r.bottom) {
+      f.scrollTop += e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY;
+      e.preventDefault();
+    }
+  }, { passive: false });
 
   // album pages and other links are switched off on this test page (play buttons still play)
   R.addEventListener('click', e => {
