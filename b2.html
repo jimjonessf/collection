@@ -16,6 +16,7 @@
   const st = document.createElement('style'); st.id = 'b2-theme'; st.textContent = css; R.appendChild(st);
   let shelfOn = false;
   const expanded = new Set();
+  const openRows = new Set();
 
   const dress = () => {
     const wrap = R.querySelector('.wrap'); if (!wrap) return;
@@ -39,6 +40,27 @@
         const cell = document.createElement('div'); cell.className = 'b2cell'; cell.style.cssText = 'display:flex;flex-direction:column;gap:4px;min-width:0';
         const lab = el.nextElementSibling; el.before(cell); cell.append(el); if (lab && lab.classList.contains('b2lab')) cell.append(lab);
       }});
+    });
+    // each section shows 4 rows; a neon EXPAND / CONTRACT sign by its name opens or closes the rest (no scrolling inside a section)
+    filters.querySelectorAll('.filter-row').forEach(row => {
+      const chips = row.querySelector('.chips'), rest = row.querySelector('.chips .rest'); if (!chips || !rest) return;
+      const kind = chips.dataset.kind || '';
+      const label = row.querySelector(':scope > .label');
+      let head = row.querySelector(':scope > .b2head');
+      if (!head && label) { head = document.createElement('div'); head.className = 'b2head'; label.before(head); head.append(label); }
+      if (!head) return;
+      const open = openRows.has(kind);
+      row.classList.toggle('b2-open', open);
+      let btn = head.querySelector('.b2exp');
+      const needs = open || rest.scrollHeight > rest.clientHeight + 4;
+      if (!needs) { if (btn) btn.remove(); return; }
+      if (!btn) {
+        btn = document.createElement('button'); btn.type = 'button'; btn.className = 'b2btn blu b2exp';
+        btn.addEventListener('click', () => { openRows.has(kind) ? openRows.delete(kind) : openRows.add(kind); dress(); });
+        head.append(btn);
+      }
+      btn.textContent = open ? 'CONTRACT' : 'EXPAND';
+      btn.setAttribute('aria-expanded', String(open));
     });
     // top bar: "Filters" + Clear all
     if (!filters.querySelector('.b2bar')) {
