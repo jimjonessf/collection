@@ -113,3 +113,5 @@ a.octr:hover svg.oc.on,a.octr:focus-visible svg.oc.on{filter:brightness(1.4) dro
 .side .octr svg.oc.off{fill:#6b6865}
 .side .octr svg.oc.on{filter:brightness(1.56) drop-shadow(0 0 1px rgba(242,107,42,.9)) drop-shadow(0 0 3px rgba(242,107,42,.5))}
 .side a.octr:hover svg.oc.on,.side a.octr:focus-visible svg.oc.on{filter:brightness(1.75) drop-shadow(0 0 1.5px rgba(242,107,42,1)) drop-shadow(0 0 5px rgba(242,107,42,.75))}
+/* album pages: artist name under the album title 25% larger (18px -> 22px, the nearest standard size) */
+.album .by{font-size:22px}
