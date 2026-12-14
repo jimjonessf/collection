@@ -95,7 +95,15 @@
     }
     const sb = filters.querySelector('#b2shelfBtn'); if (sb) sb.setAttribute('aria-pressed', String(shelfOn));
   };
-  new MutationObserver(() => { clearTimeout(dress.t); dress.t = setTimeout(dress, 30); }).observe(R, { childList: true, subtree: true });
+  // keep the filter column where it was when a selection redraws the page (the site rebuilds the column, which would start at the top)
+  let colTop = 0;
+  R.addEventListener('scroll', e => { const f = e.target; if (f.classList && f.classList.contains('filters') && f.dataset.b2keep) colTop = f.scrollTop; }, true);
+  const keepCol = () => {
+    const f = R.querySelector('.wrap.home .filters'); if (!f) return;
+    if (!f.dataset.b2keep) { f.dataset.b2keep = '1'; f.scrollTop = colTop; }
+    else if (Math.abs(f.scrollTop - colTop) > 1 && f.scrollHeight - f.clientHeight >= colTop) f.scrollTop = colTop;
+  };
+  new MutationObserver(() => { keepCol(); clearTimeout(dress.t); dress.t = setTimeout(() => { dress(); keepCol(); }, 30); }).observe(R, { childList: true, subtree: true });
   dress();
 
   // the mouse wheel to the LEFT of the filter column (the page margin) scrolls the filter column too
