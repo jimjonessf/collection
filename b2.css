@@ -73,3 +73,23 @@
 /* LIVE / TOP SONGS sort buttons: all lit, the ones not chosen a little dimmer */
 .live-sort button[aria-pressed="false"]{filter:brightness(.8) saturate(.9)}
 .live-sort button[aria-pressed="false"]:hover{filter:brightness(.95)}
+/* Top 100 page: the banner is the same black as the page */
+.top-hero:not(.songs){background:#0a0a0b}
+/* album grids (home, artist pages, more albums): no "4th Studio Album" line; album pages keep it */
+.meta .ty{display:none}
+/* song octopuses: the unlit ones a third dimmer, the lit ones a quarter brighter */
+.octr svg.oc.off{fill:#8e8b87}
+.octr svg.oc.on{filter:brightness(1.25) drop-shadow(0 0 1px rgba(242,107,42,.9)) drop-shadow(0 0 3px rgba(242,107,42,.5))}
+a.octr:hover svg.oc.on,a.octr:focus-visible svg.oc.on{filter:brightness(1.4) drop-shadow(0 0 1.5px rgba(242,107,42,1)) drop-shadow(0 0 5px rgba(242,107,42,.75))}
+/* Best Of badges on album pages: the neon badge and its letters 20% bigger (the words above and the rank below stay the same size) */
+.best-row .award{width:108px}
+.best-row .award .sg{zoom:1.2}
+/* home page: wider page (header photo, search bar, shelf and grid all widen together) and 8 album covers across */
+.wrap.home:has(#view > .filters){max-width:2400px}
+@media (min-width:1100px){
+  .wrap.home #view:has(> .filters) > .grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:22px 16px}
+  /* smaller covers: titles up to 2 lines and the artist on 1, so the rows stay tidy */
+  .wrap.home #view:has(> .filters) > .grid .meta .t{font-size:13px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .wrap.home #view:has(> .filters) > .grid .meta .a{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .wrap.home #view:has(> .filters) > .grid .meta .y{font-size:11px}
+}

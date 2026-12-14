@@ -1161,7 +1161,7 @@ function renderTop100(){
     <div class="artist-head top-hero"><a class="back neonhome" href="#shelf" aria-label="Back to The Collection"><span class="lit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M10 5 3 12l7 7"/></svg><span class="w" data-t="THE COLLECTION">THE COLLECTION</span></span></a>
       <div class="top-title"><div class="award mj big"><span class="sg" style="--t:255,216,64;--t2:255,140,56"><i class="l1">MRJONESSF</i><i class="l2"><b class="tp">TOP</b> 100</i></span></div>
         <div class="top-stars" aria-hidden="true">★★★★★</div>
-        <div class="label">Every album I've rated 5 stars · ${num(list.length)} albums</div></div>
+        </div>
       <span class="shuf-f"><span class="label shuf-count">${num(list.length)} albums · ${num(n)} songs</span><button class="neon blue" id="topShuffle" type="button"${n?'':' disabled'} aria-label="Shuffle play these albums"><span class="lit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg><span class="w" data-t="SHUFFLE">SHUFFLE</span></span></button></span></div>
     <div class="live-sort"><span class="label">Sort by</span>${[['artist','Artist'],['year','Year'],['added','Recently added']].map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${topState.sort===k}">${t}</button>`).join('')}</div>
     <div class="decwall" id="topWall" hidden></div>
