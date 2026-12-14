@@ -702,9 +702,13 @@ function renderShelf(){
     if (location.hash !== '#shelf' && location.hash) history.replaceState(null, '', '#shelf');
     // the button that just lit up (or the row's ALL when the row is cleared) flickers like the other neon signs
     FLICK_NEXT = { k, v: state[k].length ? (state[k].includes(v) ? v : null) : '' };
-    if (k === 'cover' || k === 'genre' || (!isOpen(k) && k !== 'format')) return renderShelf();   // Cover Art relights its whole row   // e.g. All drops a button that only shows after EXPAND
-    group.classList.toggle('picked', state[k].length > 0);   // the row's other boxes become signs that are off
-    group.querySelectorAll('.chip[data-v]').forEach(c => c.setAttribute('aria-pressed', c.dataset.v ? state[k].includes(c.dataset.v) : !state[k].length)); fitChips(); flickPending(); fillGrid(); })));
+    if (!isOpen(k) && k !== 'format') return renderShelf();   /* B2: Genre and Album Cover relight in place too */   // Cover Art relights its whole row   // e.g. All drops a button that only shows after EXPAND
+    if (k !== 'genre' && k !== 'cover') group.classList.toggle('picked', state[k].length > 0);
+    const ch = signChosen();
+    group.querySelectorAll('.chip[data-v]').forEach(c => { const cv = c.dataset.v; let on = cv ? state[k].includes(cv) : !state[k].length;
+      if (cv && k === 'genre' && c.classList.contains('mini')) { const n = +((c.title.match(/· (\d+) albums/) || [])[1] || 0); on = !ch || cv === ch; c.disabled = !n && cv !== ch; }
+      if (cv && k === 'cover') on = state.cover.includes(cv) || !state.cover.length;
+      c.setAttribute('aria-pressed', on); }); fitChips(); flickPending(); fillGrid(); })));
   equalizeChips(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalizeChips);
   ROOT.querySelectorAll('.row-more').forEach(b => b.addEventListener('click', () => { const k = b.dataset.k; if (k === 'genre') state.expanded = !state.expanded; else state.exp[k] = !state.exp[k]; FLICK_NEXT = { more:k }; renderShelf(); }));
   flickPending();
