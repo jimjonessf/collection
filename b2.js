@@ -994,7 +994,8 @@ function versionFacts(a, total){
   const years = uniq(vs.map(v => v.acqLabel || String(v.acquired || '').slice(0, 4))).sort();
   const labels = uniq(vs.map(v => v.label));
   return `
-    ${a.year?`<dt>Released</dt><dd>${fmtRelease(a.released || String(a.year))}${copies.some(c => /Reissue/.test(c))?`<span style="display:block;color:var(--muted)">These copies: ${esc(copies.join(' & '))}</span>`:''}</dd>`:''}
+    ${a.year?`<dt>Released</dt><dd>${fmtRelease(a.released || String(a.year))}</dd>`:''}
+    ${copies.length?`<dt>Pressing</dt><dd>${esc(copies.map(c => c.replace('Original pressing','Original')).join(' & '))}</dd>`:''}
     <dt>Media</dt><dd>${mediaFull(a)}${vs.length > 1 ? `<span style="display:block;color:var(--muted)">${vs.length} copies${(cs => cs.length ? ': ' + esc(cs.join(' & ')) : '')(vs.map(v => String(v.color || '').replace(/\s*\[.*?\]/g, '').trim()).filter(Boolean))}</span>` : ''}</dd>
     ${labels.length?`<dt>Label</dt><dd>${esc(labels.join(' & '))}</dd>`:''}
     ${cats.length?`<dt>Catalog #</dt><dd class="mono cats">${cats.join(' &amp; ')}</dd>`:''}
@@ -1035,7 +1036,8 @@ function renderAlbum(a){
         <div class="info">
         <div class="facts-col"><dl class="facts">
           ${a.versions ? versionFacts(a, total) : `
-          ${a.year?`<dt>Released</dt><dd>${fmtRelease(a.released || String(a.year))}${a.edition==='Reissue'&&a.reissue?`<span style="display:block;color:var(--muted)">This copy: ${a.reissue} Reissue</span>`:''}</dd>`:''}
+          ${a.year?`<dt>Released</dt><dd>${fmtRelease(a.released || String(a.year))}</dd>`:''}
+          ${a.edition==='Reissue'?`<dt>Pressing</dt><dd>${a.reissue?esc(a.reissue)+' ':''}Reissue</dd>`:a.edition==='Original'?`<dt>Pressing</dt><dd>Original</dd>`:''}
           <dt>Media</dt><dd>${mediaFull(a)}</dd>
           ${a.label?`<dt>Label</dt><dd>${esc(a.label)}</dd>`:''}
           ${a.catno?`<dt>Catalog #</dt><dd class="mono">${esc(a.catno)}</dd>`:''}

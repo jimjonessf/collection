@@ -93,3 +93,6 @@ a.octr:hover svg.oc.on,a.octr:focus-visible svg.oc.on{filter:brightness(1.4) dro
   .wrap.home #view:has(> .filters) > .grid .meta .a{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
   .wrap.home #view:has(> .filters) > .grid .meta .y{font-size:11px}
 }
+
+/* album page: no pressing info ("Original pressing", "2016 Reissue", "CD") under the title; the details below still show it */
+.pill.ed{display:none !important}
