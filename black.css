@@ -108,3 +108,8 @@ a.octr:hover svg.oc.on,a.octr:focus-visible svg.oc.on{filter:brightness(1.4) dro
   .b2bar .b2ftog{display:inline-flex}
   .wrap.home:not(.b2-fopen) #view > .filters > :not(.b2bar){display:none}
 }
+
+/* album pages: song-rating octopuses. Unlit 25% dimmer (#8e8b87 -> #6b6865), lit 25% brighter (brightness 1.25 -> 1.56) */
+.side .octr svg.oc.off{fill:#6b6865}
+.side .octr svg.oc.on{filter:brightness(1.56) drop-shadow(0 0 1px rgba(242,107,42,.9)) drop-shadow(0 0 3px rgba(242,107,42,.5))}
+.side a.octr:hover svg.oc.on,.side a.octr:focus-visible svg.oc.on{filter:brightness(1.75) drop-shadow(0 0 1.5px rgba(242,107,42,1)) drop-shadow(0 0 5px rgba(242,107,42,.75))}
