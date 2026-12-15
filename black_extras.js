@@ -59,8 +59,20 @@
         btn.addEventListener('click', () => { openRows.has(kind) ? openRows.delete(kind) : openRows.add(kind); dress(); });
         head.append(btn);
       }
-      btn.textContent = open ? 'CONTRACT' : 'EXPAND';
-      btn.setAttribute('aria-expanded', String(open));
+      const word = open ? 'CONTRACT' : 'EXPAND';
+      if (btn.textContent !== word) btn.textContent = word;
+      if (btn.getAttribute('aria-expanded') !== String(open)) btn.setAttribute('aria-expanded', String(open));
+      // an open section also gets a CONTRACT sign at its bottom; it closes the section and brings its name back into view
+      let low = row.querySelector(':scope > .b2low');
+      if (open && !low) {
+        low = document.createElement('button'); low.type = 'button'; low.className = 'b2btn blu b2exp b2low'; low.textContent = 'CONTRACT'; low.setAttribute('aria-expanded', 'true');
+        low.addEventListener('click', () => {
+          openRows.delete(kind); dress();
+          const r = head.getBoundingClientRect(), fr = filters.getBoundingClientRect();
+          if (r.top < fr.top) filters.scrollTop += r.top - fr.top - 12;
+        });
+        row.append(low);
+      } else if (!open && low) low.remove();
     });
     // top bar: "Filters" + Clear all
     if (!filters.querySelector('.b2bar')) {
@@ -87,7 +99,7 @@
         window.dispatchEvent(new Event('resize'));
       });
     }
-    const ft = filters.querySelector('#b2ftog'); if (ft) { ft.textContent = filtersOpen ? 'HIDE' : 'SHOW'; ft.setAttribute('aria-expanded', String(filtersOpen)); }
+    const ft = filters.querySelector('#b2ftog'); if (ft) { const w = filtersOpen ? 'HIDE' : 'SHOW'; if (ft.textContent !== w) ft.textContent = w; ft.setAttribute('aria-expanded', String(filtersOpen)); }
     wrap.classList.toggle('b2-fopen', filtersOpen);
     const sb = filters.querySelector('#b2shelfBtn'); if (sb) sb.setAttribute('aria-pressed', String(shelfOn));
   };
@@ -97,7 +109,6 @@
   const keepCol = () => {
     const f = R.querySelector('.wrap.home .filters'); if (!f) return;
     if (!f.dataset.b2keep) { f.dataset.b2keep = '1'; f.scrollTop = colTop; }
-    else if (Math.abs(f.scrollTop - colTop) > 1 && f.scrollHeight - f.clientHeight >= colTop) f.scrollTop = colTop;
   };
   new MutationObserver(() => { keepCol(); clearTimeout(dress.t); dress.t = setTimeout(() => { dress(); keepCol(); }, 30); }).observe(R, { childList: true, subtree: true });
   dress();

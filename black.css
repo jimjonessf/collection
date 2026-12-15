@@ -111,3 +111,8 @@ a.octr:hover svg.oc.on,a.octr:focus-visible svg.oc.on{filter:brightness(1.4) dro
 .side a.octr:hover svg.oc.on,.side a.octr:focus-visible svg.oc.on{filter:brightness(1.75) drop-shadow(0 0 1.5px rgba(242,107,42,1)) drop-shadow(0 0 5px rgba(242,107,42,.75))}
 /* album pages: artist name under the album title 25% larger (18px -> 22px, the nearest standard size) */
 .album .by{font-size:22px}
+
+/* home filter column: the original site's own red More / CONTRACT buttons stay hidden (the neon EXPAND / CONTRACT signs do that job) */
+.wrap.home .filters .row-more{display:none !important}
+/* the CONTRACT sign at the bottom of an open section */
+.wrap.home .filter-row > .b2low{width:max-content;justify-self:start;align-self:start;height:28px;padding:0 12px;font-size:10px;letter-spacing:.18em;margin:14px 0 4px 2px}
