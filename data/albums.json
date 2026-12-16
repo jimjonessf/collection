@@ -208239,7 +208239,7 @@
   "catno": "SD 36-127",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "5th Studio Album",
   "personnel": [
    "Chris Thomas – producer",
    "Bryan Ferry – vocals, keyboards, harmonica",
@@ -208260,7 +208260,7 @@
    "Glam",
    "Art Rock"
   ],
-  "notes": "",
+  "notes": "MO (Monarch) pressing.",
   "cover": "covers/ALB1253.jpg",
   "tracks": [
    {
@@ -208451,9 +208451,11 @@
   "catno": "ILPS 9585",
   "edition": "Original",
   "reissue": "",
-  "type": "",
+  "type": "Debut Studio Album",
   "personnel": [
-   "The Buggles – producer"
+   "The Buggles – producer",
+   "Geoff Downes – keyboards, synthesizers, drums, percussion, vocoder",
+   "Trevor Horn – vocals, bass guitar, guitars"
   ],
   "discs": "",
   "acquired": "2026-11-19",
@@ -208468,7 +208470,7 @@
    "Synth-pop",
    "New Wave"
   ],
-  "notes": "",
+  "notes": "Winchester pressing.",
   "cover": "covers/ALB1255.jpg",
   "tracks": [
    {
@@ -208671,16 +208673,20 @@
   "title": "The Who By Numbers",
   "year": 1975,
   "label": "MCA Records",
-  "catno": "MCA-2161",
-  "edition": "Original",
-  "reissue": "",
-  "type": "",
+  "catno": "MCA-37002",
+  "edition": "Reissue",
+  "reissue": 1980,
+  "type": "7th Studio Album",
   "personnel": [
-   "Glyn Johns – producer"
+   "Glyn Johns – producer",
+   "Roger Daltrey – vocals",
+   "Pete Townshend – guitar, keyboards, banjo, accordion, ukulele, vocals",
+   "John Entwistle – bass, French horn, trumpet, vocals",
+   "Keith Moon – drums"
   ],
   "discs": "",
   "acquired": "2026-11-19",
-  "discogs": "https://www.discogs.com/release/2231364-The-Who-The-Who-By-Numbers",
+  "discogs": "https://www.discogs.com/release/12593370-The-Who-The-Who-By-Numbers",
   "genres": [
    "Rock"
   ],
@@ -208907,15 +208913,24 @@
   "artist": "Peter Gabriel",
   "title": "Peter Gabriel (Car)",
   "year": 1977,
-  "label": "Real World Productions",
-  "catno": "none",
+  "label": "ATCO Records",
+  "catno": "SD 36-147",
   "edition": "Original",
   "reissue": "",
-  "type": "",
-  "personnel": [],
+  "type": "Debut Studio Album",
+  "personnel": [
+   "Bob Ezrin – producer",
+   "Peter Gabriel – vocals, keyboards, flute, recorder",
+   "Robert Fripp, Steve Hunter – guitar",
+   "Dick Wagner – vocals, guitar",
+   "Allan Schwartzberg, Jim Maelen – drums",
+   "Tony Levin – bass, tuba",
+   "Jozef Chirowski – keyboards, vocals",
+   "London Symphony Orchestra – strings"
+  ],
   "discs": "",
   "acquired": "2026-11-17",
-  "discogs": "https://www.discogs.com/release/14440944-Peter-Gabriel-Peter-Gabriel-1-Car",
+  "discogs": "https://www.discogs.com/release/655786-Peter-Gabriel-Peter-Gabriel",
   "genres": [
    "Rock"
   ],
@@ -208928,65 +208943,65 @@
   "cover": "covers/ALB1259.jpg",
   "tracks": [
    {
-    "p": "1",
+    "p": "A1",
     "t": "Moribund The Burgermeister",
-    "d": "4:20",
+    "d": "4:19",
     "sp": "2gM3hglsodiWz7PGj57xBx",
     "src": "Discogs"
    },
    {
-    "p": "2",
+    "p": "A2",
     "t": "Solsbury Hill",
-    "d": "4:21",
+    "d": "4:20",
     "sp": "1CM1wOqD2AIjt2MWd31LV2",
     "src": "Discogs"
    },
    {
-    "p": "3",
+    "p": "A3",
     "t": "Modern Love",
-    "d": "3:38",
+    "d": "3:37",
     "sp": "1YK29h3DE8929r8r5uzECx",
     "src": "Discogs"
    },
    {
-    "p": "4",
+    "p": "A4",
     "t": "Excuse Me",
     "d": "3:20",
     "sp": "1R4aceclPilC0BenkXK1n9",
     "src": "Discogs"
    },
    {
-    "p": "5",
+    "p": "A5",
     "t": "Humdrum",
-    "d": "3:25",
+    "d": "3:23",
     "sp": "5Lbl6rlsFy12nfxQs6xAhd",
     "src": "Discogs"
    },
    {
-    "p": "6",
+    "p": "B1",
     "t": "Slowburn",
-    "d": "4:36",
+    "d": "4:26",
     "sp": "0sXbwoBBMsa7Bc8de8FiJv",
     "src": "Discogs"
    },
    {
-    "p": "7",
+    "p": "B2",
     "t": "Waiting For The Big One",
-    "d": "7:15",
+    "d": "7:26",
     "sp": "7bJo5phP0hCJjNAjfcQ72x",
     "src": "Discogs"
    },
    {
-    "p": "8",
+    "p": "B3",
     "t": "Down The Dolce Vita",
-    "d": "5:05",
+    "d": "4:43",
     "sp": "1ry1CklMZ21SLbdcBaRB3k",
     "src": "Discogs"
    },
    {
-    "p": "9",
+    "p": "B4",
     "t": "Here Comes The Flood",
-    "d": "5:38",
+    "d": "5:54",
     "sp": "4bZN8gltd1rv0zZJ5iIScm",
     "src": "Discogs"
    }
@@ -214981,12 +214996,19 @@
   "artist": "INXS",
   "title": "Kick",
   "year": 1987,
-  "label": "Rhino Records",
-  "catno": "R1 81796",
+  "label": "Atlantic",
+  "catno": "603497846122",
   "edition": "Reissue",
   "reissue": 2020,
   "type": "6th Studio Album",
-  "personnel": [],
+  "personnel": [
+   "Michael Hutchence – vocals",
+   "Andrew Farriss – keyboards, guitars",
+   "Kirk Pengilly – guitar, saxophone, vocals",
+   "Tim Farriss – guitar",
+   "Garry Gary Beers – bass",
+   "Jon Farriss – drums, percussion"
+  ],
   "discs": "",
   "acquired": "2026-11-26",
   "discogs": "https://www.discogs.com/release/16172652-INXS-Kick",
@@ -215108,7 +215130,14 @@
   "edition": "Reissue",
   "reissue": 2014,
   "type": "5th Studio Album",
-  "personnel": [],
+  "personnel": [
+   "Michael Hutchence – vocals",
+   "Andrew Farriss – keyboards, guitar",
+   "Kirk Pengilly – guitar, saxophone, vocals",
+   "Tim Farriss – guitar, synthesizers",
+   "Garry Gary Beers – bass",
+   "Jon Farriss – drums"
+  ],
   "discs": "",
   "acquired": "2026-11-26",
   "discogs": "https://www.discogs.com/release/11256614-INXS-Listen-Like-Thieves",
