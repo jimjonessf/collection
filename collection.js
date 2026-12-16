@@ -2269,13 +2269,20 @@ route();
       bar.innerHTML = '<span class="ttl">Filters</span><span class="b2bb"><button class="b2btn blu b2ftog" type="button" id="b2ftog" aria-expanded="false">SHOW</button><button class="b2btn org" type="button" id="b2clear">CLEAR ALL</button></span>';
       bar.querySelector('#b2ftog').addEventListener('click', () => { filtersOpen = !filtersOpen; dress(); });
       filters.prepend(bar);
+      // CLEAR ALL: a person (from an album page's personnel list), a style, search words, then every row back to ALL
       bar.querySelector('#b2clear').addEventListener('click', () => {
-        const allBtns = () => [...R.querySelectorAll('.wrap.home .chips > .chip[data-v=""][aria-pressed="false"]')];
-        const step = () => { const b = allBtns()[0]; if (b) { b.click(); setTimeout(step, 30); } };
+        const step = () => {
+          const q = R.querySelector('#q');
+          const next = R.querySelector('#clearPerson') || R.querySelector('#clearStyle')
+            || (q && q.value.trim() ? R.querySelector('#qX') : null)
+            || R.querySelector('.wrap.home .chips > .chip[data-v=""][aria-pressed="false"]');
+          if (next) { next.click(); if (next.id === 'qX' && q) q.blur(); setTimeout(step, 30); }
+        };
         step();
       });
     }
-    const anyOn = R.querySelectorAll('.wrap.home .chips > .chip[data-v=""][aria-pressed="false"]').length;
+    const qIn = R.querySelector('#q');
+    const anyOn = R.querySelectorAll('.wrap.home .chips > .chip[data-v=""][aria-pressed="false"], #clearPerson, #clearStyle').length || (qIn && qIn.value.trim());
     const cb = filters.querySelector('#b2clear'); if (cb) cb.disabled = !anyOn;
     // Shelf View, under Media
     if (!filters.querySelector('.b2shelf')) {

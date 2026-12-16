@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Homepage logo buttons (test)</title>
+<style>body{margin:0;background:#000;color:#f3f0ea;font:14px system-ui,sans-serif;padding:40px max(16px,4vw)} p{opacity:.6;text-align:center}</style></head>
+<body><p>Test page for the mrjonessf homepage logo buttons · hover a logo to see the glow</p>
+<!-- mrjonessf homepage: Photography and Music logo buttons (glow on hover) -->
+<div class="mjsf-logo-buttons">
+  <a href="/photography" aria-label="Photography">
+    <img src="https://jimjonessf.github.io/collection/logos/home_photography_black.png" alt="Mr Jones SF Photography" width="847" height="374">
+  </a>
+  <a href="/music" aria-label="Music">
+    <img src="https://jimjonessf.github.io/collection/logos/home_music_black.png" alt="Mr Jones SF Music" width="847" height="374">
+  </a>
+</div>
+<style>
+  .mjsf-logo-buttons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 40px; padding: 8px 0; }
+  .mjsf-logo-buttons a { display: block; flex: 0 1 300px; border-radius: 14px; line-height: 0; -webkit-tap-highlight-color: transparent; }
+  .mjsf-logo-buttons img { display: block; width: 100%; height: auto; transition: filter .25s ease, transform .25s ease; }
+  .mjsf-logo-buttons a:hover img,
+  .mjsf-logo-buttons a:focus-visible img,
+  .mjsf-logo-buttons a:active img {
+    transform: translateY(-2px) scale(1.03);
+    filter: brightness(1.12) drop-shadow(0 0 2px rgba(255, 140, 70, .95)) drop-shadow(0 0 10px rgba(242, 107, 42, .75)) drop-shadow(0 0 26px rgba(242, 107, 42, .45));
+  }
+  .mjsf-logo-buttons a:focus-visible { outline: 2px solid rgba(242, 107, 42, .8); outline-offset: 6px; }
+  @media (prefers-reduced-motion: reduce) { .mjsf-logo-buttons img { transition: none; } .mjsf-logo-buttons a:hover img { transform: none; } }
+</style>
+</body></html>
