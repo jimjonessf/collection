@@ -129,9 +129,17 @@
     const over = e.composedPath().includes(f);
     const left = !over && e.clientX < r.left && e.clientY >= r.top && e.clientY <= r.bottom;
     if (!over && !left) return;
-    const dy = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY;
-    if (dy > 0 && r.top > 1) { window.scrollBy(0, Math.min(dy, r.top)); e.preventDefault(); return; }
-    if (dy < 0 && f.scrollTop <= 0) { window.scrollBy(0, dy); e.preventDefault(); return; }
+    const dy = e.deltaMode === 1 ? e.deltaY * 32 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
+    // page steps are instant: Squarespace turns on smooth scrolling for the whole page, which turned every small
+    // trackpad / wheel step into its own little animation, each cut short by the next (about half of a swipe was lost)
+    const pageBy = d => window.scrollTo({ top: window.scrollY + d, behavior: 'instant' });
+    if (dy > 0 && r.top > 1) {            // column not at the top yet: move the page, then hand the rest to the column
+      const toPage = Math.min(dy, r.top); pageBy(toPage); if (dy > toPage) f.scrollTop += dy - toPage;
+      e.preventDefault(); return;
+    }
+    if (dy < 0 && f.scrollTop + dy < 0) { // column reaching its top: finish it, then the rest moves the page back up
+      const rest = dy + f.scrollTop; f.scrollTop = 0; pageBy(rest); e.preventDefault(); return;
+    }
     if (left) { f.scrollTop += dy; e.preventDefault(); }
   }, { passive: false });
 
