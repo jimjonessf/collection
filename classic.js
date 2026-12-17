@@ -1458,11 +1458,11 @@ function makeController(){
   });
 }
 // ---- Specviz now-playing publisher (for Jim's Raspberry Pi visualizer) ----
-// Sends one small message to a relay channel each time the song playing here starts, pauses, resumes or ends.
+// Sends one small message straight to the Pi (published through Tailscale Funnel) each time the song playing here starts, pauses, resumes or ends.
 // Off for everyone by default: it only sends from a browser where it was switched on by visiting the page with
 // ?specviz=on (?specviz=off switches it off again). It never changes the page or playback.
 // To remove it: delete this block and the one SpecvizNowPlaying line in makeController() above.
-const SPECVIZ_RELAY_URL = 'https://ntfy.sh/specviz-40b419b6dd114944';
+const SPECVIZ_RELAY_URL = 'https://specviz.<TAILNET>.ts.net/nowplaying';   // placeholder until the Pi's real tailnet name is known; posts fail quietly until then
 const SpecvizNowPlaying = (() => {
   const KEY = 'specvizNowPlaying', MIN_GAP = 2000;
   try {
