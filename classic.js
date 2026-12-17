@@ -1453,9 +1453,79 @@ function makeController(){
   Player.api.createController($('#embed'), { uri: Player.pending, width:'100%', height: 80 }, ctrl => {
     Player.ctrl = ctrl;
     ctrl.addListener('playback_update', e => onPlayback(e && e.data));
+    ctrl.addListener('playback_update', e => SpecvizNowPlaying.update(e && e.data));   // Specviz now-playing publisher (block below makeController)
     ctrl.play();
   });
 }
+// ---- Specviz now-playing publisher (for Jim's Raspberry Pi visualizer) ----
+// Sends one small message to a relay channel each time the song playing here starts, pauses, resumes or ends.
+// Off for everyone by default: it only sends from a browser where it was switched on by visiting the page with
+// ?specviz=on (?specviz=off switches it off again). It never changes the page or playback.
+// To remove it: delete this block and the one SpecvizNowPlaying line in makeController() above.
+const SPECVIZ_RELAY_URL = 'https://ntfy.sh/specviz-40b419b6dd114944';
+const SpecvizNowPlaying = (() => {
+  const KEY = 'specvizNowPlaying', MIN_GAP = 2000;
+  try {
+    const want = new URLSearchParams(location.search).get('specviz');
+    if (want === 'on' && localStorage.getItem(KEY) !== 'on'){ localStorage.setItem(KEY, 'on'); console.log('Specviz now-playing publisher: ON in this browser'); }
+    else if (want === 'off' && localStorage.getItem(KEY) !== null){ localStorage.removeItem(KEY); console.log('Specviz now-playing publisher: OFF in this browser'); }
+  } catch (e) {}
+  const enabled = () => { try { return localStorage.getItem(KEY) === 'on'; } catch (e) { return false; } };
+  let trackIndex = null;   // Spotify track id -> { album, track }, built the first time it is needed
+  const findTrack = id => {
+    if (!trackIndex){ trackIndex = {}; ALBUMS.forEach(a => (a.tracks || []).forEach(t => { if (t.sp && !trackIndex[t.sp]) trackIndex[t.sp] = { a, t }; })); }
+    return trackIndex[id];
+  };
+  const describe = (id, d, event) => {
+    const m = { v: 1, event }, hit = findTrack(id);
+    if (hit){
+      m.title = hit.t.t; m.artist = songArtist(hit.a, hit.t); m.album = hit.a.title;
+      const u = hit.a.cover ? CV(hit.a.cover) : '';
+      if (/^https:/.test(u)) m.art_url = u; else if (/^https:/.test(hit.a.coverHi || '')) m.art_url = hit.a.coverHi;
+    } else {   // a song that isn't in the collection (e.g. from an album I don't own): use what the player bar shows
+      const title = ($('#nowTitle').textContent || '').trim(), sub = ($('#nowSub').textContent || '').split(' · ');
+      if (title) m.title = title; if (sub[0] && sub[0].trim()) m.artist = sub[0].trim(); if (sub[1] && sub[1].trim()) m.album = sub[1].trim();
+      if (Player.ext && /^https:/.test(Player.ext.cover || '')) m.art_url = Player.ext.cover;
+    }
+    m.spotify_url = 'https://open.spotify.com/track/' + id;
+    if (d.duration > 0) m.duration_ms = Math.round(d.duration);
+    m.position_ms = Math.max(0, Math.round(d.position || 0));
+    m.source = 'mrjonessf';
+    return m;
+  };
+  let lastSent = 0, pending = null, timer = null;
+  const post = m => { try { m.ts = Date.now(); fetch(SPECVIZ_RELAY_URL, { method: 'POST', body: JSON.stringify(m), keepalive: true }).catch(() => {}); } catch (e) {} };
+  // at most one message every 2 seconds: a change inside that window waits, and only the newest one is sent
+  const send = m => {
+    const wait = lastSent + MIN_GAP - Date.now();
+    if (wait <= 0 && !timer){ lastSent = Date.now(); post(m); return; }
+    pending = m;
+    if (!timer) timer = setTimeout(() => { timer = null; if (pending){ lastSent = Date.now(); const p = pending; pending = null; post(p); } }, Math.max(0, wait));
+  };
+  let uri = '', state = '', lastPos = 0, lastDur = 0;   // state: 'playing' | 'paused' | 'ended'
+  const update = d => {
+    try {
+      if (!d || !enabled() || d.isBuffering || !(d.duration > 0) || !/^spotify:track:/.test(d.playingURI || '')) return;
+      const id = d.playingURI.split(':').pop(), paused = !!d.isPaused;
+      if (d.playingURI !== uri){                       // a different song: announce it once it is actually playing
+        if (paused) return;
+        uri = d.playingURI; state = 'playing'; lastPos = d.position || 0; lastDur = d.duration;
+        send(describe(id, d, 'play')); return;
+      }
+      if (!paused){
+        const restarted = state === 'ended';
+        if (state !== 'playing'){ state = 'playing'; send(describe(id, d, restarted ? 'play' : 'resume')); }
+        lastPos = d.position || 0; lastDur = d.duration; return;
+      }
+      if (state === 'playing'){                         // stopped: at (or snapped back from) the end = ended, otherwise paused
+        const atEnd = lastDur > 0 && lastPos >= lastDur - 1500;
+        state = atEnd ? 'ended' : 'paused';
+        send(describe(id, atEnd ? { duration: lastDur, position: lastDur } : d, state === 'ended' ? 'ended' : 'pause'));
+      }
+    } catch (e) {}
+  };
+  return { update };
+})();
 const albumQueue = a => a ? a.tracks.filter(t => t.sp).map(t => ({ uri:`spotify:track:${t.sp}`, label:t.t, sub:`${songArtist(a, t)} · ${a.title}`, albumId:a.id, dur:secs(t.d) || 0 })) : [];
 $('#shuffle').addEventListener('click', shufflePlay);
 // neon LIVE sign: the letters flicker off and on, then (on the home page) the Live! page opens
