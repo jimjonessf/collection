@@ -753,6 +753,28 @@ function equalizeChips(){
   });
   fitChips();
 }
+// album grids: a one-word title that doesn't fit on one line ("Hyperphantasia") is shrunk until it does, instead of breaking mid-word.
+// New cards are measured as they appear; a window resize measures them all again. Reads and writes are batched, so it stays quick.
+const FitTitles = (() => {
+  let queued = false, all = false;
+  const run = () => {
+    queued = false;
+    const els = [...ROOT.querySelectorAll('.rec .meta .t')].filter(e => (all || !e.dataset.fit) && !/\s/.test((e.textContent || '').trim()));
+    all = false;
+    if (!els.length) return;
+    els.forEach(e => { e.style.fontSize = ''; e.style.whiteSpace = 'nowrap'; });
+    const m = els.map(e => [e, e.clientWidth, e.scrollWidth, parseFloat(getComputedStyle(e).fontSize) || 0]);
+    m.forEach(([e, cw, sw, fs]) => {
+      if (!cw){ e.style.whiteSpace = ''; return; }               // not on screen (a hidden page): measure it once it shows
+      e.dataset.fit = '1';
+      if (sw > cw + 0.5 && fs) e.style.fontSize = Math.max(8, Math.floor(fs * cw / sw * 0.97 * 10) / 10) + 'px';
+    });
+  };
+  const later = everything => { if (everything) all = true; if (!queued){ queued = true; requestAnimationFrame(run); } };
+  new MutationObserver(() => later(false)).observe(ROOT, { childList: true, subtree: true });
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => later(true), 150); });
+  return { refit: () => later(true) };
+})();
 function fillGrid(){
   const q = sfold(state.q.trim());
   // an album must match EVERY selected button, in the same row or different rows (Rock + 70s = rock albums from the 70s)
