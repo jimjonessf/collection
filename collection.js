@@ -789,7 +789,9 @@ function fillGrid(){
   decadeWall(list);
   $('#grid').innerHTML = list.length ? list.map(card).join('')
     : '<p class="empty">No Records Match</p>';
-  $('#bestFull').innerHTML = state.best.map(bestFullList).join('') + state.newyr.map(newReleaseList).join('');
+  // the full lists under the grid; the Favorites TOP 100 button shows the mrjonessf Top 100 list too, same as its Best Of button
+  const full = state.fav.includes('5') && !state.best.includes('mrjonessf') ? ['mrjonessf', ...state.best] : state.best;
+  $('#bestFull').innerHTML = full.map(bestFullList).join('') + state.newyr.map(newReleaseList).join('');
 }
 // New Releases: the last 12 years, ending with this year (each January the newest year is added and the oldest drops off)
 const NEW_YEARS = () => { const now = new Date().getFullYear(), out = []; for (let y = now - 11; y <= now; y++) out.push(y); return out; };
@@ -878,7 +880,12 @@ function newReleaseList(yr){
 }
 // the complete list (e.g. Rolling Stone #1-#200) shown under the albums; the ones in the collection are highlighted and link to their page
 function bestFullList(key){
-  if (key === 'mrjonessf') return '';   // the Top 100 has its own page (#top100)
+  if (key === 'mrjonessf'){   // the mrjonessf Top 100 (every 5-star album, all in the collection): by artist, with the year where other lists show a rank
+    const top = ALBUMS.filter(a => starsOf(a) === 5).sort((x, y) => sortName(x.artist).localeCompare(sortName(y.artist)) || (x.year || 0) - (y.year || 0) || x.title.localeCompare(y.title));
+    return `<section class="bestfull top100full"><h2>MRJONESSF Top 100: the full list</h2>
+      <p class="sub"><b>${top.length}</b> albums · <a href="#top100">Open the Top 100 page →</a></p>
+      <ol>${top.map(a => `<li class="own"><span class="n">${esc(a.year || '')}</span><a href="#${esc(a.id)}">${esc(a.artist)} · ${esc(a.title)}</a>${bestPlay({ own: a, title: a.title, artist: a.artist, year: a.year })}</li>`).join('')}</ol></section>`;
+  }
   const L = BEST_LISTS.find(x => x.key === key);
   // #1 first; Pitchfork by score (highest first); Grammy by year (newest first)
   const rows = [...(BEST_FULL[key] || [])].sort((x, y) => key === 'pitchfork' ? y.score - x.score || x.rank - y.rank : key === 'grammy' ? y.rank - x.rank : x.rank - y.rank);
