@@ -131991,7 +131991,7 @@
   "catno": "MFSL 2-45012",
   "edition": "Reissue",
   "reissue": 2023,
-  "type": "Debut Album",
+  "type": "Debut Studio Album",
   "personnel": [
    "Carlos Santana – guitar, backing vocals",
    "David Brown – bass guitar",
@@ -132015,7 +132015,7 @@
    "Psychedelic Rock",
    "Afro-Cuban"
   ],
-  "notes": "",
+  "notes": "The Columbia copy (PC 9781, 1973 repress) is a promo copy.",
   "cover": "covers/ALB1098.jpg",
   "tracks": [
    {
@@ -132109,12 +132109,12 @@
    },
    {
     "id": "ALB1272",
-    "catno": "CS 9781",
-    "discogs": "https://www.discogs.com/release/737224-Santana-Santana",
+    "catno": "PC 9781",
+    "discogs": "https://www.discogs.com/release/8355065-Santana-Santana",
     "acquired": "2026-11-26",
     "label": "Columbia",
-    "edition": "Original",
-    "reissue": "",
+    "edition": "Reissue",
+    "reissue": 1973,
     "color": ""
    }
   ],
@@ -214145,20 +214145,23 @@
   "label": "Light In The Attic",
   "catno": "LITA 046",
   "edition": "Reissue",
-  "reissue": 2024,
+  "reissue": 2018,
   "type": "3rd Studio Album",
   "personnel": [
    "Betty Davis – producer, vocals",
    "Matt Sullivan – reissue producer",
    "Kate Peterson – reissue producer",
-   "Carlos Morales – guitar",
+   "Carlos Morales – guitar, vocals",
    "Larry Johnson – bass",
-   "Semmie (Nickey) Neal Jr. – drums",
-   "Fred Mills – keyboards"
+   "Semmie (Nickey) Neal Jr. – drums, vocals",
+   "Fred Mills – keyboards, vocals",
+   "Buddy Williams – bass drum",
+   "Errol Bennett – congas",
+   "James Allen Smith – synthesizer"
   ],
   "discs": "",
   "acquired": "2026-11-26",
-  "discogs": "https://www.discogs.com/release/29549380-Betty-Davis-Nasty-Gal",
+  "discogs": "https://www.discogs.com/release/11428487-Betty-Davis-Nasty-Gal",
   "genres": [
    "Funk / Soul",
    "Rock"
@@ -214248,7 +214251,7 @@
   "about": "Betty Davis's third studio album, released in 1975 and her first on a major label, Island Records. It continues the raw, sexually frank funk of her earlier records.",
   "artistKey": "Betty Davis",
   "spAlbum": "1tVW3AZd75H4nszId8Nukg",
-  "vinylColor": "Clear with Pink & Yellow Splatter",
+  "vinylColor": "Hot Pink",
   "medium": "Vinyl",
   "rpm": "33"
  },
@@ -214260,11 +214263,15 @@
   "label": "Parlophone",
   "catno": "0190295593919",
   "edition": "Reissue",
-  "reissue": 2024,
-  "type": "1st Studio Album",
+  "reissue": 2019,
+  "type": "Debut Studio Album",
   "personnel": [
-   "Andrew Powell – producer",
-   "Kate Bush – lead vocals, backing vocals, piano, sleeve"
+   "Andrew Powell – producer, piano, bass",
+   "Kate Bush – lead vocals, backing vocals, piano, sleeve",
+   "Duncan Mackay – piano, clavinet",
+   "Ian Bairnson – guitar, vocals",
+   "David Paton – bass, guitar, vocals",
+   "Stuart Elliott – drums"
   ],
   "discs": "",
   "acquired": "2026-11-26",
@@ -214647,7 +214654,8 @@
    "The Smiths – producer",
    "Andy Rourke – bass guitar",
    "Johnny Marr – guitar, piano",
-   "Mike Joyce – drums"
+   "Mike Joyce – drums, tambourine",
+   "Morrissey – vocals"
   ],
   "discs": "",
   "acquired": "2026-11-26",
@@ -214747,10 +214755,16 @@
   "year": 1972,
   "label": "Blue Sea Recordings",
   "catno": "RN43",
-  "edition": "Original",
+  "edition": "Reissue",
   "reissue": "",
-  "type": "Live Album",
-  "personnel": [],
+  "type": "Live Album; Bootleg",
+  "personnel": [
+   "Holger Czukay – bass",
+   "Irmin Schmidt – keyboards",
+   "Michael Karoli – guitar",
+   "Jaki Liebezeit – drums",
+   "Malcolm Mooney, Damo Suzuki – vocals"
+  ],
   "discs": "",
   "acquired": "2026-11-26",
   "discogs": "https://www.discogs.com/release/4233397-Can-Horrortrip-In-The-Paperhouse",
@@ -214824,7 +214838,10 @@
   "reissue": "",
   "type": "Single (12-inch, 45 rpm)",
   "personnel": [
-   "Arif Mardin – producer"
+   "Arif Mardin – producer",
+   "Stevie Wonder – harmonica",
+   "Grandmaster Melle Mel – rap",
+   "Prince – songwriter"
   ],
   "discs": "",
   "acquired": "2026-11-26",
