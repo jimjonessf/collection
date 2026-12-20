@@ -103,6 +103,7 @@
       sh.querySelector('#b2shelfBtn').addEventListener('click', e => {
         shelfOn = !shelfOn; e.currentTarget.setAttribute('aria-pressed', String(shelfOn));
         R.querySelector('.wrap').classList.toggle('b2-shelf-on', shelfOn);
+        if (shelfOn) window.__COLLECTION_SHELF_SHOW && window.__COLLECTION_SHELF_SHOW(); else window.__COLLECTION_SHELF_HIDE && window.__COLLECTION_SHELF_HIDE();   // the shelf is built only while it shows
         window.dispatchEvent(new Event('resize'));
       });
     }
@@ -117,7 +118,10 @@
     const f = R.querySelector('.wrap.home .filters'); if (!f) return;
     if (!f.dataset.b2keep) { f.dataset.b2keep = '1'; f.scrollTop = colTop; }
   };
-  new MutationObserver(() => { keepCol(); clearTimeout(dress.t); dress.t = setTimeout(() => { dress(); keepCol(); }, 30); }).observe(R, { childList: true, subtree: true });
+  // changes inside the album grid (cards being drawn in batches, covers) don't touch the filter column: skip them
+  const inGrid = n => n && n.nodeType === 1 && (n.id === 'grid' || (n.closest && n.closest('#grid')));
+  new MutationObserver(recs => { if (recs.every(r => inGrid(r.target))) return;
+    keepCol(); clearTimeout(dress.t); dress.t = setTimeout(() => { dress(); keepCol(); }, 30); }).observe(R, { childList: true, subtree: true });
   dress();
 
   // the mouse wheel to the LEFT of the filter column (the page margin) scrolls the filter column too
