@@ -217489,5 +217489,359 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "rpm": "33"
+ },
+ {
+  "id": "CD0453",
+  "artist": "Bob Moses",
+  "title": "All In All",
+  "year": 2015,
+  "label": "Domino",
+  "catno": "WIGCD356P",
+  "edition": "CD",
+  "reissue": "",
+  "type": "Compilation",
+  "discs": "",
+  "acquired": "2026-12-19",
+  "discogs": "https://www.discogs.com/release/7670567-Bob-Moses-All-In-All",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "House",
+   "Deep House"
+  ],
+  "notes": "Promo CD. Selected tracks from 2012–2014: tracks 1–5 from the Far From The Tree EP, 6–10 from the Hands To Hold EP, 11–12 from the First To Cry EP.",
+  "cover": "covers/CD0453.jpg",
+  "released": "2015",
+  "wiki": "",
+  "personnel": [
+   "Tom Howie – band member",
+   "Jimmy Vallance – band member"
+  ],
+  "artistKey": "Bob Moses",
+  "spAlbum": "2ROQYFuwNtresrGarebbjN",
+  "vinylColor": "",
+  "medium": "CD",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Far From The Tree",
+    "d": "8:08",
+    "sp": "2fBMrv78fxhKzUyto6XFCu",
+    "src": "Discogs"
+   },
+   {
+    "p": "2",
+    "t": "Winter's Song",
+    "d": "7:10",
+    "sp": "1QGAmieIydt1w1iIIQYHum",
+    "src": "Discogs"
+   },
+   {
+    "p": "3",
+    "t": "All I Want",
+    "d": "7:48",
+    "sp": "3ZGHAc7tq5CQzfK7HsobCa",
+    "src": "Discogs"
+   },
+   {
+    "p": "4",
+    "t": "Interloper",
+    "d": "4:44",
+    "sp": "7LX4UGxWBng5aMmHktVCGa",
+    "src": "Discogs"
+   },
+   {
+    "p": "5",
+    "t": "Stealing Fire",
+    "d": "5:05",
+    "sp": "1UooOmLwwzoqrE4tb6830u",
+    "src": "Discogs"
+   },
+   {
+    "p": "6",
+    "t": "Hands To Hold",
+    "d": "7:35",
+    "sp": "1NrqvnH7JclXyGjnfXLU2s",
+    "src": "Discogs"
+   },
+   {
+    "p": "7",
+    "t": "Hands To Hold (Acoustic)",
+    "d": "4:21",
+    "sp": "769JOhxKCPdQoNjWlHNyFW",
+    "src": "Discogs"
+   },
+   {
+    "p": "8",
+    "t": "Too Close For Comfort",
+    "d": "8:51",
+    "sp": "1nVzrHJrEZIBe3KXrpHDqT",
+    "src": "Discogs"
+   },
+   {
+    "p": "9",
+    "t": "Val",
+    "d": "4:18",
+    "sp": "61tYN5ZnSiVuaoORj8bAEl",
+    "src": "Discogs"
+   },
+   {
+    "p": "10",
+    "t": "It's Gone",
+    "d": "9:00",
+    "sp": "4R5R1sUrsXqpDLcSgvNAx3",
+    "src": "Discogs"
+   },
+   {
+    "p": "11",
+    "t": "I Ain't Gonna Be The First To Cry",
+    "d": "5:43",
+    "sp": "440rPLtRngrFWgSJdLeTEc",
+    "src": "Discogs"
+   },
+   {
+    "p": "12",
+    "t": "Grace",
+    "d": "7:02",
+    "sp": "3FW78Lt1vIl7x27bdgXZXr",
+    "src": "Discogs"
+   }
+  ]
+ },
+ {
+  "id": "CD0454",
+  "artist": "Depeche Mode",
+  "title": "Memento Mori: Mexico City",
+  "year": 2025,
+  "label": "Columbia",
+  "catno": "19802976922",
+  "edition": "CD",
+  "reissue": "",
+  "type": "Live Album",
+  "discs": "",
+  "acquired": "2026-12-19",
+  "discogs": "https://www.discogs.com/release/35895754-Depeche-Mode-Memento-Mori-Mexico-City-",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Synth-pop",
+   "Industrial",
+   "Alternative Rock"
+  ],
+  "notes": "2-CD live album from the Memento Mori tour. Disc 2, tracks 11–14 are bonus tracks from the Memento Mori sessions.",
+  "cover": "covers/CD0454.jpg",
+  "released": "2025-12-05",
+  "wiki": "",
+  "personnel": [
+   "Dave Gahan – vocals",
+   "Martin Gore – band member",
+   "James Ford – producer (bonus tracks)",
+   "Marta Salogni – mixing"
+  ],
+  "artistKey": "Depeche Mode",
+  "spAlbum": "3rWr9v5saPs29Pvu05extl",
+  "vinylColor": "",
+  "medium": "CD",
+  "tracks": [
+   {
+    "p": "1-1",
+    "t": "Intro",
+    "d": "2:17",
+    "sp": "6Ot7CMmF7FIjPwGAfYAJtp",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-2",
+    "t": "My Cosmos Is Mine",
+    "d": "4:59",
+    "sp": "5Kcmeylcl9trkg0vgikhBr",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-3",
+    "t": "Wagging Tongue",
+    "d": "3:30",
+    "sp": "0bJ9yKvYupAr6ynROxwnUr",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-4",
+    "t": "Walking In My Shoes",
+    "d": "6:49",
+    "sp": "2lqHvCYOUpU1URkqg7QhQU",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-5",
+    "t": "It's No Good",
+    "d": "4:58",
+    "sp": "0TvOEFT089hozSVCWf4XbV",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-6",
+    "t": "Sister Of Night",
+    "d": "5:41",
+    "sp": "1TQPAGhCAe85NT83438Mgk",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-7",
+    "t": "In Your Room",
+    "d": "5:08",
+    "sp": "73K2ceM2MoikxsFc5aaw8N",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-8",
+    "t": "Everything Counts",
+    "d": "6:49",
+    "sp": "0CiXi9VLDxkQsN0YiegZif",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-9",
+    "t": "Precious",
+    "d": "5:00",
+    "sp": "5nFD3AbRJU8jB6FCtE5LDQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-10",
+    "t": "Speak To Me",
+    "d": "4:43",
+    "sp": "3ELpPrOoj8kZmTt8vsYAfA",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-11",
+    "t": "Home",
+    "d": "5:56",
+    "sp": "03wp9tSBwbuBi3Qqlqn5QX",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-12",
+    "t": "Soul With Me",
+    "d": "5:02",
+    "sp": "12zt6rOe16PKlhJpQNgaPo",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-13",
+    "t": "Ghosts Again",
+    "d": "4:04",
+    "sp": "2qy3s9iF6fHP16d2onGKxQ",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-14",
+    "t": "I Feel You",
+    "d": "4:56",
+    "sp": "2NxzRMppEXRyBBtewa4OgE",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-1",
+    "t": "A Pain That I'm Used To",
+    "d": "4:25",
+    "sp": "5XbanXaSrTekloaWJ0dddH",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-2",
+    "t": "World In My Eyes",
+    "d": "5:15",
+    "sp": "40pxl4RlOpUMOkna06ilhw",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-3",
+    "t": "Wrong",
+    "d": "4:07",
+    "sp": "67PVJQ79byBDQCBGZhmBsx",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-4",
+    "t": "Stripped",
+    "d": "5:04",
+    "sp": "4LhHWlgyZkfOAuiFWkMGti",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-5",
+    "t": "John The Revelator",
+    "d": "3:48",
+    "sp": "0wcKXe3Ja0ZrqAyzzuCVCo",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-6",
+    "t": "Enjoy The Silence",
+    "d": "7:44",
+    "sp": "4tFx3k2lg73nY3WrdmhwGd",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-7",
+    "t": "Waiting For The Night",
+    "d": "5:37",
+    "sp": "1CaL2psxF3cy1rilxHg5Rj",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-8",
+    "t": "Just Can't Get Enough",
+    "d": "6:17",
+    "sp": "5gdgZHBKsJhTsk4J9LKlSX",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-9",
+    "t": "Never Let Me Down Again",
+    "d": "6:17",
+    "sp": "0s1QJOcvZKjSp3QrtAsRuh",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-10",
+    "t": "Personal Jesus",
+    "d": "6:57",
+    "sp": "2ut6MI52ynB3if9HuVDEM1",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-11",
+    "t": "Survive",
+    "d": "4:18",
+    "sp": "0VQdifnKnX1xOAZx7WuFjO",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-12",
+    "t": "Life 2.0",
+    "d": "3:41",
+    "sp": "7DOEEyq6y50yxImo3R1AVj",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-13",
+    "t": "Give Yourself To Me",
+    "d": "3:44",
+    "sp": "4cg3IQkfobvE5fDyK5hL54",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-14",
+    "t": "In The End",
+    "d": "3:23",
+    "sp": "3J2jyCBJVwC6Ccql8JUd0e",
+    "src": "Discogs"
+   }
+  ]
  }
 ]

@@ -1871,7 +1871,7 @@ function mountWall(box, cubbies, cols){
   // cubbies fill top then bottom, column by column, so each section reads left to right along the wall
   wall.style.gridTemplateColumns = ''; wall.style.gridTemplateRows = `repeat(${rows},540px)`; wall.style.gridAutoFlow = 'column'; wall.style.gridAutoColumns = '520px';
   wall.innerHTML = wallHTML(cubbies, cols);
-  wall.style.setProperty('--sprite', `url("${BASE}images/spines.jpg?v=20261210121011")`);
+  wall.style.setProperty('--sprite', `url("${BASE}images/spines.jpg?v=20261220013409")`);
   const fit = () => (scroll.clientWidth - 2) / Math.min(wall.offsetWidth, 28 * 2 + WALL.cols * 520 + (WALL.cols - 1) * 26);   // fits 8 cubbies across; scroll for the rest
   const setZoom = v => { const f = Math.min(1, fit()), z = f + (1 - f) * v / 100; wall.style.transform = `scale(${z})`;
     size.style.width = wall.offsetWidth * z + 'px'; size.style.height = wall.offsetHeight * z + 'px'; };
