@@ -6,10 +6,17 @@
 .note a{color:#ff9a5e}.note b{color:#f3f0ea}</style></head>
 <body>
 <!-- Test page: the live (black) site with the Look Inside button switched on, using stand-in pictures (no Discogs connection yet) -->
-<p class="note"><b>Look Inside test page.</b> Same as the live site, with a <b>Look Inside</b> button under each album's cover. Pictures are labeled stand-ins with a short pretend delay; real ones will come from Discogs once the relay is set up.
-Try: <a href="#CD0455">Aerial</a> (9 images) · <a href="#ALB0837">Hounds Of Love</a> (lots) · <a href="#ALB1098">Santana</a> (two copies) · <a href="#ALB1267">The Kick Inside</a> (cover only) · <a href="#CD0453">All In All</a> (no pictures) · <a href="#ALB1266">Nasty Gal</a> (connection error, then Try again works)</p>
+<p class="note"><b>Album Art test page.</b> Same as the live site, with an <b>ALBUM ART</b> sign next to PLAY on each album page. Pictures come from the free <b>Cover Art Archive</b>, matched by artist and title, so they may show a different edition than yours.
+Try: <a href="#ALB0837">Hounds Of Love</a> · <a href="#CD0107">Eponymous</a> · <a href="#CD0455">Aerial</a> · or any album. Add <b>?demo=1</b> to the address for the stand-in pictures.</p>
 <script>
-window.__LOOK_INSIDE = { demo: { delay: 800,
+// real pictures: add ?relay=https://<your worker>.workers.dev to this page's address (remembered on this device);
+// ?relay=off goes back to the stand-ins
+(function(){ var q = new URLSearchParams(location.search).get('relay'), ok = function(u){ return /^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev\/?$/.test(u || ''); }, r = '';
+  try { if (q === 'off') localStorage.removeItem('albumArtRelay'); else if (ok(q)) localStorage.setItem('albumArtRelay', q); r = localStorage.getItem('albumArtRelay') || ''; } catch (e) { r = ok(q) ? q : ''; }
+  if (ok(r)) window.__LOOK_INSIDE = { relay: r };
+  else if (new URLSearchParams(location.search).get('demo') !== '1') window.__LOOK_INSIDE = { caa: true };   // the Cover Art Archive (the default)
+})();
+if (!window.__LOOK_INSIDE) window.__LOOK_INSIDE = { demo: { delay: 800,
   counts: { '29561266': 9, '12795892': 22, '34011519': 6, '8355065': 4, '19463596': 1, '7670567': 0 },
   fail: ['11428487'] } };
 </script>
