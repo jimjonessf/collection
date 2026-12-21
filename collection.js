@@ -1740,11 +1740,10 @@ const Meter = (() => {
 // ---- big cover view ----
 
 // ---- Look Inside: the album's other artwork (back, labels, inner sleeves, booklet) from Discogs ----
-// Nothing is fetched until the button is pressed, and nothing is stored beyond an hour in this tab (Discogs asks that its
-// data be no more than six hours old). Off unless the page sets window.__LOOK_INSIDE = { relay:'https://…' };
-// the test page look_inside.html sets { demo:{…} } and shows stand-in pictures instead.
+// Nothing is fetched until the ALBUM ART sign is pressed. On unless a page sets window.__LOOK_INSIDE otherwise:
+// { caa:true } the Cover Art Archive (default) · { relay:'https://…' } Discogs through a relay · { demo:{…} } stand-ins.
 const LookInside = (() => {
-  const CFG = window.__LOOK_INSIDE || null;
+  const CFG = window.__LOOK_INSIDE || { caa:true };   // live: the Cover Art Archive (a page may set Discogs via a relay instead)
   const on = () => !!(CFG && (CFG.relay || CFG.demo || CFG.caa));
   const caaMode = () => !!(CFG && CFG.caa && !CFG.relay && !CFG.demo);
   const relId = url => { const m = /\/release\/(\d+)/.exec(url || ''); return m ? m[1] : ''; };
