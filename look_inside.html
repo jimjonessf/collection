@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Collection · Look Inside test</title>
+<style>html,body{background:#0a0a0b}body{margin:0;padding:0 max(16px,3vw) 40px;color:#f3f0ea}
+.note{font:13px/1.5 system-ui,sans-serif;color:#cfc8bd;border:1px solid #3a3733;padding:10px 14px;margin:14px 0 0;max-width:900px}
+.note a{color:#ff9a5e}.note b{color:#f3f0ea}</style></head>
+<body>
+<!-- Test page: the live (black) site with the Look Inside button switched on, using stand-in pictures (no Discogs connection yet) -->
+<p class="note"><b>Look Inside test page.</b> Same as the live site, with a <b>Look Inside</b> button under each album's cover. Pictures are labeled stand-ins with a short pretend delay; real ones will come from Discogs once the relay is set up.
+Try: <a href="#CD0455">Aerial</a> (9 images) · <a href="#ALB0837">Hounds Of Love</a> (lots) · <a href="#ALB1098">Santana</a> (two copies) · <a href="#ALB1267">The Kick Inside</a> (cover only) · <a href="#CD0453">All In All</a> (no pictures) · <a href="#ALB1266">Nasty Gal</a> (connection error, then Try again works)</p>
+<script>
+window.__LOOK_INSIDE = { demo: { delay: 800,
+  counts: { '29561266': 9, '12795892': 22, '34011519': 6, '8355065': 4, '19463596': 1, '7670567': 0 },
+  fail: ['11428487'] } };
+</script>
+<div id="the-collection"></div>
+<script src="collection.js"></script>
+</body></html>
