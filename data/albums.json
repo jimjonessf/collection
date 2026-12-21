@@ -217843,5 +217843,168 @@
     "src": "Discogs"
    }
   ]
+ },
+ {
+  "id": "CD0455",
+  "artist": "Kate Bush",
+  "title": "Aerial",
+  "year": 2005,
+  "label": "Columbia",
+  "catno": "82796 97772 2",
+  "edition": "CD",
+  "reissue": "",
+  "type": "8th Studio Album",
+  "discs": "",
+  "acquired": "2026-12-20",
+  "discogs": "https://www.discogs.com/release/29561266-Kate-Bush-Aerial",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock",
+   "Acoustic"
+  ],
+  "notes": "2-CD album in a tri-fold card sleeve with a 24-page booklet (US, Sony DADC Terre Haute pressing). Disc 2 is the song cycle A Sky of Honey.",
+  "cover": "covers/CD0455.jpg",
+  "released": "2005-11-08",
+  "wiki": "",
+  "personnel": [
+   "Kate Bush – vocals, piano, keyboards, producer",
+   "Del Palmer – bass, recording and mix engineer",
+   "Dan McIntosh – electric and acoustic guitar",
+   "Peter Erskine – drums",
+   "Stuart Elliott – drums",
+   "Steve Sanger – drums",
+   "John Giblin – bass",
+   "Eberhard Weber – bass",
+   "Gary Brooker – Hammond organ, backing vocals",
+   "Lol Creme – backing vocals",
+   "Paddy Bush – backing vocals",
+   "Michael Kamen – orchestra arranger, conductor",
+   "London Metropolitan Orchestra – orchestra",
+   "Bosco D'Oliveira – percussion",
+   "Chris Hall – accordion",
+   "Michael Wood – vocals (A Coral Room)",
+   "James Guthrie – mastering"
+  ],
+  "artistKey": "Kate Bush",
+  "spAlbum": "6EK8l8rFuMpAn27TNOCwsH",
+  "vinylColor": "",
+  "medium": "CD",
+  "tracks": [
+   {
+    "p": "1-1",
+    "t": "King Of The Mountain",
+    "d": "4:53",
+    "sp": "09sbuqGCIGS6WdN6lzRNMg",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-2",
+    "t": "π",
+    "d": "6:09",
+    "sp": "6UaUjHFc3YnKnk9R8wN4ww",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-3",
+    "t": "Bertie",
+    "d": "4:18",
+    "sp": "2vx1vgjBaVPxFTCDIsc83F",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-4",
+    "t": "Mrs. Bartolozzi",
+    "d": "5:58",
+    "sp": "4d203weATlKsTdq7wkjX8n",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-5",
+    "t": "How To Be Invisible",
+    "d": "5:32",
+    "sp": "7ua8zx3i8U7clNNXpNsW4N",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-6",
+    "t": "Joanni",
+    "d": "4:56",
+    "sp": "0HyofiCgthJL9VDwytFmV5",
+    "src": "Discogs"
+   },
+   {
+    "p": "1-7",
+    "t": "A Coral Room",
+    "d": "6:12",
+    "sp": "17G8hAidrShkfrrDN2B8GS",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-1",
+    "t": "Prelude",
+    "d": "1:26",
+    "sp": "2Z6ynWKfXbp66zGf5GSbyD",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-2",
+    "t": "Prologue",
+    "d": "5:42",
+    "sp": "1xcKLHQ4KcI5rtFOsZusTv",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-3",
+    "t": "An Architect's Dream",
+    "d": "4:50",
+    "sp": "0RwmRvaoJKpTMnenlxYMxc",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-4",
+    "t": "The Painter's Link",
+    "d": "1:35",
+    "sp": "7MNRzcWW8EwjTLTlZmqDv0",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-5",
+    "t": "Sunset",
+    "d": "5:58",
+    "sp": "2996WS18xvEgYAyaMPpglz",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-6",
+    "t": "Aerial Tal",
+    "d": "1:01",
+    "sp": "2n2D35EgoIHB2SCXOzlIjL",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-7",
+    "t": "Somewhere In Between",
+    "d": "5:00",
+    "sp": "49nRB16eio3crw2VprMRHG",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-8",
+    "t": "Nocturn",
+    "d": "8:34",
+    "sp": "72PLLUXivN0B79cmjcqJgo",
+    "src": "Discogs"
+   },
+   {
+    "p": "2-9",
+    "t": "Aerial",
+    "d": "7:52",
+    "sp": "28jOrjYGAULo40hAWCnS3s",
+    "src": "Discogs"
+   }
+  ]
  }
 ]
