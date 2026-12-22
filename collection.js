@@ -1705,7 +1705,8 @@ const FastScroll = (() => {
 })();
 // ---- the meter's needle: swings to a beat while music plays, settles to the left when paused ----
 // (Spotify doesn't let a page hear its audio, so the movement is a lifelike imitation, not a measurement)
-// ---- the octopus DJ as shuffled clips (test page: window.__DJ_CLIPS = true) ----
+// ---- the octopus DJ as shuffled clips (on by default; window.__DJ_CLIPS = false brings back the single loop) ----
+const DJ_CLIPS_ON = window.__DJ_CLIPS !== false;
 // Every clip starts and ends on the same pose, so they play back to back in any order: a shuffle bag, so every routine
 // comes up once before any repeats. Two videos take turns so the next clip is ready the moment the current one ends.
 // Paused: the idle clip (records stopped, a slow tap on the deck, the odd blink). Speed follows the song's tempo (Tempo).
@@ -1750,7 +1751,7 @@ const Tempo = (() => {
     const t = ($('#nowTitle') || {}).textContent || '', a = (($('#nowSub') || {}).textContent || '').split(' · ')[0] || '';
     look(a.trim(), t.trim());
   };
-  if (window.__DJ_CLIPS && $('#nowTitle')){
+  if (DJ_CLIPS_ON && $('#nowTitle')){
     let tm; new MutationObserver(() => { clearTimeout(tm); tm = setTimeout(watch, 150); }).observe($('#nowTitle'), { childList:true, characterData:true, subtree:true });
   }
   return { rate:() => rate, on:f => listeners.push(f), bpm:0 };
@@ -1809,7 +1810,7 @@ const Meter = (() => {
   let vid = null, djOn = false;
   let deck = null;
   const showDJ = () => {
-    if (dj && window.__DJ_CLIPS && !deck){ el.classList.add('clips'); deck = new ClipDeck(el, false); vid = deck.v[0]; }
+    if (dj && DJ_CLIPS_ON && !deck){ el.classList.add('clips'); deck = new ClipDeck(el, false); vid = deck.v[0]; }
     if (dj && !vid){   // the loop is fetched the first time the octopus is needed
       const f = BASE + 'media/octopus_dj_' + (window.__COLLECTION_DARK ? 'dark' : 'light');   // the black version's build sets __COLLECTION_DARK
       el.insertAdjacentHTML('beforeend', `<video class="m-dj" muted loop playsinline preload="auto" poster="${f}.jpg?v=6" src="${f}.mp4?v=6"></video>`);
@@ -1862,13 +1863,13 @@ const Meter = (() => {
 const BigDJ = (() => {
   if (window.__BIG_DJ === false) return {};
   const P = $('#player'); if (!P) return {};
-  const MAXH = 150, MINH = 56, RATIO = window.__DJ_CLIPS ? 750 / 600 : 810 / 600;
+  const MAXH = 150, MINH = 56, RATIO = DJ_CLIPS_ON ? 750 / 600 : 810 / 600;
   let box = null, vid = null, mode = 'small', wasBig = false, deck = null;
   const NEXT = { small:'large', large:'off', off:'small' };
   const make = () => {
     if (box) return;
     const f = BASE + 'media/octopus_dj_' + (window.__COLLECTION_DARK ? 'dark' : 'light') + '_hd';   // the sharp version: he can be big here
-    if (window.__DJ_CLIPS){
+    if (DJ_CLIPS_ON){
       P.insertAdjacentHTML('beforeend', `<div class="big-dj clips" role="button" tabindex="0"></div>`);
       box = P.querySelector('.big-dj'); deck = new ClipDeck(box, true); vid = deck.v[0];
     } else {
