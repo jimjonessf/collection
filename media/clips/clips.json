@@ -40,8 +40,8 @@
   "flicker": true
  },
  "air": {
-  "beats": 8,
-  "frames": 118,
+  "beats": 12,
+  "frames": 177,
   "flicker": true
  },
  "build": {

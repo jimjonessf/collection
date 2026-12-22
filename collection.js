@@ -1764,7 +1764,7 @@ class ClipDeck {
     Tempo.on(r => this.v.forEach(v => { if (v.dataset.clip !== 'idle') v.playbackRate = r; }));
     this.v[1].style.visibility = 'hidden';
   }
-  url(n){ return BASE + 'media/clips/' + n + '_' + (window.__COLLECTION_DARK ? 'dark' : 'light') + (this.hd ? '_hd' : '') + '.mp4?v=1'; }
+  url(n){ return BASE + 'media/clips/' + n + '_' + (window.__COLLECTION_DARK ? 'dark' : 'light') + (this.hd ? '_hd' : '') + '.mp4?v=2'; }
   pick(){
     if (!this.bag.length){ this.bag = DJ_CLIPS.slice(); for (let i = this.bag.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [this.bag[i], this.bag[j]] = [this.bag[j], this.bag[i]]; } }
     return this.bag.pop();
