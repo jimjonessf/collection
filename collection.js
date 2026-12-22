@@ -1716,7 +1716,7 @@ const Meter = (() => {
   const showDJ = () => {
     if (dj && !vid){   // the loop is fetched the first time the octopus is needed
       const f = BASE + 'media/octopus_dj_' + (window.__COLLECTION_DARK ? 'dark' : 'light');   // the black version's build sets __COLLECTION_DARK
-      el.insertAdjacentHTML('beforeend', `<video class="m-dj" muted loop playsinline preload="auto" poster="${f}.jpg?v=5" src="${f}.mp4?v=5"></video>`);
+      el.insertAdjacentHTML('beforeend', `<video class="m-dj" muted loop playsinline preload="auto" poster="${f}.jpg?v=6" src="${f}.mp4?v=6"></video>`);
       vid = el.querySelector('.m-dj');
     }
     el.classList.toggle('dj', dj);
