@@ -85,7 +85,7 @@ extras = open(os.path.join(root, 'black_extras.js'), encoding='utf-8').read()
 assert '__BLACK_CSS__' in extras
 out = out.rstrip() + '\n\n' + extras.replace('__BLACK_CSS__', json.dumps(css).replace('</', '<\\/'))
 # the shelf on the home page starts hidden in this version (SHELF VIEW shows it), so it isn't built until then
-out = out.replace('\n(function ()', '\nwindow.__COLLECTION_SHELF = false;\n(function ()', 1)
+out = out.replace('\n(function ()', '\nwindow.__COLLECTION_SHELF = false;\nwindow.__COLLECTION_DARK = true;\n(function ()', 1)
 assert 'window.__COLLECTION_SHELF = false;' in out
 open(os.path.join(root, 'collection.js'), 'w', encoding='utf-8').write(out)
 print('collection.js (black) built from classic.js:', len(out), 'bytes')
