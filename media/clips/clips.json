@@ -58,5 +58,15 @@
   "beats": 16,
   "frames": 236,
   "flicker": true
+ },
+ "handstand": {
+  "beats": 12,
+  "frames": 177,
+  "flicker": false
+ },
+ "phones": {
+  "beats": 12,
+  "frames": 177,
+  "flicker": true
  }
 }

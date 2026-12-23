@@ -1710,7 +1710,7 @@ const DJ_CLIPS_ON = window.__DJ_CLIPS !== false;
 // Every clip starts and ends on the same pose, so they play back to back in any order: a shuffle bag, so every routine
 // comes up once before any repeats. Two videos take turns so the next clip is ready the moment the current one ends.
 // Paused: the idle clip (records stopped, a slow tap on the deck, the odd blink). Speed follows the song's tempo (Tempo).
-const DJ_CLIPS = ['groove', 'scratch', 'pointer', 'listen', 'jesus', 'ears', 'dance', 'taps', 'air', 'build', 'pump'];
+const DJ_CLIPS = ['groove', 'scratch', 'pointer', 'listen', 'jesus', 'ears', 'dance', 'taps', 'air', 'build', 'pump', 'handstand', 'phones'];
 const Tempo = (() => {
   // the song's BPM from Deezer's public catalogue (free, no key); his dance is drawn at 122 BPM, so playback speed = BPM / 122.
   // If the answer takes more than 1.5 s, or Deezer has no BPM for the song, he stays at 122.
