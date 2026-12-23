@@ -1710,7 +1710,7 @@ const DJ_CLIPS_ON = window.__DJ_CLIPS !== false;
 // Every clip starts and ends on the same pose, so they play back to back in any order: a shuffle bag, so every routine
 // comes up once before any repeats. Two videos take turns so the next clip is ready the moment the current one ends.
 // Paused: the idle clip (records stopped, a slow tap on the deck, the odd blink). Speed follows the song's tempo (Tempo).
-const DJ_FLAME_CHANCE = window.__DJ_FLAME_CHANCE ?? 0.28, DJ_LASER_CHANCE = window.__DJ_LASER_CHANCE ?? 0.25, DJ_SPARKLE_CHANCE = window.__DJ_SPARKLE_CHANCE ?? 0.22;
+const DJ_FLAME_CHANCE = window.__DJ_FLAME_CHANCE ?? 0.28, DJ_LASER_CHANCE = window.__DJ_LASER_CHANCE ?? 0.25, DJ_SPARKLE_CHANCE = window.__DJ_SPARKLE_CHANCE ?? 0.22, DJ_SMOKE_CHANCE = window.__DJ_SMOKE_CHANCE ?? 0.14;
 const DJ_SWIRL_CHANCE = window.__DJ_SWIRL_CHANCE ?? 0.35, DJ_DISCO_CHANCE = window.__DJ_DISCO_CHANCE ?? 0.28;    // per routine
 const DJ_CLIPS = ['groove', 'scratch', 'pointer', 'listen', 'jesus', 'ears', 'dance', 'taps', 'air', 'build', 'pump', 'handstand', 'phones'];
 const Tempo = (() => {
@@ -1763,7 +1763,7 @@ const Tempo = (() => {
 // But if Deezer says the song itself is faster than 100 BPM he goes back to dancing. No tempo for the song: the genre decides.
 const DJ_AMB_TAGS = new Set(['yacht rock', 'jazz', 'blues', 'classical', 'ambient', 'soul', 'soft rock', 'vocal', 'stage & screen', 'ballad', 'acoustic',
   'easy listening', 'downtempo', 'folk', 'conscious', 'soul-jazz', 'contemporary jazz', 'jazz-funk', "children's", 'cool jazz', 'gospel', 'holiday',
-  'dream pop', 'new age', 'piano blues', 'spoken word', 'ethereal', 'modern classical', 'orchestra']);
+  'dream pop', 'new age', 'piano blues', 'spoken word', 'ethereal', 'modern classical', 'orchestra', 'contemporary r&b', 'neo soul']);
 const DJ_AMB_BPM = 100;
 const DJ_AMB_CLIPS = ['amb_drift', 'amb_ears', 'amb_listen', 'amb_float', 'amb_conduct'];
 const DJMode = {
@@ -2068,6 +2068,102 @@ class DJSparkles {
     cx.restore(); cx.globalCompositeOperation = 'source-over';
   }
 }
+// ---- smoke cannons (black site): the same two launchers rise, and blast thick white smoke from both sides together for
+// two routines: dense at the nozzle, thinning out as it rolls across toward the middle. Never at the same time as the flamethrowers.
+class DJSmoke {
+  constructor(host){
+    this.host = host; this.on = false; this.run = false; this.P = []; this.t = 0;
+    host.insertAdjacentHTML('beforeend', '<canvas class="djfx djsm"></canvas>');
+    this.cv = host.querySelector('canvas.djsm'); this.cx = this.cv.getContext('2d');
+    this.small = host.classList.contains('meter');
+    // a few soft, slightly blotchy puffs drawn once and reused
+    this.sprites = [0, 1, 2].map(k => {
+      const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d');
+      for (let i = 0; i < 7; i++){
+        const px = 32 + (Math.random() - .5) * 18, py = 32 + (Math.random() - .5) * 18, r = 14 + Math.random() * 14;
+        const g = x.createRadialGradient(px, py, 0, px, py, r); g.addColorStop(0, 'rgba(218,220,230,0.16)'); g.addColorStop(1, 'rgba(218,220,230,0)');
+        x.fillStyle = g; x.fillRect(0, 0, 64, 64);
+      }
+      return c;
+    });
+  }
+  start(){ this.on = true; this.t = 0; this.lift = 0; this.lowering = false; this.watch = null; this.burst = null; this.nextAt = 1.0; this.P = []; this.loop(); }
+  finishWith(v){ if (this.on) this.watch = v; }
+  stopNow(){ if (this.on) { this.lowering = true; this.watch = null; } }
+  pause(){ this.run = false; }
+  resume(){ if (this.on) this.loop(); }
+  loop(){
+    if (this.run) return; this.run = true; let last = performance.now();
+    const tick = now => {
+      if (!this.run) return;
+      const dt = Math.min(0.05, (now - last) / 1000); last = now;
+      this.step(dt); this.draw();
+      if (!this.on) { this.run = false; this.cx.clearRect(0, 0, this.cv.width, this.cv.height); return; }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  geom(sd){
+    const up = this.lift * this.lift * (3 - 2 * this.lift), inw = sd === 'L' ? 1 : -1, th = 16 * Math.PI / 180 * inw;
+    const px = sd === 'L' ? 58 : 692, py = 543 + (1 - up) * 190, ax = [Math.sin(th), -Math.cos(th)];
+    return { px, py, ax, nr:[-ax[1], ax[0]], nz:[px + ax[0] * 18, py + ax[1] * 18], inw };
+  }
+  env(){ const b = this.burst; if (!b) return 0; const u = this.t - b.t0; return Math.max(0, Math.min(1, u / 0.15, (b.len - u) / 0.25)); }
+  step(dt){
+    this.t += dt;
+    if (this.watch && !this.lowering){
+      const v = this.watch, left = (v.duration - v.currentTime) / (v.playbackRate || 1);
+      if (isFinite(left) && left < 1.0) this.lowering = true; else if (isFinite(left) && left < 2.4) this.nextAt = Infinity;
+    }
+    this.lift = this.lowering ? Math.max(0, this.lift - dt / 0.8) : Math.min(1, this.lift + dt / 0.8);
+    if (this.burst && this.t > this.burst.t0 + this.burst.len) { this.burst = null; this.nextAt = this.t + 0.45 + Math.random() * 0.3; }
+    if (!this.burst && !this.lowering && this.lift >= 1 && this.t >= this.nextAt) this.burst = { t0:this.t, len:1.3 };
+    if (this.lowering && this.lift <= 0 && !this.P.length) { this.on = false; return; }
+    const e = this.lowering ? 0 : this.env(), gauss = () => Math.sqrt(-2 * Math.log(Math.random() + 1e-9)) * Math.cos(2 * Math.PI * Math.random());
+    if (e > 0) for (const sd of ['L', 'R']){
+      const g = this.geom(sd); let n = (this.small ? 80 : 140) * e * dt; n = Math.floor(n) + (Math.random() < n % 1 ? 1 : 0);
+      const a0 = Math.atan2(g.ax[1], g.ax[0]);
+      for (let i = 0; i < n; i++){
+        const a = a0 + (gauss() * 5 + g.inw * 16) * Math.PI / 180, sp = 525 + Math.random() * 225;
+        this.P.push({ x:g.nz[0] + gauss() * 2, y:g.nz[1], vx:Math.cos(a) * sp, vy:Math.sin(a) * sp, age:0, life:2 + Math.random(), x0:g.nz[0], y0:g.nz[1], k:Math.random() * 3 | 0, rot:Math.random() * 6.28 });
+      }
+    }
+    for (const p of this.P){
+      p.age += dt; const dr = Math.pow(p.age < 0.7 ? 0.955 : 0.97, dt * 30);
+      p.vx *= dr; p.vy = p.vy * dr - 18 * dt + gauss() * 25 * dt;
+      p.x += p.vx * dt; p.y += p.vy * dt;
+    }
+    this.P = this.P.filter(p => p.age < p.life);
+  }
+  draw(){
+    const cv = this.cv, cx = this.cx, r = this.host.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
+    const w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+    if (cv.width !== w || cv.height !== h){ cv.width = w; cv.height = h; }
+    cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, w, h);
+    const s = Math.min(w / 750, h / 600), ox = (w - 750 * s) / 2, oy = (h - 600 * s) / 2;
+    cx.setTransform(s, 0, 0, s, ox, oy); cx.save(); cx.beginPath(); cx.rect(0, 0, 750, 600); cx.clip();
+    if (this.lift > 0) for (const sd of ['L', 'R']){                     // the launchers
+      const g = this.geom(sd);
+      cx.strokeStyle = 'rgb(40,40,45)'; cx.lineWidth = 3; cx.beginPath(); cx.moveTo(g.px, g.py); cx.lineTo(g.px, 640); cx.stroke();
+      cx.beginPath(); cx.moveTo(g.px - g.nr[0] * 13, g.py - g.nr[1] * 13); cx.lineTo(g.px + g.nr[0] * 13, g.py + g.nr[1] * 13);
+      cx.lineTo(g.nz[0] + g.nr[0] * 15, g.nz[1] + g.nr[1] * 15); cx.lineTo(g.nz[0] - g.nr[0] * 15, g.nz[1] - g.nr[1] * 15); cx.closePath();
+      cx.fillStyle = 'rgb(48,48,54)'; cx.fill(); cx.strokeStyle = 'rgb(125,72,50)'; cx.lineWidth = 1; cx.stroke();
+    }
+    for (const p of this.P){                                              // the smoke: thickest near the nozzle, thinning as it goes
+      const dist = Math.min(1, Math.hypot(p.x - p.x0, p.y - p.y0) / 520);
+      const a = (0.85 - 0.7 * Math.pow(dist, 0.8)) * Math.min(1, (p.life - p.age) / 1.0) * 0.32, rad = 9 + 66 * Math.pow(p.age, 0.65);
+      if (a <= 0.01) continue;
+      cx.globalAlpha = Math.min(1, a); cx.drawImage(this.sprites[p.k], p.x - rad * 1.4, p.y - rad * 1.4, rad * 2.8, rad * 2.8);
+    }
+    const e = this.lowering ? 0 : this.env();
+    if (e > 0) for (const sd of ['L', 'R']){                             // the blast: a bright, dense jet right out of the nozzle
+      const g = this.geom(sd), ln = (170 + 25 * Math.sin(this.t * 31)) * e;
+      for (let j = 0; j < 12; j++){ const u = j / 11, x = g.nz[0] + g.ax[0] * u * ln, y = g.nz[1] + g.ax[1] * u * ln, rad = 4 + 22 * u;
+        cx.globalAlpha = 0.6 * e * (1 - 0.6 * u); cx.drawImage(this.sprites[j % 3], x - rad * 1.5, y - rad * 1.5, rad * 3, rad * 3); }
+    }
+    cx.globalAlpha = 1; cx.restore();
+  }
+}
 class ClipDeck {
   constructor(host, hd){
     this.host = host; this.hd = hd; this.bag = []; this.state = 'stopped';
@@ -2079,6 +2175,7 @@ class ClipDeck {
     this.fx = window.__COLLECTION_DARK ? new DJFlames(host) : null; this.vfx = ['', ''];
     this.lz = window.__COLLECTION_DARK ? new DJLasers(host) : null;
     this.sp = new DJSparkles(host, this);
+    this.sm = window.__COLLECTION_DARK ? new DJSmoke(host) : null;
   }
   // Three things are shuffled separately: which routine comes next, whether the deck's lines swirl with colour,
   // and (black site only) whether the disco ball drops in. The ball stays for two routines: 'din' brings it in, 'dout' takes it away.
@@ -2087,7 +2184,7 @@ class ClipDeck {
     if (DJMode.ambient()){
       if (!this.abag || !this.abag.length){ this.abag = DJ_AMB_CLIPS.slice(); for (let i = this.abag.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [this.abag[i], this.abag[j]] = [this.abag[j], this.abag[i]]; } }
       const n = this.abag.pop();
-      this.discoNext = false; this.flameNext = false;                 // no disco ball or flamethrowers in ambient mode
+      this.discoNext = false; this.flameNext = false; this.smokeNext = false;   // no disco ball, flamethrowers or smoke in ambient mode
       let l = '', k = '';
       if (this.laserNext){ l = 'lout'; this.laserNext = false; this.laserWait = 2; }
       else if (this.lz && !(this.laserWait > 0) && Math.random() < DJ_LASER_CHANCE){ l = 'lin'; this.laserNext = true; }
@@ -2105,8 +2202,14 @@ class ClipDeck {
     else if (this.discoWait > 0) this.discoWait--;
     let f = '';                                                 // flamethrowers: decided on their own, also two routines long
     if (this.flameNext){ f = 'fout'; this.flameNext = false; this.flameWait = 2; }
-    else if (this.fx && !(this.flameWait > 0) && Math.random() < DJ_FLAME_CHANCE){ f = 'fin'; this.flameNext = true; }
+    else if (this.fx && !(this.flameWait > 0) && !this.smokeNext && Math.random() < DJ_FLAME_CHANCE){ f = 'fin'; this.flameNext = true; }
     else if (this.flameWait > 0) this.flameWait--;
+    // smoke cannons: half as often as the flamethrowers, and never with them (nor straight after them, while their smoke clears)
+    let m = '';
+    if (this.smokeNext){ m = 'mout'; this.smokeNext = false; this.smokeWait = 2; this.flameWait = Math.max(this.flameWait || 0, 1); }
+    else if (this.sm && !f && !this.flameNext && !(this.smokeWait > 0) && Math.random() < DJ_SMOKE_CHANCE){ m = 'min'; this.smokeNext = true; }
+    else if (this.smokeWait > 0) this.smokeWait--;
+    if (f === 'fout') this.smokeWait = Math.max(this.smokeWait || 0, 1);
     let l = '';                                                 // lasers: their own coin toss, also two routines long
     if (this.laserNext){ l = 'lout'; this.laserNext = false; this.laserWait = 2; }
     else if (this.lz && !(this.laserWait > 0) && Math.random() < DJ_LASER_CHANCE){ l = 'lin'; this.laserNext = true; }
@@ -2116,13 +2219,13 @@ class ClipDeck {
     else if (!(this.sparkWait > 0) && Math.random() < DJ_SPARKLE_CHANCE){ k = 'kin'; this.sparkNext = true; }
     else if (this.sparkWait > 0) this.sparkWait--;
     const sw = Math.random() < DJ_SWIRL_CHANCE ? 'swirl' : '';
-    return { n, v: (d + sw) || 'plain', f, l, k };
+    return { n, v: (d + sw) || 'plain', f, l, k, m };
   }
   load(v, c){
     if (typeof c === 'string') c = { n:c, v:'plain' };
     const key = c.n + '/' + c.v;
-    if (v.dataset.key === key && v.src) { v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.dataset.amb = c.amb ? '1' : ''; v.currentTime = 0; return; }
-    v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.dataset.amb = c.amb ? '1' : '';
+    if (v.dataset.key === key && v.src) { v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.dataset.amb = c.amb ? '1' : ''; v.dataset.sm = c.m || ''; v.currentTime = 0; return; }
+    v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.dataset.amb = c.amb ? '1' : ''; v.dataset.sm = c.m || '';
     v.dataset.key = key; v.dataset.clip = c.n; v.src = this.url(c); v.loop = c.n === 'idle'; v.load();
   }
   show(i){ this.cur = i; this.v[i].style.visibility = ''; this.v[1 - i].style.visibility = 'hidden'; }
@@ -2130,6 +2233,7 @@ class ClipDeck {
     if (this.fx){ if (v.dataset.fx === 'fin') this.fx.start(); else if (v.dataset.fx === 'fout') this.fx.finishWith(v); else this.fx.stopNow(); }
     const amb = v.dataset.amb === '1';
     if (this.lz){ if (v.dataset.lz === 'lin') this.lz.start(amb); else if (v.dataset.lz === 'lout') this.lz.finishWith(v); else this.lz.stopNow(); }
+    if (this.sm){ if (v.dataset.sm === 'min') this.sm.start(); else if (v.dataset.sm === 'mout') this.sm.finishWith(v); else this.sm.stopNow(); }
     if (v.dataset.sp === 'kin') this.sp.start(amb); else if (v.dataset.sp === 'kout') this.sp.finishWith(v); else this.sp.stopNow();
   }
   go(v){ v.playbackRate = (v.dataset.clip === 'idle' || v.dataset.amb === '1') ? 1 : Tempo.rate(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
@@ -2138,7 +2242,7 @@ class ClipDeck {
     if (this.state === 'dance') return;
     const from = this.state; this.state = 'dance';
     const v = this.v[this.cur];
-    if (from === 'paused-dance' && v.dataset.clip && v.dataset.clip !== 'idle'){ this.go(v); if (this.fx) this.fx.resume(); if (this.lz) this.lz.resume(); this.sp.resume(); return; }   // carry on where he was
+    if (from === 'paused-dance' && v.dataset.clip && v.dataset.clip !== 'idle'){ this.go(v); if (this.fx) this.fx.resume(); if (this.lz) this.lz.resume(); if (this.sm) this.sm.resume(); this.sp.resume(); return; }   // carry on where he was
     this.load(v, this.pick()); this.go(v); this.started(v); this.preload();
   }
   preload(){ const nx = this.v[1 - this.cur]; this.load(nx, this.pick()); nx.pause(); }
@@ -2153,13 +2257,13 @@ class ClipDeck {
   // music paused: the idle clip
   idle(){
     if (this.state === 'idle') return;
-    this.state = 'idle'; this.discoNext = false; this.flameNext = false; this.laserNext = false; this.sparkNext = false; if (this.fx) this.fx.stopNow(); if (this.lz) this.lz.stopNow(); this.sp.stopNow();                 // the music stopped: the lights go off and the ball goes with them
+    this.state = 'idle'; this.discoNext = false; this.flameNext = false; this.laserNext = false; this.sparkNext = false; this.smokeNext = false; if (this.fx) this.fx.stopNow(); if (this.lz) this.lz.stopNow(); if (this.sm) this.sm.stopNow(); this.sp.stopNow();                 // the music stopped: the lights go off and the ball goes with them
     const v = this.v[this.cur]; v.pause();
     const other = this.v[1 - this.cur];
     this.load(other, 'idle'); this.go(other); this.show(1 - this.cur);
   }
   // not on screen: hold still
-  stop(){ if (this.state === 'stopped' || this.state === 'paused-dance') return; this.state = this.state === 'dance' ? 'paused-dance' : 'stopped'; this.v.forEach(v => v.pause()); if (this.fx) this.fx.pause(); if (this.lz) this.lz.pause(); this.sp.pause(); }
+  stop(){ if (this.state === 'stopped' || this.state === 'paused-dance') return; this.state = this.state === 'dance' ? 'paused-dance' : 'stopped'; this.v.forEach(v => v.pause()); if (this.fx) this.fx.pause(); if (this.lz) this.lz.pause(); if (this.sm) this.sm.pause(); this.sp.pause(); }
 }
 const Meter = (() => {
   const el = $('.player .meter'); if (!el) return {};
