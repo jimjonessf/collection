@@ -1704,7 +1704,7 @@ const DJ_CLIPS_ON = window.__DJ_CLIPS !== false;
 // Every clip starts and ends on the same pose, so they play back to back in any order: a shuffle bag, so every routine
 // comes up once before any repeats. Two videos take turns so the next clip is ready the moment the current one ends.
 // Paused: the idle clip (records stopped, a slow tap on the deck, the odd blink). Speed follows the song's tempo (Tempo).
-const DJ_FLAME_CHANCE = window.__DJ_FLAME_CHANCE ?? 0.28;
+const DJ_FLAME_CHANCE = window.__DJ_FLAME_CHANCE ?? 0.28, DJ_LASER_CHANCE = window.__DJ_LASER_CHANCE ?? 0.25;
 const DJ_SWIRL_CHANCE = window.__DJ_SWIRL_CHANCE ?? 0.35, DJ_DISCO_CHANCE = window.__DJ_DISCO_CHANCE ?? 0.28;    // per routine
 const DJ_CLIPS = ['groove', 'scratch', 'pointer', 'listen', 'jesus', 'ears', 'dance', 'taps', 'air', 'build', 'pump', 'handstand', 'phones'];
 const Tempo = (() => {
@@ -1872,6 +1872,79 @@ class DJFlames {
     cx.restore(); cx.globalCompositeOperation = 'source-over';
   }
 }
+// ---- lasers (black site): blue and white beams fanning down from the upper left corner for two routines, slow sweeps with
+// a soft trail. Each time one of three styles: 1 sweep with the colour flipping each bar, 4 two chases crossing, 5 soft fan.
+class DJLasers {
+  constructor(host){
+    this.host = host; this.on = false; this.run = false;
+    host.insertAdjacentHTML('beforeend', '<canvas class="djfx djlz"></canvas>');
+    this.cv = host.querySelector('canvas.djlz'); this.cx = this.cv.getContext('2d');
+  }
+  start(){ this.on = true; this.b = 0; this.fade = 0; this.ending = false; this.watch = null; this.style = [1, 4, 5][Math.random() * 3 | 0]; this.loop(); }
+  finishWith(v){ if (this.on) this.watch = v; }
+  stopNow(){ if (this.on) { this.ending = true; this.watch = null; } }
+  pause(){ this.run = false; }
+  resume(){ if (this.on) this.loop(); }
+  loop(){
+    if (this.run) return; this.run = true; let last = performance.now();
+    const tick = now => {
+      if (!this.run) return;
+      const dt = Math.min(0.05, (now - last) / 1000); last = now;
+      this.step(dt); this.draw();
+      if (!this.on) { this.run = false; this.cx.clearRect(0, 0, this.cv.width, this.cv.height); return; }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  step(dt){
+    this.b += dt * 122 / 60 * Tempo.rate();                     // its own beat count, at the song's tempo
+    if (this.watch && !this.ending){
+      const v = this.watch, left = (v.duration - v.currentTime) / (v.playbackRate || 1);
+      if (isFinite(left) && left < 0.8) this.ending = true;
+    }
+    this.fade = this.ending ? Math.max(0, this.fade - dt / 0.6) : Math.min(1, this.fade + dt / 0.5);
+    if (this.ending && this.fade <= 0) this.on = false;
+  }
+  draw(){
+    const cv = this.cv, cx = this.cx, r = this.host.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
+    const w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+    if (cv.width !== w || cv.height !== h){ cv.width = w; cv.height = h; }
+    cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, w, h);
+    if (!this.on) return;
+    const s = Math.min(w / 750, h / 600), ox = (w - 750 * s) / 2, oy = (h - 600 * s) / 2;
+    cx.setTransform(s, 0, 0, s, ox, oy); cx.save(); cx.beginPath(); cx.rect(0, 0, 750, 600); cx.clip();
+    const BLUE = [40, 110, 255], WHITE = [235, 240, 255], mix = f => BLUE.map((c, j) => Math.round(c + (WHITE[j] - c) * f));
+    const b = this.b, n = 16, flash = Math.exp(-(b % 4) * 7), bar = Math.floor(b / 4) % 2 === 0, tr = 0.7, sx = 28, sy = 18;
+    const trail = (st, i) => Math.exp(-(((st - i) % n) + n) % n * tr);
+    const beams = [];
+    if (this.style === 1){ const st = Math.floor(b * 4) % n; for (let i = 0; i < n; i++) beams.push([i, bar ? BLUE : WHITE, 0.08 + 0.9 * trail(st, i) + 0.9 * flash]); }
+    else if (this.style === 4){ const sa = Math.floor(b * 4) % n, sb = n - 1 - sa;
+      for (let i = 0; i < n; i++){ const ia = trail(sa, i), ib = Math.exp(-(((i - sb) % n) + n) % n * tr); beams.push([i, mix(ib / (ia + ib + 1e-6)), 0.08 + 0.9 * Math.max(ia, ib) + 0.5 * flash]); } }
+    else { const st = Math.floor(b * 4) % n, sw = 0.5 - 0.5 * Math.cos(2 * Math.PI * b / 4);
+      for (let i = 0; i < n; i++) beams.push([i, bar ? BLUE : WHITE, 0.18 + 0.1 * sw + 0.75 * trail(st, i)]); }
+    cx.globalCompositeOperation = 'lighter'; cx.lineCap = 'round';
+    for (const [i, c, raw] of beams){
+      const inten = Math.min(1, raw) * this.fade * 0.85;
+      const ang = (22 + 64 * i / (n - 1)) * Math.PI / 180, dx = Math.cos(ang), dy = Math.sin(ang);
+      let t = Math.min(dx > 0 ? (755 - sx) / dx : 1e9, dy > 0 ? (605 - sy) / dy : 1e9), floor = false;
+      if (dy > 0.05 && (575 - sy) / dy < t){ t = (575 - sy) / dy; floor = true; }
+      const ex = sx + dx * t, ey = sy + dy * t, rgb = c.join(',');
+      for (const [lw, al] of [[14, 0.05], [5, 0.16], [1.3, 0.95]]){
+        cx.strokeStyle = `rgba(${rgb},${(al * inten).toFixed(3)})`; cx.lineWidth = lw;
+        cx.beginPath(); cx.moveTo(sx, sy); cx.lineTo(ex, ey); cx.stroke();
+      }
+      if (floor && inten > 0.25){                                 // where a bright beam hits the floor
+        cx.save(); cx.translate(ex, ey); cx.scale(1, 0.25);
+        const g = cx.createRadialGradient(0, 0, 0, 0, 0, 30); g.addColorStop(0, `rgba(${rgb},${(0.6 * inten).toFixed(3)})`); g.addColorStop(1, `rgba(${rgb},0)`);
+        cx.fillStyle = g; cx.beginPath(); cx.arc(0, 0, 30, 0, 6.283); cx.fill(); cx.restore();
+      }
+    }
+    cx.globalCompositeOperation = 'source-over';                 // the laser head
+    cx.fillStyle = 'rgb(50,50,56)'; cx.beginPath(); cx.arc(sx, sy, 9, 0, 6.283); cx.fill();
+    cx.fillStyle = `rgba(150,190,255,${(0.4 + 0.6 * this.fade).toFixed(3)})`; cx.beginPath(); cx.arc(sx, sy, 4, 0, 6.283); cx.fill();
+    cx.restore();
+  }
+}
 class ClipDeck {
   constructor(host, hd){
     this.host = host; this.hd = hd; this.bag = []; this.state = 'stopped';
@@ -1881,6 +1954,7 @@ class ClipDeck {
     Tempo.on(r => this.v.forEach(v => { if (v.dataset.clip !== 'idle') v.playbackRate = r; }));
     this.v[1].style.visibility = 'hidden';
     this.fx = window.__COLLECTION_DARK ? new DJFlames(host) : null; this.vfx = ['', ''];
+    this.lz = window.__COLLECTION_DARK ? new DJLasers(host) : null;
   }
   // Three things are shuffled separately: which routine comes next, whether the deck's lines swirl with colour,
   // and (black site only) whether the disco ball drops in. The ball stays for two routines: 'din' brings it in, 'dout' takes it away.
@@ -1896,20 +1970,24 @@ class ClipDeck {
     if (this.flameNext){ f = 'fout'; this.flameNext = false; this.flameWait = 2; }
     else if (this.fx && !(this.flameWait > 0) && Math.random() < DJ_FLAME_CHANCE){ f = 'fin'; this.flameNext = true; }
     else if (this.flameWait > 0) this.flameWait--;
+    let l = '';                                                 // lasers: their own coin toss, also two routines long
+    if (this.laserNext){ l = 'lout'; this.laserNext = false; this.laserWait = 2; }
+    else if (this.lz && !(this.laserWait > 0) && Math.random() < DJ_LASER_CHANCE){ l = 'lin'; this.laserNext = true; }
+    else if (this.laserWait > 0) this.laserWait--;
     const sw = Math.random() < DJ_SWIRL_CHANCE ? 'swirl' : '';
-    return { n, v: (d + sw) || 'plain', f };
+    return { n, v: (d + sw) || 'plain', f, l };
   }
   load(v, c){
     if (typeof c === 'string') c = { n:c, v:'plain' };
     const key = c.n + '/' + c.v;
-    if (v.dataset.key === key && v.src) { v.dataset.fx = c.f || ''; v.currentTime = 0; return; }
-    v.dataset.fx = c.f || '';
+    if (v.dataset.key === key && v.src) { v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.currentTime = 0; return; }
+    v.dataset.fx = c.f || ''; v.dataset.lz = c.l || '';
     v.dataset.key = key; v.dataset.clip = c.n; v.src = this.url(c); v.loop = c.n === 'idle'; v.load();
   }
   show(i){ this.cur = i; this.v[i].style.visibility = ''; this.v[1 - i].style.visibility = 'hidden'; }
   started(v){                                                 // a clip just began: start or wind down the flamethrowers
-    if (!this.fx) return;
-    if (v.dataset.fx === 'fin') this.fx.start(); else if (v.dataset.fx === 'fout') this.fx.finishWith(v); else this.fx.stopNow();
+    if (this.fx){ if (v.dataset.fx === 'fin') this.fx.start(); else if (v.dataset.fx === 'fout') this.fx.finishWith(v); else this.fx.stopNow(); }
+    if (this.lz){ if (v.dataset.lz === 'lin') this.lz.start(); else if (v.dataset.lz === 'lout') this.lz.finishWith(v); else this.lz.stopNow(); }
   }
   go(v){ v.playbackRate = v.dataset.clip === 'idle' ? 1 : Tempo.rate(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
   // music playing: dance through the shuffled clips
@@ -1917,7 +1995,7 @@ class ClipDeck {
     if (this.state === 'dance') return;
     const from = this.state; this.state = 'dance';
     const v = this.v[this.cur];
-    if (from === 'paused-dance' && v.dataset.clip && v.dataset.clip !== 'idle'){ this.go(v); if (this.fx) this.fx.resume(); return; }   // carry on where he was
+    if (from === 'paused-dance' && v.dataset.clip && v.dataset.clip !== 'idle'){ this.go(v); if (this.fx) this.fx.resume(); if (this.lz) this.lz.resume(); return; }   // carry on where he was
     this.load(v, this.pick()); this.go(v); this.started(v); this.preload();
   }
   preload(){ const nx = this.v[1 - this.cur]; this.load(nx, this.pick()); nx.pause(); }
@@ -1931,13 +2009,13 @@ class ClipDeck {
   // music paused: the idle clip
   idle(){
     if (this.state === 'idle') return;
-    this.state = 'idle'; this.discoNext = false; this.flameNext = false; if (this.fx) this.fx.stopNow();                 // the music stopped: the lights go off and the ball goes with them
+    this.state = 'idle'; this.discoNext = false; this.flameNext = false; this.laserNext = false; if (this.fx) this.fx.stopNow(); if (this.lz) this.lz.stopNow();                 // the music stopped: the lights go off and the ball goes with them
     const v = this.v[this.cur]; v.pause();
     const other = this.v[1 - this.cur];
     this.load(other, 'idle'); this.go(other); this.show(1 - this.cur);
   }
   // not on screen: hold still
-  stop(){ if (this.state === 'stopped' || this.state === 'paused-dance') return; this.state = this.state === 'dance' ? 'paused-dance' : 'stopped'; this.v.forEach(v => v.pause()); if (this.fx) this.fx.pause(); }
+  stop(){ if (this.state === 'stopped' || this.state === 'paused-dance') return; this.state = this.state === 'dance' ? 'paused-dance' : 'stopped'; this.v.forEach(v => v.pause()); if (this.fx) this.fx.pause(); if (this.lz) this.lz.pause(); }
 }
 const Meter = (() => {
   const el = $('.player .meter'); if (!el) return {};
