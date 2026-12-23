@@ -1704,7 +1704,7 @@ const DJ_CLIPS_ON = window.__DJ_CLIPS !== false;
 // Every clip starts and ends on the same pose, so they play back to back in any order: a shuffle bag, so every routine
 // comes up once before any repeats. Two videos take turns so the next clip is ready the moment the current one ends.
 // Paused: the idle clip (records stopped, a slow tap on the deck, the odd blink). Speed follows the song's tempo (Tempo).
-const DJ_SWIRL_CHANCE = window.__DJ_SWIRL_CHANCE ?? 0.35, DJ_DISCO_CHANCE = window.__DJ_DISCO_CHANCE ?? 0.15;    // per routine
+const DJ_SWIRL_CHANCE = window.__DJ_SWIRL_CHANCE ?? 0.35, DJ_DISCO_CHANCE = window.__DJ_DISCO_CHANCE ?? 0.28;    // per routine
 const DJ_CLIPS = ['groove', 'scratch', 'pointer', 'listen', 'jesus', 'ears', 'dance', 'taps', 'air', 'build', 'pump', 'handstand', 'phones'];
 const Tempo = (() => {
   // the song's BPM from Deezer's public catalogue (free, no key); his dance is drawn at 122 BPM, so playback speed = BPM / 122.
@@ -1767,7 +1767,7 @@ class ClipDeck {
     if (!this.bag.length){ this.bag = DJ_CLIPS.slice(); for (let i = this.bag.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [this.bag[i], this.bag[j]] = [this.bag[j], this.bag[i]]; } }
     const n = this.bag.pop();
     let d = '';
-    if (this.discoNext){ d = 'dout'; this.discoNext = false; this.discoWait = 3; }            // the ball leaves at the end of the second routine
+    if (this.discoNext){ d = 'dout'; this.discoNext = false; this.discoWait = 2; }            // the ball leaves at the end of the second routine
     else if (window.__COLLECTION_DARK && !(this.discoWait > 0) && Math.random() < DJ_DISCO_CHANCE){ d = 'din'; this.discoNext = true; }
     else if (this.discoWait > 0) this.discoWait--;
     const sw = Math.random() < DJ_SWIRL_CHANCE ? 'swirl' : '';
