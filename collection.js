@@ -1959,12 +1959,12 @@ const DJTops = (() => {
   const get = n => {
     if (cache[n] !== undefined) return cache[n];
     cache[n] = null;
-    const img = new Image();
+    const img = new Image(); img.crossOrigin = 'anonymous';      // the site is embedded on mrjonessf.com: without this the browser won't let us read the map
     img.onload = () => { try { const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const x = c.getContext('2d'); x.drawImage(img, 0, 0);
       const d = x.getImageData(0, 0, img.width, img.height).data, a = new Uint8Array(img.width * img.height);
       for (let i = 0; i < a.length; i++) a[i] = d[i * 4];
       cache[n] = { w:img.width, h:img.height, a }; } catch (e) {} };
-    img.src = BASE + 'media/clips2/top/' + n + '.png?v=1';
+    img.src = BASE + 'media/clips2/top/' + n + '.png?v=2';
     return null;
   };
   // the y (in the 750 x 600 picture) of the first thing a sparkle at x would land on, at this moment of this routine
