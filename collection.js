@@ -1710,6 +1710,7 @@ const DJ_CLIPS_ON = window.__DJ_CLIPS !== false;
 // Every clip starts and ends on the same pose, so they play back to back in any order: a shuffle bag, so every routine
 // comes up once before any repeats. Two videos take turns so the next clip is ready the moment the current one ends.
 // Paused: the idle clip (records stopped, a slow tap on the deck, the odd blink). Speed follows the song's tempo (Tempo).
+const DJ_SWIRL_CHANCE = window.__DJ_SWIRL_CHANCE ?? 0.35, DJ_DISCO_CHANCE = window.__DJ_DISCO_CHANCE ?? 0.15;    // per routine
 const DJ_CLIPS = ['groove', 'scratch', 'pointer', 'listen', 'jesus', 'ears', 'dance', 'taps', 'air', 'build', 'pump', 'handstand', 'phones'];
 const Tempo = (() => {
   // the song's BPM from Deezer's public catalogue (free, no key); his dance is drawn at 122 BPM, so playback speed = BPM / 122.
@@ -1765,12 +1766,25 @@ class ClipDeck {
     Tempo.on(r => this.v.forEach(v => { if (v.dataset.clip !== 'idle') v.playbackRate = r; }));
     this.v[1].style.visibility = 'hidden';
   }
-  url(n){ return BASE + 'media/clips/' + n + '_' + (window.__COLLECTION_DARK ? 'dark' : 'light') + (this.hd ? '_hd' : '') + '.mp4?v=2'; }
+  // Three things are shuffled separately: which routine comes next, whether the deck's lines swirl with colour,
+  // and (black site only) whether the disco ball drops in. The ball stays for two routines: 'din' brings it in, 'dout' takes it away.
+  url(c){ return BASE + 'media/clips2/' + c.n + '_' + (window.__COLLECTION_DARK ? 'dark' : 'light') + '_' + c.v + (this.hd ? '_hd' : '') + '.mp4?v=1'; }
   pick(){
     if (!this.bag.length){ this.bag = DJ_CLIPS.slice(); for (let i = this.bag.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [this.bag[i], this.bag[j]] = [this.bag[j], this.bag[i]]; } }
-    return this.bag.pop();
+    const n = this.bag.pop();
+    let d = '';
+    if (this.discoNext){ d = 'dout'; this.discoNext = false; this.discoWait = 3; }            // the ball leaves at the end of the second routine
+    else if (window.__COLLECTION_DARK && !(this.discoWait > 0) && Math.random() < DJ_DISCO_CHANCE){ d = 'din'; this.discoNext = true; }
+    else if (this.discoWait > 0) this.discoWait--;
+    const sw = Math.random() < DJ_SWIRL_CHANCE ? 'swirl' : '';
+    return { n, v: (d + sw) || 'plain' };
   }
-  load(v, n){ if (v.dataset.clip === n && v.src) { v.currentTime = 0; return; } v.dataset.clip = n; v.src = this.url(n); v.loop = n === 'idle'; v.load(); }
+  load(v, c){
+    if (typeof c === 'string') c = { n:c, v:'plain' };
+    const key = c.n + '/' + c.v;
+    if (v.dataset.key === key && v.src) { v.currentTime = 0; return; }
+    v.dataset.key = key; v.dataset.clip = c.n; v.src = this.url(c); v.loop = c.n === 'idle'; v.load();
+  }
   show(i){ this.cur = i; this.v[i].style.visibility = ''; this.v[1 - i].style.visibility = 'hidden'; }
   go(v){ v.playbackRate = v.dataset.clip === 'idle' ? 1 : Tempo.rate(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
   // music playing: dance through the shuffled clips
@@ -1792,7 +1806,7 @@ class ClipDeck {
   // music paused: the idle clip
   idle(){
     if (this.state === 'idle') return;
-    this.state = 'idle';
+    this.state = 'idle'; this.discoNext = false;                 // the music stopped: the lights go off and the ball goes with them
     const v = this.v[this.cur]; v.pause();
     const other = this.v[1 - this.cur];
     this.load(other, 'idle'); this.go(other); this.show(1 - this.cur);
