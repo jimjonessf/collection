@@ -1726,7 +1726,7 @@ const Tempo = (() => {
     return Math.min(1.3, Math.max(0.75, bpm / 122));
   };
   async function look(artist, title){
-    const k = (artist + '|' + title).toLowerCase(); if (!title || k === key) return; key = k;
+    const k = (artist + '|' + title).toLowerCase(); if (!title || k === key) return; key = k; Tempo.bpm = null;   // unknown until Deezer answers
     let bpm = null;
     try { const v = localStorage.getItem('djbpm:' + k); if (v !== null) bpm = +v; } catch (e) {}
     if (bpm === null){
@@ -1752,6 +1752,22 @@ const Tempo = (() => {
   }
   return { rate:() => rate, on:f => listeners.push(f), bpm:0 };
 })();
+// ---- ambient octopus: for albums with any of these genre or style tags he plays his slow, dreamy routines (flowing arms,
+// slow blinks, no bopping; no disco ball, flamethrowers or colour swirl; lasers in dark blue and purple, slow sparkle rain).
+// But if Deezer says the song itself is faster than 100 BPM he goes back to dancing. No tempo for the song: the genre decides.
+const DJ_AMB_TAGS = new Set(['yacht rock', 'jazz', 'blues', 'classical', 'ambient', 'soul', 'soft rock', 'vocal', 'stage & screen', 'ballad', 'acoustic',
+  'easy listening', 'downtempo', 'folk', 'conscious', 'soul-jazz', 'contemporary jazz', 'jazz-funk', "children's", 'cool jazz', 'gospel', 'holiday',
+  'dream pop', 'new age', 'piano blues', 'spoken word', 'ethereal', 'modern classical', 'orchestra']);
+const DJ_AMB_BPM = 100;
+const DJ_AMB_CLIPS = ['amb_drift', 'amb_ears', 'amb_listen', 'amb_float', 'amb_conduct'];
+const DJMode = {
+  album(){ const cur = Player.queue[Player.idx], id = (Player.queue.length && cur && cur.albumId) || Player.albumId; return id ? ALBUMS.find(x => x.id === id) : null; },
+  genre(){ const al = this.album(); return !!al && [...(al.genres || []), ...(al.styles || [])].some(t => DJ_AMB_TAGS.has(String(t).toLowerCase())); },
+  ambient(){
+    if (window.__DJ_AMBIENT === true || window.__DJ_AMBIENT === false) return window.__DJ_AMBIENT;     // a test page can force it
+    return this.genre() && !(Tempo.bpm > DJ_AMB_BPM);
+  }
+};
 // ---- sparkler flamethrowers (black site): two launchers rise from the bottom corners, fire on and off for two routines
 // (both sides together twice as often as one side alone), then sink away. Drawn live on a canvas over the octopus video.
 class DJFlames {
@@ -1880,7 +1896,7 @@ class DJLasers {
     host.insertAdjacentHTML('beforeend', '<canvas class="djfx djlz"></canvas>');
     this.cv = host.querySelector('canvas.djlz'); this.cx = this.cv.getContext('2d');
   }
-  start(){ this.on = true; this.b = 0; this.fade = 0; this.ending = false; this.watch = null; this.style = [1, 4, 5][Math.random() * 3 | 0]; this.loop(); }
+  start(amb){ this.on = true; this.amb = !!amb; this.b = 0; this.fade = 0; this.ending = false; this.watch = null; this.style = [1, 4, 5][Math.random() * 3 | 0]; this.loop(); }
   finishWith(v){ if (this.on) this.watch = v; }
   stopNow(){ if (this.on) { this.ending = true; this.watch = null; } }
   pause(){ this.run = false; }
@@ -1897,7 +1913,7 @@ class DJLasers {
     requestAnimationFrame(tick);
   }
   step(dt){
-    this.b += dt * 122 / 60 * Tempo.rate();                     // its own beat count, at the song's tempo
+    this.b += dt * 122 / 60 * (this.amb ? 1 : Tempo.rate());    // its own beat count, at the song's tempo
     if (this.watch && !this.ending){
       const v = this.watch, left = (v.duration - v.currentTime) / (v.playbackRate || 1);
       if (isFinite(left) && left < 0.8) this.ending = true;
@@ -1913,8 +1929,9 @@ class DJLasers {
     if (!this.on) return;
     const s = Math.min(w / 750, h / 600), ox = (w - 750 * s) / 2, oy = (h - 600 * s) / 2;
     cx.setTransform(s, 0, 0, s, ox, oy); cx.save(); cx.beginPath(); cx.rect(0, 0, 750, 600); cx.clip();
-    const BLUE = [40, 110, 255], WHITE = [235, 240, 255], mix = f => BLUE.map((c, j) => Math.round(c + (WHITE[j] - c) * f));
-    const b = this.b, n = 16, flash = Math.exp(-(b % 4) * 7), bar = Math.floor(b / 4) % 2 === 0, tr = 0.7, sx = 28, sy = 18;
+    const A = this.amb;                                            // ambient: dark blue and dark purple, half the speed, no strobe
+    const BLUE = A ? [25, 45, 210] : [40, 110, 255], WHITE = A ? [110, 35, 190] : [235, 240, 255], mix = f => BLUE.map((c, j) => Math.round(c + (WHITE[j] - c) * f));
+    const b = A ? this.b / 2 : this.b, n = 16, flash = A ? 0.25 * Math.exp(-(this.b % 8) * 3) : Math.exp(-(b % 4) * 7), bar = Math.floor(b / 4) % 2 === 0, tr = A ? 0.5 : 0.7, sx = 28, sy = 18;
     const trail = (st, i) => Math.exp(-(((st - i) % n) + n) % n * tr);
     const beams = [];
     if (this.style === 1){ const st = Math.floor(b * 4) % n; for (let i = 0; i < n; i++) beams.push([i, bar ? BLUE : WHITE, 0.08 + 0.9 * trail(st, i) + 0.9 * flash]); }
@@ -2051,7 +2068,7 @@ class ClipDeck {
     host.insertAdjacentHTML('beforeend', '<video class="cd" muted playsinline preload="auto"></video><video class="cd" muted playsinline preload="auto"></video>');
     this.v = [...host.querySelectorAll('video.cd')]; this.cur = 0;
     this.v.forEach((v, i) => v.addEventListener('ended', () => { if (i === this.cur) this.advance(); }));
-    Tempo.on(r => this.v.forEach(v => { if (v.dataset.clip !== 'idle') v.playbackRate = r; }));
+    Tempo.on(r => this.v.forEach(v => { if (v.dataset.clip !== 'idle' && v.dataset.amb !== '1') v.playbackRate = r; }));
     this.v[1].style.visibility = 'hidden';
     this.fx = window.__COLLECTION_DARK ? new DJFlames(host) : null; this.vfx = ['', ''];
     this.lz = window.__COLLECTION_DARK ? new DJLasers(host) : null;
@@ -2061,6 +2078,19 @@ class ClipDeck {
   // and (black site only) whether the disco ball drops in. The ball stays for two routines: 'din' brings it in, 'dout' takes it away.
   url(c){ return BASE + 'media/clips2/' + c.n + '_' + (window.__COLLECTION_DARK ? 'dark' : 'light') + '_' + c.v + (this.hd ? '_hd' : '') + '.mp4?v=1'; }
   pick(){
+    if (DJMode.ambient()){
+      if (!this.abag || !this.abag.length){ this.abag = DJ_AMB_CLIPS.slice(); for (let i = this.abag.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [this.abag[i], this.abag[j]] = [this.abag[j], this.abag[i]]; } }
+      const n = this.abag.pop();
+      this.discoNext = false; this.flameNext = false;                 // no disco ball or flamethrowers in ambient mode
+      let l = '', k = '';
+      if (this.laserNext){ l = 'lout'; this.laserNext = false; this.laserWait = 2; }
+      else if (this.lz && !(this.laserWait > 0) && Math.random() < DJ_LASER_CHANCE){ l = 'lin'; this.laserNext = true; }
+      else if (this.laserWait > 0) this.laserWait--;
+      if (this.sparkNext){ k = 'kout'; this.sparkNext = false; this.sparkWait = 2; }
+      else if (!(this.sparkWait > 0) && Math.random() < DJ_SPARKLE_CHANCE){ k = 'kin'; this.sparkNext = true; }
+      else if (this.sparkWait > 0) this.sparkWait--;
+      return { n, v:'plain', f:'', l, k, amb:true };
+    }
     if (!this.bag.length){ this.bag = DJ_CLIPS.slice(); for (let i = this.bag.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [this.bag[i], this.bag[j]] = [this.bag[j], this.bag[i]]; } }
     const n = this.bag.pop();
     let d = '';
@@ -2085,17 +2115,18 @@ class ClipDeck {
   load(v, c){
     if (typeof c === 'string') c = { n:c, v:'plain' };
     const key = c.n + '/' + c.v;
-    if (v.dataset.key === key && v.src) { v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.currentTime = 0; return; }
-    v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || '';
+    if (v.dataset.key === key && v.src) { v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.dataset.amb = c.amb ? '1' : ''; v.currentTime = 0; return; }
+    v.dataset.fx = c.f || ''; v.dataset.lz = c.l || ''; v.dataset.sp = c.k || ''; v.dataset.amb = c.amb ? '1' : '';
     v.dataset.key = key; v.dataset.clip = c.n; v.src = this.url(c); v.loop = c.n === 'idle'; v.load();
   }
   show(i){ this.cur = i; this.v[i].style.visibility = ''; this.v[1 - i].style.visibility = 'hidden'; }
   started(v){                                                 // a clip just began: start or wind down the flamethrowers
     if (this.fx){ if (v.dataset.fx === 'fin') this.fx.start(); else if (v.dataset.fx === 'fout') this.fx.finishWith(v); else this.fx.stopNow(); }
-    if (this.lz){ if (v.dataset.lz === 'lin') this.lz.start(); else if (v.dataset.lz === 'lout') this.lz.finishWith(v); else this.lz.stopNow(); }
-    if (v.dataset.sp === 'kin') this.sp.start(false); else if (v.dataset.sp === 'kout') this.sp.finishWith(v); else this.sp.stopNow();
+    const amb = v.dataset.amb === '1';
+    if (this.lz){ if (v.dataset.lz === 'lin') this.lz.start(amb); else if (v.dataset.lz === 'lout') this.lz.finishWith(v); else this.lz.stopNow(); }
+    if (v.dataset.sp === 'kin') this.sp.start(amb); else if (v.dataset.sp === 'kout') this.sp.finishWith(v); else this.sp.stopNow();
   }
-  go(v){ v.playbackRate = v.dataset.clip === 'idle' ? 1 : Tempo.rate(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+  go(v){ v.playbackRate = (v.dataset.clip === 'idle' || v.dataset.amb === '1') ? 1 : Tempo.rate(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
   // music playing: dance through the shuffled clips
   dance(){
     if (this.state === 'dance') return;
@@ -2108,6 +2139,7 @@ class ClipDeck {
   advance(){
     if (this.state !== 'dance') return;
     const nx = this.v[1 - this.cur];
+    if ((nx.dataset.amb === '1') !== DJMode.ambient()) this.load(nx, this.pick());      // the song changed mode since this one was picked
     if (nx.readyState < 2){ nx.addEventListener('canplay', () => this.advance(), { once:true }); return; }   // not loaded yet: hold on the last frame (the rest pose)
     this.go(nx); this.show(1 - this.cur); this.started(nx);  // the next clip starts on the same pose the last one ended on
     this.preload();
