@@ -2443,12 +2443,15 @@ const LookInside = (() => {
     const tmo = ms => (AbortSignal.timeout ? AbortSignal.timeout(ms) : undefined);
     const pause = ms => new Promise(r => setTimeout(r, ms));
     let line = Promise.resolve(), last = 0;
+    // MusicBrainz often answers "busy" (503) to websites when it's under load, even at one request a second, so keep trying
+    // for up to about 45 seconds, and remember every answer on this device so the next visit needs no MusicBrainz at all.
     const ask = async path => {
-      for (let k = 0; k < 4; k++){
+      const t0 = Date.now();
+      for (let k = 0; Date.now() - t0 < 45000; k++){
         const w = last + 1100 - Date.now(); if (w > 0) await pause(w);
         last = Date.now();
-        const r = await fetch('https://musicbrainz.org/ws/2/' + path + '&fmt=json', { signal:tmo(15000) });
-        if (r.status === 503){ await pause(1500 * (k + 1)); continue; }
+        let r; try { r = await fetch('https://musicbrainz.org/ws/2/' + path + '&fmt=json', { signal:tmo(15000) }); } catch (e) { await pause(1500); continue; }
+        if (r.status === 503 || r.status === 429){ CAA.busy && CAA.busy(k + 1); await pause(Math.min(4000, 900 + 500 * k) + Math.random() * 600); continue; }
         if (!r.ok) throw new Error('MusicBrainz ' + r.status);
         return r.json();
       }
@@ -2486,11 +2489,21 @@ const LookInside = (() => {
     const NAMES = { Front:'Front Cover', Back:'Back Cover', Booklet:'Booklet', Liner:'Inner Sleeve', Tray:'Tray', Obi:'Obi', Spine:'Spine', Track:'Track', Sticker:'Sticker', Poster:'Poster', Watermark:'Watermark', 'Matrix/Runout':'Matrix / Runout', 'Raw/Unedited':'Unedited Scan', Top:'Top', Bottom:'Bottom', Panel:'Panel', Other:'Other' };
     const https = u => typeof u === 'string' ? u.replace(/^http:\/\//, 'https://') : '';
     async function find(a, vinyl){
-      const rg = await group(a.title, a.artist); if (!rg) return { images:[], found:false };
-      const r = await pick(rg, vinyl, parseInt(a.reissue || a.year) || 0);
-      if (!r) return { images:[], found:true, group:rg };
-      const c = await fetch('https://coverartarchive.org/release/' + r.id, { signal:tmo(15000) });
-      if (!c.ok) throw new Error('Cover Art Archive ' + c.status);
+      // which MusicBrainz edition to show is remembered on this device for six months: after the first visit only the
+      // Cover Art Archive is asked, and it's quick and reliable
+      const pk = 'caaPick:' + [a.artist, a.title, vinyl ? 'v' : 'c'].join('|');
+      let r = null;
+      try { const v = JSON.parse(localStorage.getItem(pk) || 'null'); if (v && Date.now() - v.at < 180 * 864e5) r = v.r; } catch (e) {}
+      if (!r){
+        const rg = await group(a.title, a.artist); if (!rg) return { images:[], found:false };
+        const full = await pick(rg, vinyl, parseInt(a.reissue || a.year) || 0);
+        if (!full) return { images:[], found:true, group:rg };
+        r = { id:full.id, date:full.date, country:full.country, media:(full.media || []).map(m => ({ format:m.format })), 'label-info':(full['label-info'] || []).slice(0, 1) };
+        try { localStorage.setItem(pk, JSON.stringify({ at:Date.now(), r })); } catch (e) {}
+      }
+      let c = null;
+      for (let k = 0; k < 3 && !(c && c.ok); k++){ try { c = await fetch('https://coverartarchive.org/release/' + r.id, { signal:tmo(15000) }); } catch (e) { c = null; } if (!(c && c.ok)) await pause(1200); }
+      if (!c || !c.ok) throw new Error('Cover Art Archive ' + (c ? c.status : 'unreachable'));
       const j = await c.json();
       const order = x => x.front ? 0 : x.back ? 1 : 2;
       const imgs = (j.images || []).slice().sort((x, y) => order(x) - order(y)).map(x => {
@@ -2501,7 +2514,7 @@ const LookInside = (() => {
       }).filter(x => /^https:\/\/([a-z0-9-]+\.)*(coverartarchive|archive)\.org\//.test(x.uri));
       return { images:imgs, found:true, edition:edition(r, vinyl), link:'https://musicbrainz.org/release/' + r.id };
     }
-    return { find };
+    return { find, busy:null };
   })();
   // ==== CAA-LOOKUP-END ====
   const cache = new Map();
@@ -2549,6 +2562,7 @@ const LookInside = (() => {
     const tabs = rels.length > 1 ? `<div class="li-tabs" role="group" aria-label="Copies">${rels.map((x, i) => `<button class="li-tab" type="button" data-rel="${i}" aria-pressed="${i === S.rel}">${esc(x.name)}${x.note ? `<small>${esc(x.note)}</small>` : ''}</button>`).join('')}</div>` : '';
     let body;
     const viaCAA = caaMode();
+    if (viaCAA) CAA.busy = n => { const el = $('.li-count'); if (el && n >= 2) el.textContent = 'MusicBrainz is busy right now. Still trying…'; };
     if (state === 'loading') body = `<p class="li-count">${viaCAA ? 'Looking up artwork… (this takes a few seconds)' : 'Fetching artwork from Discogs…'}</p><div class="li-grid">${'<figure class="li-fig"><div class="li-tile sk"></div><figcaption>&nbsp;</figcaption></figure>'.repeat(4)}</div>`;
     else if (state === 'error') body = `<p class="li-msg">Couldn't reach ${viaCAA ? 'the Cover Art Archive' : 'Discogs'} just now.<button class="li-retry" type="button">Try again</button></p>`;
     else { const imgs = S.data.images;
