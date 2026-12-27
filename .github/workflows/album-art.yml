@@ -1,12 +1,10 @@
-Album art
- · YML
 # Finds which MusicBrainz edition's pictures to show behind each album's ALBUM ART button, ahead of time, and saves them in
 # album_art_editions.json, so the site goes straight to the Cover Art Archive (fast and reliable) instead of searching
 # MusicBrainz from the visitor's browser (which MusicBrainz often turns away as "busy").
 # Runs whenever the album list changes (a publish with new albums), every night at about 2:47 AM Pacific to catch anything
 # missed, and right away from "Run workflow" on the Actions tab. The first run takes a couple of hours; after that, a minute or two.
 name: Album art editions
- 
+
 on:
   push:
     branches: [main]
@@ -14,15 +12,15 @@ on:
   schedule:
     - cron: "47 10 * * *"
   workflow_dispatch:
- 
+
 permissions:
   contents: write
   pages: write
- 
+
 concurrency:
   group: album-art
   cancel-in-progress: false
- 
+
 jobs:
   editions:
     runs-on: ubuntu-latest
