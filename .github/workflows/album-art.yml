@@ -1,0 +1,56 @@
+Album art
+ · YML
+# Finds which MusicBrainz edition's pictures to show behind each album's ALBUM ART button, ahead of time, and saves them in
+# album_art_editions.json, so the site goes straight to the Cover Art Archive (fast and reliable) instead of searching
+# MusicBrainz from the visitor's browser (which MusicBrainz often turns away as "busy").
+# Runs whenever the album list changes (a publish with new albums), every night at about 2:47 AM Pacific to catch anything
+# missed, and right away from "Run workflow" on the Actions tab. The first run takes a couple of hours; after that, a minute or two.
+name: Album art editions
+ 
+on:
+  push:
+    branches: [main]
+    paths: ["data/albums.json"]
+  schedule:
+    - cron: "47 10 * * *"
+  workflow_dispatch:
+ 
+permissions:
+  contents: write
+  pages: write
+ 
+concurrency:
+  group: album-art
+  cancel-in-progress: false
+ 
+jobs:
+  editions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Look up album art editions on MusicBrainz
+        env:
+          MAX_MINUTES: "300"
+        run: python3 weekly/album_art.py
+      - name: Save the results
+        run: |
+          git config user.name "The Collection album art"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add album_art_editions.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Album art editions"
+          # the site may have been published while this ran: add the results on top of the newest version, then save
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Saving didn't work (try $i), trying again in 20 seconds"; sleep 20
+          done
+          exit 1
+      - name: Ask GitHub Pages to refresh the site
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
