@@ -2494,7 +2494,16 @@ const LookInside = (() => {
     }
     const NAMES = { Front:'Front Cover', Back:'Back Cover', Booklet:'Booklet', Liner:'Inner Sleeve', Tray:'Tray', Obi:'Obi', Spine:'Spine', Track:'Track', Sticker:'Sticker', Poster:'Poster', Watermark:'Watermark', 'Matrix/Runout':'Matrix / Runout', 'Raw/Unedited':'Unedited Scan', Top:'Top', Bottom:'Bottom', Panel:'Panel', Other:'Other' };
     const https = u => typeof u === 'string' ? u.replace(/^http:\/\//, 'https://') : '';
+    // Which edition to show for each album is looked up ahead of time by a GitHub job (weekly/album_art.py), which saves it
+    // in album_art_editions.json; then the site goes straight to the Cover Art Archive. Albums the job hasn't reached yet
+    // (just added) fall back to searching MusicBrainz from the browser, as before.
+    let EDS = null;
+    const editions = () => EDS || (EDS = fetch(BASE + 'album_art_editions.json?d=' + new Date().toISOString().slice(0, 10), { signal:tmo(8000) })
+      .then(r => r.ok ? r.json() : {}).catch(() => ({})));
     async function find(a, vinyl){
+      const E = await editions(), pre = E[a.id];
+      if (pre && pre.r) return fromCAA({ id:pre.r }, vinyl, pre.ed);
+      if (pre && !pre.r && pre.at && Date.now() - Date.parse(pre.at) < 30 * 864e5) return pre.g ? { images:[], found:true, group:pre.g } : { images:[], found:false };
       // which MusicBrainz edition to show is remembered on this device for six months: after the first visit only the
       // Cover Art Archive is asked, and it's quick and reliable
       const pk = 'caaPick:' + [a.artist, a.title, vinyl ? 'v' : 'c'].join('|');
@@ -2507,6 +2516,9 @@ const LookInside = (() => {
         r = { id:full.id, date:full.date, country:full.country, media:(full.media || []).map(m => ({ format:m.format })), 'label-info':(full['label-info'] || []).slice(0, 1) };
         try { localStorage.setItem(pk, JSON.stringify({ at:Date.now(), r })); } catch (e) {}
       }
+      return fromCAA(r, vinyl, edition(r, vinyl));
+    }
+    async function fromCAA(r, vinyl, ed){
       let c = null;
       for (let k = 0; k < 3 && !(c && c.ok); k++){ try { c = await fetch('https://coverartarchive.org/release/' + r.id, { signal:tmo(15000) }); } catch (e) { c = null; } if (!(c && c.ok)) await pause(1200); }
       if (!c || !c.ok) throw new Error('Cover Art Archive ' + (c ? c.status : 'unreachable'));
@@ -2518,7 +2530,7 @@ const LookInside = (() => {
         return { uri:https(th['1200'] || th.large || x.image), thumb:https(th['500'] || th.large || x.image),
           title:[t.join(' + ') || 'Image', (x.comment || '').trim()].filter(Boolean).join(' · ').slice(0, 60) };
       }).filter(x => /^https:\/\/([a-z0-9-]+\.)*(coverartarchive|archive)\.org\//.test(x.uri));
-      return { images:imgs, found:true, edition:edition(r, vinyl), link:'https://musicbrainz.org/release/' + r.id };
+      return { images:imgs, found:true, edition:ed, link:'https://musicbrainz.org/release/' + r.id };
     }
     return { find, busy:null };
   })();
