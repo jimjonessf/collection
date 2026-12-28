@@ -194808,65 +194808,65 @@
    {
     "p": "1",
     "t": "Mama",
-    "d": "",
+    "d": "6:52",
     "sp": "6kIwzLSiQU51taaaZ9zWSE",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2",
     "t": "That's All",
-    "d": "",
+    "d": "4:26",
     "sp": "2zFdsAIk9r2Mi7Lmm1w3sM",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "3",
     "t": "Home By The Sea",
-    "d": "",
+    "d": "5:07",
     "sp": "14AI8Qt9giIa8uzek1I24O",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "4",
     "t": "Second Home By The Sea",
-    "d": "",
+    "d": "6:07",
     "sp": "1G9jeUXQNewsKfYPAMdLPj",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "5",
     "t": "Illegal Alien",
-    "d": "",
+    "d": "5:15",
     "sp": "3luK0EopBKssq6nOSlQFpe",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "6",
     "t": "Taking It All Too Hard",
-    "d": "",
+    "d": "3:58",
     "sp": "6P2lntEX32VCDfkmPHrpxU",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "7",
     "t": "Just A Job To Do",
-    "d": "",
+    "d": "4:47",
     "sp": "0b0FOZhScvl4sgNh9LY6IE",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "8",
     "t": "Silver Rainbow",
-    "d": "",
+    "d": "4:30",
     "sp": "6lp7cHPQtQyBlpOj0Uzs7B",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "9",
     "t": "It's Gonna Get Better",
-    "d": "",
+    "d": "5:14",
     "sp": "59UvYGlOJaphdjt6jGKX5O",
-    "src": "not found"
+    "src": "Your label"
    }
   ],
   "released": "1983-10-03",
@@ -208695,7 +208695,7 @@
   "catno": "80813-20002-2 RE-1",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "Debut Studio Album",
   "personnel": [
    "Alicia Keys – producer"
   ],
@@ -208793,9 +208793,9 @@
    {
     "p": "12",
     "t": "Never Felt This Way (Interlude)",
-    "d": "2:00",
+    "d": "2:01",
     "sp": "0uUwnByckydEF8r0ifZ5ke",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "13",
@@ -208821,9 +208821,9 @@
    {
     "p": "16",
     "t": "Lovin U",
-    "d": "3:48",
+    "d": "3:49",
     "sp": "5WTkxsVu35amucxPu4wi9b",
-    "src": "Discogs"
+    "src": "Your label"
    }
   ],
   "released": "",
@@ -208843,7 +208843,7 @@
   "catno": "6686-2-R",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "2nd Studio Album",
   "personnel": [
    "Bruce Hornsby – band, piano, accordion, synth, lead vocals, producer",
    "Neil Dorfsman – producer",
@@ -208944,12 +208944,12 @@
   "id": "CD0431",
   "artist": "Genesis",
   "title": "The Way We Walk, Volume One: The Shorts",
-  "year": 1992,
+  "year": 1993,
   "label": "Atlantic",
   "catno": "7 82452-2",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "Live Album",
   "personnel": [
    "Genesis – producer",
    "Nick Davis – producer",
@@ -209069,7 +209069,7 @@
   "catno": "7 82461-2",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "Live Album",
   "personnel": [
    "Genesis – producer",
    "Nick Davis – producer",
@@ -209096,35 +209096,35 @@
     "t": "Dance On A Volcano",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1b",
     "t": "Lamb Lies Down On Broadway",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1c",
     "t": "The Musical Box",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1d",
     "t": "Firth Of Fifth",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1e",
     "t": "I Know What I Like...",
-    "d": "",
+    "d": "19:32",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2",
@@ -209138,14 +209138,14 @@
     "t": "Part I - In The Glow Of The Night",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "3b",
     "t": "Part II - The Last Domino",
-    "d": "",
+    "d": "11:21",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "4",
@@ -209180,13 +209180,13 @@
  {
   "id": "CD0433",
   "artist": "Leonard Bernstein",
-  "title": "Bernstein Conducts Tchaikovsky",
-  "year": 1994,
+  "title": "Leonard Bernstein Conducts Tchaikovsky",
+  "year": 2020,
   "label": "Sony Classical",
   "catno": "",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "Live Album",
   "personnel": [],
   "discs": "",
   "acquired": "2026-11-08",
@@ -209411,7 +209411,7 @@
     "src": "Spotify"
    }
   ],
-  "released": "1994",
+  "released": "2020",
   "wiki": "",
   "about": "",
   "artistKey": "Leonard Bernstein",
@@ -209428,7 +209428,7 @@
   "catno": "07822-18970-2",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "4th Studio Album",
   "personnel": [
    "Pierre Marchand – producer",
    "Michel Pepin – electric guitar"
@@ -209457,7 +209457,7 @@
    },
    {
     "p": "2",
-    "t": "I Love You ",
+    "t": "I Love You",
     "d": "4:44",
     "sp": "6LlrR9hrCd12AFUXYlWqBe",
     "src": "Discogs"
@@ -209465,9 +209465,9 @@
    {
     "p": "3",
     "t": "Sweet Surrender",
-    "d": "4:01",
+    "d": "4:00",
     "sp": "46ShsS3tyqJAJdxUjPezdI",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "4",
@@ -209486,9 +209486,9 @@
    {
     "p": "6",
     "t": "Witness",
-    "d": "4:48",
+    "d": "4:45",
     "sp": "5LdUUAxs946iK4EpS7bRIv",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "7",
@@ -209513,10 +209513,10 @@
    },
    {
     "p": "10",
-    "t": "Last Dance ",
-    "d": "2:34",
+    "t": "Last Dance",
+    "d": "2:33",
     "sp": "38MOX1Bw90OyP7zkpBlbCj",
-    "src": "Discogs"
+    "src": "Your label"
    }
   ],
   "released": "",
@@ -209536,7 +209536,7 @@
   "catno": "314 521 290-2",
   "edition": "CD",
   "reissue": "",
-  "type": "",
+  "type": "Live Album",
   "personnel": [
    "Van Morrison – musician, vocals, guitar, alto saxophone, harmonica, producer",
    "Brian Kennedy – featuring, vocals",
@@ -209583,21 +209583,21 @@
     "t": "It's All In The Game",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
-    "p": "1.2b",
+    "p": "1-2b",
     "t": "Quote: Sitting In The Park",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-2c",
     "t": "Make It Real One More Time",
-    "d": "",
+    "d": "4:19",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-3",
@@ -209618,21 +209618,21 @@
     "t": "Vanlose Stairway",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-5b",
     "t": "Trans-Euro Train",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-5c",
     "t": "Fool For You",
-    "d": "",
+    "d": "6:55",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-6",
@@ -209653,21 +209653,21 @@
     "t": "See Me Through",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-8b",
     "t": "Soldier Of Fortune",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-8c",
     "t": "Thank You Falettinme Be Mice Elf Agin",
-    "d": "",
+    "d": "10:18",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-9",
@@ -209681,35 +209681,35 @@
     "t": "Stormy Monday",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-10b",
     "t": "Have You Ever Loved A Woman?",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-10c",
     "t": "No Rollin' Blues",
-    "d": "",
+    "d": "6:08",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-11a",
     "t": "Help Me",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-11b",
     "t": "Organ Solo From: Green Onions",
-    "d": "",
+    "d": "6:10",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-12",
@@ -209730,14 +209730,14 @@
     "t": "Moondance",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "1-14b",
     "t": "My Funny Valentine",
-    "d": "",
+    "d": "9:09",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-1",
@@ -209758,126 +209758,126 @@
     "t": "I'll Take Care Of You",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-3b",
     "t": "It's A Man's, Man's, Man's World",
-    "d": "",
+    "d": "16:23",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4a",
     "t": "Lonely Avenue",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4b",
     "t": "Be Bop A Lula",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4c",
     "t": "4 O'Clock In The Morning",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4d",
     "t": "Family Affair",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4e",
     "t": "You Give Me Nothing But The Blues",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4f",
     "t": "When Will I Become A Man?",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4g",
     "t": "Sooner Or Later",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4h",
     "t": "You Give Me Nothing But The Blues",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4i",
     "t": "Down The Line",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-4j",
     "t": "Lonely Avenue",
-    "d": "",
+    "d": "14:51",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-5a",
     "t": "So Quiet In Here",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-5b",
     "t": "That's Where It's At",
-    "d": "",
+    "d": "5:00",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-6a",
     "t": "In The Garden",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-6b",
     "t": "You Send Me",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-6c",
     "t": "Quote: Real Real Gone",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-6d",
     "t": "Allegheny",
-    "d": "",
+    "d": "9:41",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-7",
@@ -209891,14 +209891,14 @@
     "t": "Shakin' All Over",
     "d": "",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "2-8b",
     "t": "Gloria",
-    "d": "",
+    "d": "11:29",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    }
   ],
   "released": "",
@@ -213453,7 +213453,7 @@
   "catno": "9 26799-2",
   "edition": "CD",
   "reissue": "",
-  "type": "Studio Album",
+  "type": "2nd Studio Album",
   "personnel": [
    "Nick Launay – producer",
    "David Byrne – vocals, acoustic guitar, electric guitar, effects, whistle",
@@ -217157,7 +217157,7 @@
   "catno": "MB002",
   "edition": "CD",
   "reissue": "",
-  "type": "Studio Album",
+  "type": "2nd Studio Album",
   "discs": "",
   "acquired": "2026-12-07",
   "discogs": "https://www.discogs.com/release/36888083-Child-Seat-Dancing-At-The-Disco",
@@ -217287,7 +217287,7 @@
   "catno": "MB003",
   "edition": "CD",
   "reissue": "",
-  "type": "Studio Album",
+  "type": "3rd Studio Album",
   "discs": "",
   "acquired": "2026-12-07",
   "discogs": "https://www.discogs.com/release/36888421-Child-Seat-Hyperphantasia",
@@ -217508,7 +217508,7 @@
   "catno": "WIGCD356P",
   "edition": "CD",
   "reissue": "",
-  "type": "Compilation",
+  "type": "Debut Studio Album",
   "discs": "",
   "acquired": "2026-12-19",
   "discogs": "https://www.discogs.com/release/7670567-Bob-Moses-All-In-All",
@@ -217535,16 +217535,16 @@
    {
     "p": "1",
     "t": "Far From The Tree",
-    "d": "8:08",
+    "d": "8:07",
     "sp": "2fBMrv78fxhKzUyto6XFCu",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "2",
     "t": "Winter's Song",
-    "d": "7:10",
+    "d": "7:09",
     "sp": "1QGAmieIydt1w1iIIQYHum",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "3",
@@ -217570,9 +217570,9 @@
    {
     "p": "6",
     "t": "Hands To Hold",
-    "d": "7:35",
+    "d": "7:34",
     "sp": "1NrqvnH7JclXyGjnfXLU2s",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "7",
@@ -217591,30 +217591,30 @@
    {
     "p": "9",
     "t": "Val",
-    "d": "4:18",
+    "d": "4:17",
     "sp": "61tYN5ZnSiVuaoORj8bAEl",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "10",
     "t": "It's Gone",
-    "d": "9:00",
+    "d": "8:57",
     "sp": "4R5R1sUrsXqpDLcSgvNAx3",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "11",
     "t": "I Ain't Gonna Be The First To Cry",
-    "d": "5:43",
+    "d": "5:39",
     "sp": "440rPLtRngrFWgSJdLeTEc",
-    "src": "Discogs"
+    "src": "Your label"
    },
    {
     "p": "12",
     "t": "Grace",
-    "d": "7:02",
+    "d": "6:59",
     "sp": "3FW78Lt1vIl7x27bdgXZXr",
-    "src": "Discogs"
+    "src": "Your label"
    }
   ]
  },
@@ -218441,5 +218441,514 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "rpm": "33"
+ },
+ {
+  "id": "CD0456",
+  "artist": "Charles Webster",
+  "title": "Born On The 24th Of July",
+  "year": 2001,
+  "label": "Peacefrog Records",
+  "catno": "",
+  "edition": "CD",
+  "reissue": "",
+  "type": "2nd Studio Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/search/?q=Charles+Webster+Born+On+The+24th+Of+July&type=release&format=CD",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Deep House",
+   "Downtempo"
+  ],
+  "notes": "",
+  "cover": "covers/CD0456.jpg",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Sweet Butterfly",
+    "d": "5:34",
+    "sp": "6CHWpgoPi2bfLT6U60To6Z",
+    "src": "Your label"
+   },
+   {
+    "p": "2",
+    "t": "Ready",
+    "d": "5:56",
+    "sp": "0QMbARdcxkcUKnJsFNbTNG",
+    "src": "Your label"
+   },
+   {
+    "p": "3",
+    "t": "Be No-One",
+    "d": "5:13",
+    "sp": "4UcE36Tw5xr7dRXxyO2FHp",
+    "src": "Your label"
+   },
+   {
+    "p": "4",
+    "t": "The Gift Of Freedom",
+    "d": "5:21",
+    "sp": "0yralGPhtdqYUAWfungauw",
+    "src": "Your label"
+   },
+   {
+    "p": "5",
+    "t": "Fox Soup",
+    "d": "5:16",
+    "sp": "3E2DyfXwVfSFP8oK8VUSYg",
+    "src": "Your label"
+   },
+   {
+    "p": "6",
+    "t": "Your Life",
+    "d": "6:32",
+    "sp": "3sINebuSfHZzOzPxe5v5N2",
+    "src": "Your label"
+   },
+   {
+    "p": "7",
+    "t": "Forget The Past",
+    "d": "6:17",
+    "sp": "181J8oVA6tWddwWHdQe0cP",
+    "src": "Your label"
+   },
+   {
+    "p": "8",
+    "t": "I Understand You",
+    "d": "6:04",
+    "sp": "2Mvvf9L03yXpB8mT4xeLCY",
+    "src": "Your label"
+   },
+   {
+    "p": "9",
+    "t": "I'm Falling",
+    "d": "7:46",
+    "sp": "5eDOrU3mx0OUEXMIcbf8NA",
+    "src": "Your label"
+   },
+   {
+    "p": "10",
+    "t": "Put Your Hurt Aside",
+    "d": "5:01",
+    "sp": "5pWsW8X2ddJYvE8PAo5iNw",
+    "src": "Your label"
+   }
+  ],
+  "released": "2001",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Charles Webster",
+  "spAlbum": "5sU8Zc8UWil9KVDrU4mW0s",
+  "vinylColor": "",
+  "medium": "CD"
+ },
+ {
+  "id": "CD0457",
+  "artist": "Björk",
+  "title": "Post",
+  "year": 1995,
+  "label": "One Little Indian",
+  "catno": "",
+  "edition": "CD",
+  "reissue": "",
+  "type": "2nd Studio Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/search/?q=Björk+Post&type=release&format=CD",
+  "genres": [
+   "Electronic",
+   "Pop"
+  ],
+  "styles": [
+   "Trip Hop",
+   "Downtempo",
+   "Experimental"
+  ],
+  "notes": "",
+  "cover": "covers/CD0457.jpg",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Army Of Me",
+    "d": "3:54",
+    "sp": "3vEmpJQC2p8h0U3OiBufQm",
+    "src": "Your label"
+   },
+   {
+    "p": "2",
+    "t": "Hyper-Ballad",
+    "d": "5:21",
+    "sp": "4z1fNs2B7KndCsvyPgrhq5",
+    "src": "Your label"
+   },
+   {
+    "p": "3",
+    "t": "The Modern Things",
+    "d": "4:10",
+    "sp": "5NWhPxiXYecrYrI9GbM7zL",
+    "src": "Your label"
+   },
+   {
+    "p": "4",
+    "t": "It's Oh So Quiet",
+    "d": "3:38",
+    "sp": "0OMNQyneWmmZtTQpULYJcl",
+    "src": "Your label"
+   },
+   {
+    "p": "5",
+    "t": "Enjoy",
+    "d": "3:57",
+    "sp": "6JQVN9gi04NCK1tiz0aQA1",
+    "src": "Your label"
+   },
+   {
+    "p": "6",
+    "t": "You've Been Flirting Again",
+    "d": "2:29",
+    "sp": "2lJSlVayNDdEZuPqlIPPcm",
+    "src": "Your label"
+   },
+   {
+    "p": "7",
+    "t": "Isobel",
+    "d": "5:47",
+    "sp": "2FXjdR7wEPcD5u4Ylqfd5i",
+    "src": "Your label"
+   },
+   {
+    "p": "8",
+    "t": "Possibly Maybe",
+    "d": "5:06",
+    "sp": "1tuyf2jFaU9kFevnSiMzGh",
+    "src": "Your label"
+   },
+   {
+    "p": "9",
+    "t": "I Miss You",
+    "d": "4:03",
+    "sp": "3MWqudu2oIERgRqu5MOMbB",
+    "src": "Your label"
+   },
+   {
+    "p": "10",
+    "t": "Cover Me",
+    "d": "2:06",
+    "sp": "2DjBfhvS7yRM2l1sk0Jnti",
+    "src": "Your label"
+   },
+   {
+    "p": "11",
+    "t": "Headphones",
+    "d": "5:40",
+    "sp": "6IIqjp84h4ms1gzFQl963o",
+    "src": "Your label"
+   }
+  ],
+  "released": "1995",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Björk",
+  "spAlbum": "2Ul7B1LEHxXzYubtkTMENs",
+  "vinylColor": "",
+  "medium": "CD"
+ },
+ {
+  "id": "CD0458",
+  "artist": "Björk",
+  "title": "Homogenic",
+  "year": 1997,
+  "label": "One Little Indian",
+  "catno": "",
+  "edition": "CD",
+  "reissue": "",
+  "type": "3rd Studio Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/search/?q=Björk+Homogenic&type=release&format=CD",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Trip Hop",
+   "Downtempo",
+   "Experimental"
+  ],
+  "notes": "",
+  "cover": "covers/CD0458.jpg",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Hunter",
+    "d": "4:15",
+    "sp": "3UHuJt2WkLxGdbxn36T9vc",
+    "src": "Your label"
+   },
+   {
+    "p": "2",
+    "t": "Jóga",
+    "d": "5:05",
+    "sp": "20ZvzoDSefcZo6bj10jgGC",
+    "src": "Your label"
+   },
+   {
+    "p": "3",
+    "t": "Unravel",
+    "d": "3:21",
+    "sp": "1TtmEexOoL27br2q8ifxBl",
+    "src": "Your label"
+   },
+   {
+    "p": "4",
+    "t": "Bachelorette",
+    "d": "5:12",
+    "sp": "080thMRVMSfE5fem7HBaoF",
+    "src": "Your label"
+   },
+   {
+    "p": "5",
+    "t": "All Neon Like",
+    "d": "5:53",
+    "sp": "5ySEtpFdc6EmTvcozjkb9p",
+    "src": "Your label"
+   },
+   {
+    "p": "6",
+    "t": "5 Years",
+    "d": "4:29",
+    "sp": "3sNK3m6weOoIe5wcVUyC1F",
+    "src": "Your label"
+   },
+   {
+    "p": "7",
+    "t": "Immature",
+    "d": "3:06",
+    "sp": "6WH380JPFPtxMVzePuKWhl",
+    "src": "Your label"
+   },
+   {
+    "p": "8",
+    "t": "Alarm Call",
+    "d": "4:19",
+    "sp": "0FXA3CxQmpjgP1VS5STnJC",
+    "src": "Your label"
+   },
+   {
+    "p": "9",
+    "t": "Pluto",
+    "d": "3:19",
+    "sp": "03794FHTruV54i92ZvNESw",
+    "src": "Your label"
+   },
+   {
+    "p": "10",
+    "t": "All Is Full Of Love",
+    "d": "4:33",
+    "sp": "242g4wxl3FZvDYA4xYLqre",
+    "src": "Your label"
+   }
+  ],
+  "released": "1997",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Björk",
+  "spAlbum": "0HMsmYvoT1h2x1C4di5faf",
+  "vinylColor": "",
+  "medium": "CD"
+ },
+ {
+  "id": "CD0459",
+  "artist": "Lionel Richie",
+  "title": "Can't Slow Down",
+  "year": 1983,
+  "label": "Motown",
+  "catno": "",
+  "edition": "CD",
+  "reissue": "",
+  "type": "2nd Studio Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/search/?q=Lionel+Richie+Can't+Slow+Down&type=release&format=CD",
+  "genres": [
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "Soul",
+   "Ballad",
+   "Synth-pop"
+  ],
+  "notes": "",
+  "cover": "covers/CD0459.jpg",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Can't Slow Down",
+    "d": "4:42",
+    "sp": "0sg6aYZ955rNFb10YFn1nA",
+    "src": "Your label"
+   },
+   {
+    "p": "2",
+    "t": "All Night Long (All Night)",
+    "d": "6:18",
+    "sp": "28uI9fFNHCelCuLS613SVi",
+    "src": "Your label"
+   },
+   {
+    "p": "3",
+    "t": "Penny Lover",
+    "d": "5:28",
+    "sp": "4J13x9ukE3h3wqwHcAJB0Y",
+    "src": "Your label"
+   },
+   {
+    "p": "4",
+    "t": "Stuck On You",
+    "d": "3:06",
+    "sp": "0ROwoz82DIW4tOzkxYnSjf",
+    "src": "Your label"
+   },
+   {
+    "p": "5",
+    "t": "Love Will Find A Way",
+    "d": "6:10",
+    "sp": "5wEzDRitKXlJVaJaeyaLzB",
+    "src": "Your label"
+   },
+   {
+    "p": "6",
+    "t": "The Only One",
+    "d": "4:15",
+    "sp": "5jr9YRMgeSKW6845SqWLbK",
+    "src": "Your label"
+   },
+   {
+    "p": "7",
+    "t": "Running With The Night",
+    "d": "5:58",
+    "sp": "1dJX2lSiKGbkjKMB9PJuBq",
+    "src": "Your label"
+   },
+   {
+    "p": "8",
+    "t": "Hello",
+    "d": "4:07",
+    "sp": "0mHyWYXmmCB9iQyK18m3FQ",
+    "src": "Your label"
+   }
+  ],
+  "released": "1983",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Lionel Richie",
+  "spAlbum": "3alZBOvPaK3hgMEEymw4Yr",
+  "vinylColor": "",
+  "medium": "CD"
+ },
+ {
+  "id": "CD0460",
+  "artist": "Janet Jackson",
+  "title": "Control",
+  "year": 1986,
+  "label": "A&M Records",
+  "catno": "",
+  "edition": "CD",
+  "reissue": "",
+  "type": "3rd Studio Album",
+  "personnel": [],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/search/?q=Janet+Jackson+Control&type=release&format=CD",
+  "genres": [
+   "Electronic",
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "Contemporary R&B",
+   "Synth-pop",
+   "Electro"
+  ],
+  "notes": "",
+  "cover": "covers/CD0460.jpg",
+  "tracks": [
+   {
+    "p": "1",
+    "t": "Control",
+    "d": "5:53",
+    "sp": "5vywtoD7fO1CP0B2wtm6I6",
+    "src": "Your label"
+   },
+   {
+    "p": "2",
+    "t": "Nasty",
+    "d": "4:04",
+    "sp": "07OzC5JlcaDwEkzWmvqp6y",
+    "src": "Your label"
+   },
+   {
+    "p": "3",
+    "t": "What Have You Done For Me Lately",
+    "d": "4:59",
+    "sp": "2SFq0UIiBWkBgky0fkrHP0",
+    "src": "Your label"
+   },
+   {
+    "p": "4",
+    "t": "You Can Be Mine",
+    "d": "5:18",
+    "sp": "4PUgCtazseRV9gXm8topvU",
+    "src": "Your label"
+   },
+   {
+    "p": "5",
+    "t": "The Pleasure Principle",
+    "d": "4:57",
+    "sp": "1krKp0OXeCH6SI5SXl8tu5",
+    "src": "Your label"
+   },
+   {
+    "p": "6",
+    "t": "When I Think Of You",
+    "d": "3:57",
+    "sp": "3mJ6pNcFM2CkykCYSREdKT",
+    "src": "Your label"
+   },
+   {
+    "p": "7",
+    "t": "He Doesn't Know I'm Alive",
+    "d": "3:32",
+    "sp": "0yneCr7BtccMuszp95XDFR",
+    "src": "Your label"
+   },
+   {
+    "p": "8",
+    "t": "Let's Wait Awhile",
+    "d": "4:37",
+    "sp": "3333YXdcyths5CB8v28dZj",
+    "src": "Your label"
+   },
+   {
+    "p": "9",
+    "t": "Funny How Time Flies (When You're Having Fun)",
+    "d": "4:28",
+    "sp": "3Ru4nUidPRMnC8eBWM8DoQ",
+    "src": "Your label"
+   }
+  ],
+  "released": "1986",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Janet Jackson",
+  "spAlbum": "7GWkceE5McMVfffd1RGL6Y",
+  "vinylColor": "",
+  "medium": "CD"
  }
 ]
