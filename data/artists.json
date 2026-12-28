@@ -51747,5 +51747,56 @@
     "title": "Malik"
    }
   ]
+ },
+ "Janet Jackson": {
+  "name": "Janet Jackson",
+  "wiki_url": "https://en.wikipedia.org/wiki/Janet_Jackson",
+  "summary": "American singer, songwriter and dancer, the youngest of the Jackson family. Her albums with producers Jimmy Jam and Terry Lewis, starting with Control in 1986, made her one of the best-selling artists in history and helped shape modern pop and R&B.",
+  "studio_albums": [
+   {
+    "year": 1982,
+    "title": "Janet Jackson"
+   },
+   {
+    "year": 1984,
+    "title": "Dream Street"
+   },
+   {
+    "year": 1986,
+    "title": "Control"
+   },
+   {
+    "year": 1989,
+    "title": "Rhythm Nation 1814"
+   },
+   {
+    "year": 1993,
+    "title": "janet."
+   },
+   {
+    "year": 1997,
+    "title": "The Velvet Rope"
+   },
+   {
+    "year": 2001,
+    "title": "All for You"
+   },
+   {
+    "year": 2004,
+    "title": "Damita Jo"
+   },
+   {
+    "year": 2006,
+    "title": "20 Y.O."
+   },
+   {
+    "year": 2008,
+    "title": "Discipline"
+   },
+   {
+    "year": 2015,
+    "title": "Unbreakable"
+   }
+  ]
  }
 }

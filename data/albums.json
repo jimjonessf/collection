@@ -213856,7 +213856,7 @@
  {
   "id": "ALB1264",
   "artist": "The Cure",
-  "title": "Kiss Me Kiss Me Kiss Me",
+  "title": "Kiss Me, Kiss Me, Kiss Me",
   "year": 1987,
   "label": "Elektra",
   "catno": "9 60737-1",
@@ -213864,15 +213864,12 @@
   "reissue": "",
   "type": "7th Studio Album",
   "personnel": [
-   "Dave Allen – producer",
-   "Robert Smith – producer, vocals, guitar, keyboards, words by",
-   "Sean Burrows – producer",
-   "Michel Diercks – producer",
-   "Jacques Hermet – producer",
-   "Porl Thompson – guitar, keyboards, saxophone",
+   "Robert Smith – vocals, guitar, keyboards, bass",
    "Simon Gallup – bass",
-   "Boris Williams – drums, percussion",
-   "Laurence Tolhurst – keyboards"
+   "Porl Thompson – guitar, keyboards, saxophone",
+   "Lol Tolhurst – keyboards",
+   "Roger O'Donnell – keyboards",
+   "Boris Williams – drums, keyboards"
   ],
   "discs": "",
   "acquired": "2026-11-26",
@@ -213895,128 +213892,128 @@
    {
     "p": "A1",
     "t": "The Kiss",
-    "d": "",
+    "d": "6:13",
     "sp": "6zOG4AHxsqxxp8i3VPYJoX",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "A2",
     "t": "Catch",
-    "d": "",
+    "d": "2:43",
     "sp": "2aJ6PwdTLJRhOMX7KIySvv",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "A3",
     "t": "Torture",
-    "d": "",
+    "d": "4:14",
     "sp": "7xxVdktnSKqkTnP7va3SEF",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "A4",
     "t": "If Only Tonight We Could Sleep",
-    "d": "",
+    "d": "4:51",
     "sp": "7DliLn6kCQtXa5fYkcZnsV",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "B1",
     "t": "Why Can't I Be You?",
-    "d": "",
+    "d": "3:12",
     "sp": "3RcrFgETR1QGjzV6ZzIRBy",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "B2",
     "t": "How Beautiful You Are...",
-    "d": "",
+    "d": "5:11",
     "sp": "71hwFyoEMXJn26V8H1kfYi",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "B3",
-    "t": "The Snake Pit",
-    "d": "",
+    "t": "The Snakepit",
+    "d": "6:56",
     "sp": "1mbqic2Ov1o2OEJC1W4eEp",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "B4",
-    "t": "Hey You !!!",
-    "d": "",
+    "t": "Hey You!!",
+    "d": "2:23",
     "sp": "",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "C1",
     "t": "Just Like Heaven",
-    "d": "",
+    "d": "3:31",
     "sp": "76GlO5H5RT6g7y0gev86Nk",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "C2",
     "t": "All I Want",
-    "d": "",
+    "d": "5:20",
     "sp": "6i4z7A4oVuTRqTq26oJFER",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "C3",
-    "t": "Hot Hot Hot !!!",
-    "d": "",
+    "t": "Hot Hot Hot!!",
+    "d": "3:32",
     "sp": "353wphmegOFAiIMrxSJzWD",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "C4",
     "t": "One More Time",
-    "d": "",
+    "d": "4:30",
     "sp": "0xmUuuOUgAWamupKYU41Qv",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "C5",
     "t": "Like Cockatoos",
-    "d": "",
+    "d": "3:40",
     "sp": "5pcFI0Yij9ln2YB7kkuH4j",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "D1",
     "t": "Icing Sugar",
-    "d": "",
+    "d": "3:48",
     "sp": "5gKI4dWWBIoiAb3cXzygar",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "D2",
     "t": "The Perfect Girl",
-    "d": "",
+    "d": "2:32",
     "sp": "7kOc8ZyNRLJcwzFlv7szaT",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "D3",
     "t": "A Thousand Hours",
-    "d": "",
+    "d": "3:22",
     "sp": "33Hrqs5NVn2HZrlRRZiRlA",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "D4",
     "t": "Shiver And Shake",
-    "d": "",
+    "d": "3:27",
     "sp": "6ytbHHEJ1y6k5WgC3JaTX8",
-    "src": "not found"
+    "src": "Your label"
    },
    {
     "p": "D5",
     "t": "Fight",
-    "d": "",
+    "d": "4:27",
     "sp": "7vypCqkHV9xo4hSVLSTaL3",
-    "src": "not found"
+    "src": "Your label"
    }
   ],
   "released": "1987-05-26",
@@ -214036,20 +214033,32 @@
   "artist": "Florence + The Machine",
   "title": "High As Hope",
   "year": 2018,
-  "label": "Virgin EMI Records",
-  "catno": "V 3204",
-  "edition": "Original",
-  "reissue": "",
+  "label": "Republic Records",
+  "catno": "B0028550-01",
+  "edition": "Reissue",
+  "reissue": 2026,
   "type": "4th Studio Album",
-  "personnel": [],
+  "personnel": [
+   "Florence Welch – vocals, drums, piano",
+   "Emile Haynie – synths, drums",
+   "Andrew Wyatt – bass, piano",
+   "Thomas Bartlett – piano, Mellotron, organ, synths, bass, keyboards",
+   "Jonathan Wilson – guitars, drums",
+   "Rob Ackroyd – guitar, ukulele",
+   "Greg Leisz – guitar",
+   "Tom Monger – harp",
+   "Kamasi Washington – saxophone"
+  ],
   "discs": "",
   "acquired": "2026-11-26",
-  "discogs": "https://www.discogs.com/release/12198220-Florence-The-Machine-High-As-Hope",
+  "discogs": "https://www.discogs.com/release/39108339-Florence-The-Machine-High-As-Hope",
   "genres": [
+   "Rock",
    "Pop"
   ],
   "styles": [
-   "Indie Pop"
+   "Indie Pop",
+   "Alternative Rock"
   ],
   "notes": "",
   "cover": "covers/ALB1265.jpg",
@@ -218006,5 +218015,431 @@
     "src": "Discogs"
    }
   ]
+ },
+ {
+  "id": "ALB1287",
+  "artist": "The Smiths",
+  "title": "Hatful of Hollow",
+  "year": 1984,
+  "label": "Rhino Records",
+  "catno": "2564665882",
+  "edition": "Reissue",
+  "reissue": 2012,
+  "type": "Compilation",
+  "personnel": [
+   "Morrissey – vocals",
+   "Johnny Marr – guitars, harmonica, mandolins",
+   "Andy Rourke – bass",
+   "Mike Joyce – drums, tambourine"
+  ],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/release/3715754-The-Smiths-Hatful-Of-Hollow",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Indie Rock",
+   "Jangle Pop"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1287.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "William, It Was Really Nothing",
+    "d": "2:09",
+    "sp": "6SwqPZs0XuSnyqkbnkkAjQ",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "What Difference Does It Make?",
+    "d": "3:12",
+    "sp": "65E3ajL0Yz7kljk89Qdm6Q",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "These Things Take Time",
+    "d": "2:33",
+    "sp": "27BNAWiJgEi0anWjNXMaBJ",
+    "src": "Your label"
+   },
+   {
+    "p": "A4",
+    "t": "This Charming Man",
+    "d": "2:43",
+    "sp": "16LKuftb5zZ8kYweuQ7YER",
+    "src": "Your label"
+   },
+   {
+    "p": "A5",
+    "t": "How Soon Is Now?",
+    "d": "6:43",
+    "sp": "1YrnDTqvcnUKxAIeXyaEmU",
+    "src": "Your label"
+   },
+   {
+    "p": "A6",
+    "t": "Handsome Devil",
+    "d": "2:46",
+    "sp": "0NFYBiY95SUauRVdgf77PK",
+    "src": "Your label"
+   },
+   {
+    "p": "A7",
+    "t": "Hand In Glove",
+    "d": "3:14",
+    "sp": "0Due7jDdu0EAWHUEw12H2p",
+    "src": "Your label"
+   },
+   {
+    "p": "A8",
+    "t": "Still Ill",
+    "d": "3:34",
+    "sp": "0EZfYGI2JDK9a8HJpBw2Ua",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Heaven Knows I'm Miserable Now",
+    "d": "3:34",
+    "sp": "1xaTREM89RbIxkcjlpf4Uw",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "This Night Has Opened My Eyes",
+    "d": "3:40",
+    "sp": "69Kzq3FMkDwiSFBQzRckFD",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "You've Got Everything Now",
+    "d": "4:18",
+    "sp": "3g32LU2wHBlVO5pMbsjfPk",
+    "src": "Your label"
+   },
+   {
+    "p": "B4",
+    "t": "Accept Yourself",
+    "d": "4:02",
+    "sp": "1PhnGug15WBUZZUEp7DDY8",
+    "src": "Your label"
+   },
+   {
+    "p": "B5",
+    "t": "Girl Afraid",
+    "d": "2:45",
+    "sp": "3UPpzmVM8UHimVKfpAg4xP",
+    "src": "Your label"
+   },
+   {
+    "p": "B6",
+    "t": "Back To The Old House",
+    "d": "3:02",
+    "sp": "62v1MU1PFXL6AUTyST8PJU",
+    "src": "Your label"
+   },
+   {
+    "p": "B7",
+    "t": "Reel Around The Fountain",
+    "d": "5:51",
+    "sp": "2AUmcdyrTV9uZmvJ752jQd",
+    "src": "Your label"
+   },
+   {
+    "p": "B8",
+    "t": "Please Please Please, Let Me Get What I Want",
+    "d": "1:50",
+    "sp": "6BrMEbPSSj55nQhkgf6DnE",
+    "src": "Your label"
+   }
+  ],
+  "released": "1984-11-12",
+  "wiki": "https://en.wikipedia.org/wiki/Hatful_of_Hollow",
+  "about": "The Smiths' 1984 compilation of BBC radio session recordings, singles and B-sides, including \"How Soon Is Now?\", \"This Charming Man\" and \"William, It Was Really Nothing\".",
+  "artistKey": "The Smiths",
+  "spAlbum": "1j57Q5ntVi7crpibb0h4sv",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33"
+ },
+ {
+  "id": "ALB1288",
+  "artist": "Prince",
+  "title": "Dirty Mind",
+  "year": 1980,
+  "label": "NPG Records",
+  "catno": "19439863691",
+  "edition": "Reissue",
+  "reissue": 2022,
+  "type": "3rd Studio Album",
+  "personnel": [
+   "Prince – vocals, guitar, bass, drums, piano, clavinet, tambourine",
+   "Lisa Coleman – vocals, keyboards"
+  ],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/release/22040101-Prince-Dirty-Mind",
+  "genres": [
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "Contemporary R&B",
+   "Funk"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1288.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Dirty Mind",
+    "d": "4:11",
+    "sp": "5S08g4NY03BxvyuwV2U3r9",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "When You Were Mine",
+    "d": "3:44",
+    "sp": "2oG4drPUGpzlVtyLabHJPl",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "Do It All Night",
+    "d": "3:42",
+    "sp": "6NlGNrAoQuO6bFMr9WXT8P",
+    "src": "Your label"
+   },
+   {
+    "p": "A4",
+    "t": "Gotta Broken Heart Again",
+    "d": "2:13",
+    "sp": "5eVOTcDZslmzsVcaG2XNyy",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Uptown",
+    "d": "5:30",
+    "sp": "3VSakTiD4bR5tbQgG7pENb",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "Head",
+    "d": "4:40",
+    "sp": "3dFVdhSdZ88dmGNlTHWC5P",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "Sister",
+    "d": "1:33",
+    "sp": "7xJhd7nbOoi5yWKRw5yLbP",
+    "src": "Your label"
+   },
+   {
+    "p": "B4",
+    "t": "Partyup",
+    "d": "4:24",
+    "sp": "5To7SzCt17cByr3De6Cm1C",
+    "src": "Your label"
+   }
+  ],
+  "released": "1980-10-08",
+  "wiki": "https://en.wikipedia.org/wiki/Dirty_Mind",
+  "about": "Prince's third studio album, released in October 1980, written and played almost entirely by Prince himself. Singles included \"Uptown\" and \"Dirty Mind\".",
+  "artistKey": "Prince",
+  "spAlbum": "4JsSbaggaprB1AfDylXnxO",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33"
+ },
+ {
+  "id": "ALB1289",
+  "artist": "Janet Jackson",
+  "title": "Rhythm Nation 1814",
+  "year": 1989,
+  "label": "A&M Records",
+  "catno": "B0030205-01",
+  "edition": "Reissue",
+  "reissue": 2019,
+  "type": "4th Studio Album",
+  "personnel": [
+   "Janet Jackson – vocals, keyboards",
+   "Herb Alpert – trumpet, horn, brass",
+   "Julie Ayer – violin"
+  ],
+  "discs": "",
+  "acquired": "2026-12-27",
+  "discogs": "https://www.discogs.com/release/13917170-Janet-Jackson-Rhythm-Nation-1814",
+  "genres": [
+   "Hip Hop",
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "New Jack Swing",
+   "Dance-pop",
+   "Contemporary R&B"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1289.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Interlude: Pledge",
+    "d": "0:47",
+    "sp": "5yaEeAMm4cW3JLQWaHVJ9e",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "Rhythm Nation",
+    "d": "5:31",
+    "sp": "4nTYxxF8iWBq54LO3dBUie",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "Interlude: T.V.",
+    "d": "0:22",
+    "sp": "0E4dew7zf6sBgYjjAsb8GJ",
+    "src": "Your label"
+   },
+   {
+    "p": "A4",
+    "t": "State Of The World",
+    "d": "4:53",
+    "sp": "0Yk6Xgk1Do6fAJWydT1dI6",
+    "src": "Your label"
+   },
+   {
+    "p": "A5",
+    "t": "Interlude: Race",
+    "d": "0:05",
+    "sp": "0uxK2g1iDNZRgipetUk4B6",
+    "src": "Your label"
+   },
+   {
+    "p": "A6",
+    "t": "The Knowledge",
+    "d": "4:01",
+    "sp": "4crZIDgFUaBoeyj2KbD5j3",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Interlude: Let's Dance",
+    "d": "0:03",
+    "sp": "5KcJlvSdqSwGnrDKnO5pYC",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "Miss You Much",
+    "d": "4:12",
+    "sp": "4r5VaK6H1bq0cTGPMTN97Z",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "Interlude: Come Back",
+    "d": "0:21",
+    "sp": "5wPKrgX6V7fKBBAnLym8vV",
+    "src": "Your label"
+   },
+   {
+    "p": "B4",
+    "t": "Love Will Never Do (Without You)",
+    "d": "5:48",
+    "sp": "1SkJ8HjZUZRPYT3R2rh5sA",
+    "src": "Your label"
+   },
+   {
+    "p": "B5",
+    "t": "Livin' In A World (They Didn't Make)",
+    "d": "4:40",
+    "sp": "1tfts53MuXfOYr1lXnfsIM",
+    "src": "Your label"
+   },
+   {
+    "p": "C1",
+    "t": "Alright",
+    "d": "6:27",
+    "sp": "63W4sfeRTTiNKFLAzUJHFe",
+    "src": "Your label"
+   },
+   {
+    "p": "C2",
+    "t": "Interlude: Hey Baby",
+    "d": "0:10",
+    "sp": "1KmGTJpUF6zTN3JILdXBFe",
+    "src": "Your label"
+   },
+   {
+    "p": "C3",
+    "t": "Escapade",
+    "d": "4:48",
+    "sp": "5HAv1Ckfe50DUjv8ghwTrz",
+    "src": "Your label"
+   },
+   {
+    "p": "C4",
+    "t": "Interlude: No Acid",
+    "d": "0:05",
+    "sp": "74wRImrG5kiZ6ltyaGJd6w",
+    "src": "Your label"
+   },
+   {
+    "p": "C5",
+    "t": "Black Cat",
+    "d": "4:50",
+    "sp": "4tYpYYoOI7WDxbCnPninwE",
+    "src": "Your label"
+   },
+   {
+    "p": "D1",
+    "t": "Lonely",
+    "d": "4:59",
+    "sp": "2ndoCv7McWcWwIRhtJvCpE",
+    "src": "Your label"
+   },
+   {
+    "p": "D2",
+    "t": "Come Back To Me",
+    "d": "5:32",
+    "sp": "0NSSqYISjnav81CEn6EgBY",
+    "src": "Your label"
+   },
+   {
+    "p": "D3",
+    "t": "Someday Is Tonight",
+    "d": "6:01",
+    "sp": "4ijVfb64BvoN3ju3DlCc8v",
+    "src": "Your label"
+   },
+   {
+    "p": "D4",
+    "t": "Interlude: Livin'...In Complete Darkness",
+    "d": "1:06",
+    "sp": "20yzy0NAk2XSAU4OYXlKby",
+    "src": "Your label"
+   }
+  ],
+  "released": "1989-09-19",
+  "wiki": "https://en.wikipedia.org/wiki/Janet_Jackson%27s_Rhythm_Nation_1814",
+  "about": "Janet Jackson's fourth studio album, released in September 1989 and produced with Jimmy Jam and Terry Lewis. It produced seven Top 5 singles on the Billboard Hot 100, including \"Miss You Much\", \"Rhythm Nation\" and \"Black Cat\".",
+  "artistKey": "Janet Jackson",
+  "spAlbum": "4OD3LU6001esAtFshDX46M",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33"
  }
 ]
