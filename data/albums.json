@@ -202878,7 +202878,10 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/ab/71/0cab7196-ed05-de89-4ef3-7366416849c6/4099964186192.jpg/1400x1400bb.jpg",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "words"
+  ]
  },
  {
   "id": "ALB1227",
@@ -203294,7 +203297,10 @@
   "artistKey": "Amyl & The Sniffers",
   "spAlbum": "5kSISO8iA676CFlKo2fU0R",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "ct": [
+   "faces"
+  ]
  },
  {
   "id": "ALB1230",
@@ -203778,7 +203784,10 @@
   "vinylColor": "",
   "medium": "Vinyl",
   "coverHi": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4b/cb/64/4bcb642c-24a8-a393-2582-de62bba8126e/19UMGIM69383.rgb.jpg/1400x1400bb.jpg",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "naked"
+  ]
  },
  {
   "id": "ALB1234",
@@ -206916,7 +206925,10 @@
    "CD0177"
   ],
   "cdAcquired": "2006-01-01",
-  "cdAcqLabel": "2006"
+  "cdAcqLabel": "2006",
+  "ct": [
+   "faces"
+  ]
  },
  {
   "id": "ALB1247",
@@ -207156,7 +207168,10 @@
   "spAlbum": "0zKjnOsXxs63unPR6TWoHq",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "words"
+  ]
  },
  {
   "id": "ALB1249",
@@ -207270,7 +207285,10 @@
   "spAlbum": "0bZj1q5JoFdce7tg98qxs8",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "faces"
+  ]
  },
  {
   "id": "ALB1250",
@@ -207497,7 +207515,11 @@
   "spAlbum": "6C6TywfXYklc8cs7d2GWW6",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "words",
+   "red"
+  ]
  },
  {
   "id": "ALB1252",
@@ -208404,7 +208426,10 @@
   "artistKey": "Peter Gabriel",
   "spAlbum": "4jd6oC0It60c1J3GpXCv6M",
   "vinylColor": "",
-  "medium": "Vinyl"
+  "medium": "Vinyl",
+  "ct": [
+   "blue"
+  ]
  },
  {
   "id": "ALB1260",
@@ -208563,7 +208588,10 @@
   "spAlbum": "7e6bE6fK6VLwgFpGlEhJmH",
   "vinylColor": "Ghost Blend (Transparent Grey)",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "blue"
+  ]
  },
  {
   "id": "ALB1261",
@@ -208832,7 +208860,10 @@
   "artistKey": "Alicia Keys",
   "spAlbum": "5qUlPoDmNxCSzqVx81RDLJ",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "faces"
+  ]
  },
  {
   "id": "CD0430",
@@ -209058,7 +209089,10 @@
   "artistKey": "Genesis",
   "spAlbum": "25tGlHylelmscMQjEqFn5F",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "black_white"
+  ]
  },
  {
   "id": "CD0432",
@@ -209417,7 +209451,10 @@
   "artistKey": "Leonard Bernstein",
   "spAlbum": "4foUQSLxS01Si8RED6jQKL",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "words"
+  ]
  },
  {
   "id": "CD0434",
@@ -209525,7 +209562,11 @@
   "artistKey": "Sarah McLachlan",
   "spAlbum": "5qC5YqtLMlsm5Pyl6GtfpP",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "faces",
+   "black_white"
+  ]
  },
  {
   "id": "CD0435",
@@ -209907,7 +209948,11 @@
   "artistKey": "Van Morrison",
   "spAlbum": "4xiiNoFRZ1BWgUudBDI62L",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "words",
+   "blue"
+  ]
  },
  {
   "label": "Island Records",
@@ -214262,7 +214307,10 @@
   "spAlbum": "1tVW3AZd75H4nszId8Nukg",
   "vinylColor": "Hot Pink",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "words"
+  ]
  },
  {
   "id": "ALB1267",
@@ -214397,7 +214445,10 @@
   "spAlbum": "6LPR2A12So7G9V2WoZgTwd",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "orange"
+  ]
  },
  {
   "id": "ALB1268",
@@ -214647,7 +214698,10 @@
   "spAlbum": "1U6tgUieq2uuKip6DVxM31",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "orange"
+  ]
  },
  {
   "id": "ALB1270",
@@ -217146,7 +217200,10 @@
   "spAlbum": "3JXODSjT9mUz2lIb4YIErw",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "blue"
+  ]
  },
  {
   "id": "CD0451",
@@ -217412,6 +217469,9 @@
     "sp": "42p7AnPzZcUslXzBd6F5mk",
     "src": "Discogs"
    }
+  ],
+  "ct": [
+   "faces"
   ]
  },
  {
@@ -217497,7 +217557,11 @@
   "spAlbum": "2ntrZv73irqeBCKaPGt7cT",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "faces",
+   "words"
+  ]
  },
  {
   "id": "CD0453",
@@ -217616,6 +217680,10 @@
     "sp": "3FW78Lt1vIl7x27bdgXZXr",
     "src": "Your label"
    }
+  ],
+  "ct": [
+   "words",
+   "black_white"
   ]
  },
  {
@@ -218014,6 +218082,9 @@
     "sp": "28jOrjYGAULo40hAWCnS3s",
     "src": "Discogs"
    }
+  ],
+  "ct": [
+   "orange"
   ]
  },
  {
@@ -218165,7 +218236,10 @@
   "spAlbum": "1j57Q5ntVi7crpibb0h4sv",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "blue"
+  ]
  },
  {
   "id": "ALB1288",
@@ -218259,7 +218333,11 @@
   "spAlbum": "4JsSbaggaprB1AfDylXnxO",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "black_white",
+   "naked"
+  ]
  },
  {
   "id": "ALB1289",
@@ -218440,7 +218518,11 @@
   "spAlbum": "4OD3LU6001esAtFshDX46M",
   "vinylColor": "",
   "medium": "Vinyl",
-  "rpm": "33"
+  "rpm": "33",
+  "ct": [
+   "black_white",
+   "faces"
+  ]
  },
  {
   "id": "CD0456",
@@ -218543,7 +218625,10 @@
   "artistKey": "Charles Webster",
   "spAlbum": "5sU8Zc8UWil9KVDrU4mW0s",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "orange"
+  ]
  },
  {
   "id": "CD0457",
@@ -218655,7 +218740,10 @@
   "artistKey": "Björk",
   "spAlbum": "2Ul7B1LEHxXzYubtkTMENs",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "faces"
+  ]
  },
  {
   "id": "CD0458",
@@ -218759,7 +218847,10 @@
   "artistKey": "Björk",
   "spAlbum": "0HMsmYvoT1h2x1C4di5faf",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "faces"
+  ]
  },
  {
   "id": "CD0459",
@@ -218949,6 +219040,9 @@
   "artistKey": "Janet Jackson",
   "spAlbum": "7GWkceE5McMVfffd1RGL6Y",
   "vinylColor": "",
-  "medium": "CD"
+  "medium": "CD",
+  "ct": [
+   "red"
+  ]
  }
 ]
