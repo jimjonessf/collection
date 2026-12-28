@@ -306,7 +306,7 @@ function normGenres(a){
 // one artist page and one discography for an artist's duets / band credits ("Willie Nelson & Ray Price" -> Willie Nelson)
 const ARTIST_GROUP = { 'Willie Nelson & Ray Price':'Willie Nelson', 'Waylon Jennings & Willie Nelson':'Willie Nelson', 'Willie Nelson & Family':'Willie Nelson',
   'The Ahmad Jamal Trio':'Ahmad Jamal', 'Ahmad Jamal Trio':'Ahmad Jamal', 'The Ahmad Jamal Quintet':'Ahmad Jamal',
-  'Prince & The New Power Generation':'Prince' };   // Dec 27
+  'Prince & The New Power Generation':'Prince', 'Prince And The Revolution':'Prince', 'Prince & The Revolution':'Prince', 'Prince and The Revolution':'Prince' };   // Dec 27
 const groupKey = n => ARTIST_GROUP[n] || n;
 ALBUMS.forEach(a => { a.aslug = slug(groupKey(a.artist)); a.decade = decadeOf(a.year); a.type = normType(a.type); normGenres(a); });
 // Each album shows only its own genres and styles (from its own Discogs release); nothing is shared across an artist's albums.
