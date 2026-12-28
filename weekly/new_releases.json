@@ -223,6 +223,87 @@
 "AC/DC": [
 {
 "archival": true,
+"date": "2016",
+"live": true,
+"mb": "71ca2772-3651-4c25-89a9-e4a08905ed7b",
+"sp": "",
+"title": "Running for Home: The Lost Sydney Broadcast 30th January 1977",
+"year": 2016
+},
+{
+"date": "2016",
+"live": true,
+"mb": "d0447f49-b0d1-419c-baea-80b46ea00640",
+"sp": "",
+"title": "Axl or Bust",
+"vchk": "2026-12-28",
+"year": 2016
+},
+{
+"date": "2016-08-26",
+"live": true,
+"mb": "430d16d0-4825-4f2b-b1f1-8d33353c6ff9",
+"sp": "",
+"title": "Tasmanian Devils",
+"vchk": "2026-12-28",
+"year": 2016
+},
+{
+"date": "2016-09-17",
+"live": true,
+"mb": "bd75d36b-c64b-4041-b1ab-feb0365e1840",
+"sp": "",
+"title": "AC/DC & Axl Rose",
+"vchk": "2026-12-28",
+"year": 2016
+},
+{
+"date": "2017-05-18",
+"live": true,
+"mb": "87304a61-dfdf-4bbe-a069-c3ca9533a175",
+"sp": "",
+"title": "Californication",
+"vchk": "2026-12-28",
+"year": 2017
+},
+{
+"date": "2017-12-22",
+"live": true,
+"mb": "4af21f18-a3b2-4c4b-8ff1-85d6abe6041e",
+"sp": "",
+"title": "Live Thunder",
+"vchk": "2026-12-28",
+"year": 2017
+},
+{
+"archival": true,
+"date": "2018-09-28",
+"live": true,
+"mb": "a5a79795-bbbd-4578-b08f-90c9c6e4a526",
+"sp": "",
+"title": "Breaking Balls in Buenos Aires: 1996 Argentina Broadcast",
+"year": 2018
+},
+{
+"date": "2018-10-26",
+"live": true,
+"mb": "a689b001-bfd6-4da0-b18d-f3fd623311a5",
+"sp": "",
+"title": "Fort Lauderdale 6th September 1977",
+"vchk": "2026-12-28",
+"year": 2018
+},
+{
+"archival": true,
+"date": "2019",
+"live": true,
+"mb": "550d1564-eb2f-4327-8e98-46b3c25a1544",
+"sp": "",
+"title": "Live At Circus Krone 2003",
+"year": 2019
+},
+{
+"archival": true,
 "date": "2019-01-04",
 "live": true,
 "mb": "cf4525ca-a0ff-43bf-aa58-8528d5418d3b",
@@ -230,6 +311,51 @@
 "sp_tried": "2026-12-21",
 "title": "On the Highway to Melbourne the 1988 Hometown Broadcast",
 "year": 2019
+},
+{
+"date": "2019-07-10",
+"live": true,
+"mb": "629531cb-b7cf-49db-bdfd-c78a42899576",
+"sp": "",
+"title": "Dog Eat Dog (live)",
+"vchk": "2026-12-28",
+"year": 2019
+},
+{
+"date": "2019-07-29",
+"live": true,
+"mb": "e414ca20-06b6-4e9b-8778-75124430c900",
+"sp": "",
+"title": "Hell Ain't a Bad Place to Be (live)",
+"vchk": "2026-12-28",
+"year": 2019
+},
+{
+"date": "2019-08-01",
+"live": true,
+"mb": "5e193ae9-eb99-45d1-a100-1789bc836369",
+"sp": "",
+"title": "Gone Shootin' (live)",
+"vchk": "2026-12-28",
+"year": 2019
+},
+{
+"date": "2019-08-05",
+"live": true,
+"mb": "a79fbfcf-197b-4043-b079-7340b125ff77",
+"sp": "",
+"title": "Shot Down in Flames (live)",
+"vchk": "2026-12-28",
+"year": 2019
+},
+{
+"archival": true,
+"date": "2020",
+"live": true,
+"mb": "1e98c1ab-c171-45ea-8689-302adcd718c2",
+"sp": "",
+"title": "Johnson City 1988: The Tennessee Broadcast",
+"year": 2020
 },
 {
 "archival": true,
@@ -290,6 +416,33 @@
 "year": 2020
 },
 {
+"archival": true,
+"date": "2020-11-13",
+"live": true,
+"mb": "2609d0fe-f676-414b-ac29-b17af6a4c12a",
+"sp": "",
+"title": "Highway To Austin, Legendary Live Broadcast,1985",
+"year": 2020
+},
+{
+"date": "2021",
+"live": true,
+"mb": "dc646912-7431-4156-9acf-9ed8fcb45eb7",
+"sp": "",
+"title": "Bad Boys for Life",
+"vchk": "2026-12-28",
+"year": 2021
+},
+{
+"archival": true,
+"date": "2021-01",
+"live": true,
+"mb": "f8f9ebf1-4190-4780-a042-87c891400028",
+"sp": "",
+"title": "Shoot Me Down: Live American Radio Broadcast",
+"year": 2021
+},
+{
 "date": "2021-01-18",
 "live": true,
 "mb": "4f3006e2-d5d8-487f-b99e-11cc6c1e1974",
@@ -310,6 +463,60 @@
 "year": 2021
 },
 {
+"archival": true,
+"date": "2021-01-22",
+"live": true,
+"mb": "efa4d545-62cd-4eba-8eef-369177543654",
+"sp": "",
+"title": "All Hail Rock n Roll: Live American Radio Broadcast",
+"year": 2021
+},
+{
+"date": "2021-10-28",
+"live": true,
+"mb": "89913232-2884-4050-8245-a3ef0df74001",
+"sp": "",
+"title": "The Veterans Memorial Coliseum",
+"vchk": "2026-12-28",
+"year": 2021
+},
+{
+"archival": true,
+"date": "2022",
+"live": true,
+"mb": "7391bbdd-9950-43b0-8b36-37c7eeda27f8",
+"sp": "",
+"title": "Live on Air Tonight (Live American Radio Broadcast)",
+"year": 2022
+},
+{
+"date": "2022",
+"live": true,
+"mb": "c36a1fa3-386c-46b4-beb6-6972826ffae8",
+"sp": "",
+"title": "1977",
+"vchk": "2026-12-28",
+"year": 2022
+},
+{
+"archival": true,
+"date": "2022",
+"live": true,
+"mb": "e2f2fc71-2868-4a23-97ac-61446747af04",
+"sp": "",
+"title": "BBC's Sight & Sound In Concert 1977",
+"year": 2022
+},
+{
+"date": "2023",
+"live": true,
+"mb": "10120a92-887e-47ef-ae03-92016b290ad7",
+"sp": "",
+"title": "Nippon 1981",
+"vchk": "2026-12-28",
+"year": 2023
+},
+{
 "date": "2024",
 "live": true,
 "mb": "f5fe2912-b6e3-4b0a-bc93-0bb2f3060398",
@@ -318,6 +525,24 @@
 "title": "Don't Switch the Power (PWR/UP Tour, Hippodrome Paris Longchamp, 13 août 2024)",
 "vinyl": true,
 "year": 2024
+},
+{
+"archival": true,
+"date": "2025-09-19",
+"live": true,
+"mb": "3852f5eb-1e28-4ec4-9111-eaac803f74c7",
+"sp": "",
+"title": "Collected Broadcasts 1977 - 1979",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-11-07",
+"live": true,
+"mb": "cc58d717-24a2-4152-bb1a-6b96369a77d8",
+"sp": "",
+"title": "Greatest Hits Broadcast Collection Vol.2 the Bon Scott Years (live)",
+"year": 2025
 }
 ],
 "Aaron Hibell": [
@@ -587,7 +812,6 @@
 "live": true,
 "mb": "b8b28b5a-962d-4df9-af42-20c46b9ee6cc",
 "sp": "",
-"sp_tried": "2026-12-15",
 "title": "Saturday Night in San Francisco",
 "vinyl": true,
 "year": 2022
@@ -1958,6 +2182,7 @@
 "live": true,
 "mb": "09850671-b8b2-4da3-9110-542da528624a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "RENAISSANCE WORLD TOUR: THE LIVE ALBUM",
 "vchk": "2026-12-07",
 "year": 2023
@@ -1967,6 +2192,7 @@
 "live": true,
 "mb": "054817c5-a610-41c2-a5d1-92a0ee4b7d9c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "RENAISSANCE: A Film by Beyoncé (Live)",
 "vchk": "2026-12-07",
 "year": 2023
@@ -7155,6 +7381,22 @@
 "sp": "",
 "title": "Hot House: The Complete Jazz at Massey Hall Recordings",
 "year": 2023
+}
+],
+"Charles Webster": [
+{
+"date": "2020-11-20",
+"mb": "d9d5d191-e498-486d-852d-5a9b930fdd2f",
+"sp": "3FxSSVpiVoPE68nnelsxTz",
+"title": "Decision Time",
+"year": 2020
+},
+{
+"date": "2025-11-14",
+"mb": "e13e5945-724c-4e58-be60-87f93cce5538",
+"sp": "4fH1Vj7ZXEPgiEpjH0dEl2",
+"title": "From The Hill",
+"year": 2025
 }
 ],
 "Charli XCX": [
@@ -18718,6 +18960,15 @@
 "year": 2023
 }
 ],
+"Janet Jackson": [
+{
+"date": "2015-10-02",
+"mb": "5297d7a8-56f3-4e47-b136-c087d7d619b1",
+"sp": "45nlliwsohn0gLFmQ49FAG",
+"title": "Unbreakable",
+"year": 2015
+}
+],
 "Janis Joplin": [
 {
 "archival": true,
@@ -18725,6 +18976,7 @@
 "live": true,
 "mb": "1ff11fcd-0d33-46d8-86ee-7ff4073d6d45",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The TV Collection Plus Newport 1968",
 "year": 2016
 },
@@ -18734,6 +18986,7 @@
 "live": true,
 "mb": "13a37aa1-717e-4d24-82f3-538d89436f05",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Newport Folk Festival 1968",
 "year": 2017
 },
@@ -18743,6 +18996,7 @@
 "live": true,
 "mb": "351c0b25-7228-4c83-b508-fe6a0e720829",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Television Broadcast Sessions 1968–1970",
 "year": 2017
 },
@@ -18752,6 +19006,7 @@
 "live": true,
 "mb": "ae6ab172-b741-4346-b849-339996b165f4",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The 1969 Transmissions",
 "year": 2019
 },
@@ -18761,6 +19016,7 @@
 "live": true,
 "mb": "1eba1c7d-958c-4fa6-a75d-9f27afc6351d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Takes to the Sky: Live 1968",
 "year": 2021
 },
@@ -18769,6 +19025,7 @@
 "date": "2022-12-02",
 "mb": "5e4875de-9fea-4225-a80b-9d9baf90466d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Legendary Typewriter Tape 6/25/64 Jorma's House",
 "year": 2022
 },
@@ -18778,6 +19035,7 @@
 "live": true,
 "mb": "f9d82cbe-dba7-4e79-8944-bb6baf459e92",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Honolulu 1970",
 "year": 2023
 },
@@ -18787,6 +19045,7 @@
 "live": true,
 "mb": "9f7f5caa-6917-437a-88d2-1e4f91161e4c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Grande Ballroom, Detroit",
 "vinyl": true,
 "year": 2024
@@ -19481,6 +19740,7 @@
 "live": true,
 "mb": "22e44dfe-b631-4891-b9bb-e7020f82f24c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Complete an Evening With",
 "vinyl": true,
 "year": 2023
@@ -19491,6 +19751,7 @@
 "live": true,
 "mb": "f45a02a7-aaf6-43d5-ba99-94fef80cdea8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Forces of Nature: Live at Slugs'",
 "year": 2024
 },
@@ -19499,7 +19760,7 @@
 "date": "2026-04-18",
 "live": true,
 "mb": "61fa6454-ed1f-4366-b721-e491d4a91701",
-"sp": "",
+"sp": "3EWmOIF0bY7gCeWybnzcQt",
 "title": "Consonance: Live at the Jazz Showcase",
 "vinyl": true,
 "year": 2026
@@ -19659,7 +19920,7 @@
 "live": true,
 "mb": "0a649be9-b07c-4b3c-b40f-fed6913d3e79",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "The Belmont Mall Studio Session (Live)",
 "vchk": "2026-12-15",
 "year": 2015
@@ -19668,7 +19929,7 @@
 "date": "2017-04-17",
 "mb": "64b39e3e-05c1-4889-982f-0cffc8138e0e",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "Sad Clowns & Hillbillies",
 "year": 2017
 },
@@ -19678,7 +19939,7 @@
 "live": true,
 "mb": "60052350-4f50-4ea4-a096-582dd57ae7b4",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "The Legendary FM Radio Broadcasts: Deer Creek Music Center, Indiana 4th July 1992",
 "year": 2017
 },
@@ -19687,7 +19948,7 @@
 "live": true,
 "mb": "6e32e5c4-5236-4741-9fa7-4b0c706d1580",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "Plain Spoken: From the Chicago Theatre",
 "vchk": "2026-12-15",
 "year": 2018
@@ -19697,7 +19958,7 @@
 "live": true,
 "mb": "cbb54405-4f26-48ef-9a30-90a2b16253eb",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "John Mellencamp Live",
 "vchk": "2026-12-15",
 "year": 2019
@@ -19708,7 +19969,7 @@
 "live": true,
 "mb": "3ba2dccf-ed44-49fa-ae74-7854df5196c6",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "Unplugged (Live 1992)",
 "year": 2021
 },
@@ -19718,7 +19979,7 @@
 "live": true,
 "mb": "72aa54ec-f6ff-4c35-b50c-acb7548668b0",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "The Good Samaritan Tour 2000",
 "year": 2021
 },
@@ -19728,7 +19989,7 @@
 "live": true,
 "mb": "b4e265db-ced9-46d9-b5d5-c50a388d6a40",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "2021-09-25: Farm Aid, Hartford, CT",
 "year": 2021
 },
@@ -19736,7 +19997,7 @@
 "date": "2022-01-21",
 "mb": "407f0cdd-b79f-47a1-8162-179eed8083ce",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "Strictly a One‐Eyed Jack",
 "year": 2022
 },
@@ -19745,15 +20006,16 @@
 "live": true,
 "mb": "e2599eef-8eac-4d1a-b912-fcc46f3e12b6",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "The Time Is Right (Live Cleveland '84)",
+"vchk": "2026-12-28",
 "year": 2023
 },
 {
 "date": "2023-06-02",
 "mb": "2ee04d2a-fdf2-4474-958b-ee63689a9917",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "Orpheus Descending",
 "year": 2023
 },
@@ -19761,7 +20023,7 @@
 "date": "2026-07-24",
 "mb": "21144e5e-29af-4aab-951e-86bc00b91cf9",
 "sp": "",
-"sp_tried": "2026-12-15",
+"sp_tried": "2026-12-28",
 "title": "On The Road With John Mellencamp",
 "year": 2026
 }
@@ -19773,6 +20035,7 @@
 "live": true,
 "mb": "df7b7292-ec2a-4d55-8dd9-90b26ef5de66",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Carnegie Hall 1971",
 "year": 2015
 },
@@ -19781,6 +20044,7 @@
 "date": "2018",
 "mb": "b549cb33-ca69-4348-8ec7-734a54bf45eb",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Black Cat Blues",
 "year": 2018
 },
@@ -19790,6 +20054,7 @@
 "live": true,
 "mb": "ead5b027-1fde-4a93-99d3-3484bc572be9",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Black Night Is Falling (Live At The Rising Sun Celebrity Jazz Club)",
 "vinyl": true,
 "year": 2019
@@ -19799,7 +20064,7 @@
 "date": "2020-11-06",
 "live": true,
 "mb": "19c84f9f-5c9c-4fe7-96c9-e72dbac35a1b",
-"sp": "",
+"sp": "1AfH6TyNQ4VGU95lsepMjN",
 "title": "Live At Montreux 1983",
 "year": 2020
 },
@@ -19808,7 +20073,7 @@
 "date": "2020-11-06",
 "live": true,
 "mb": "a5207682-a7b0-47b6-bb73-bdc6eaff74ac",
-"sp": "",
+"sp": "6LlA9aMfjPJVNjFwk6yBqg",
 "title": "Live at Montreux",
 "year": 2020
 },
@@ -19818,6 +20083,7 @@
 "live": true,
 "mb": "dede77a2-d7a5-42d8-b4d9-84736028d0a8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Cookin'",
 "year": 2023
 },
@@ -19825,7 +20091,7 @@
 "archival": true,
 "date": "2024",
 "mb": "7046821f-5f86-4e5b-9958-d15964ee001f",
-"sp": "",
+"sp": "5Dov9przhtB39Xc5dPBmd5",
 "title": "The Charcot Sessions",
 "year": 2024
 },
@@ -19835,6 +20101,7 @@
 "live": true,
 "mb": "df78d401-9559-43a6-b285-cb71c26651e7",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Mill Valley '92",
 "year": 2025
 }
@@ -20301,21 +20568,21 @@
 {
 "date": "2015-07-31",
 "mb": "84e15693-7103-4c1c-b7c2-2c34d2dc9e01",
-"sp": "",
+"sp": "22LgGch60JYW0p0YFnKXK8",
 "title": "Water for Your Soul",
 "year": 2015
 },
 {
 "date": "2022-02-11",
 "mb": "8af782a4-793c-4ae3-a141-7b23b233eb5a",
-"sp": "",
+"sp": "2SwBlWsPDm0zPkZHAN3Lae",
 "title": "Never Forget My Love",
 "year": 2022
 },
 {
 "date": "2022-09-30",
 "mb": "cdfe0827-0656-4168-ab12-54a6576af428",
-"sp": "",
+"sp": "4VtCw9qGrC4NnbqcRGDzYc",
 "title": "Merry Christmas, Love",
 "year": 2022
 },
@@ -20323,7 +20590,7 @@
 "date": "2024-06-28",
 "live": true,
 "mb": "97bb036b-eb86-4f51-8487-621c25a36ef4",
-"sp": "",
+"sp": "1lNh9qHlFP8qa9GEHCBQIf",
 "title": "20 Years of Soul Live in Concert",
 "vchk": "2026-12-01",
 "year": 2024
@@ -27499,14 +27766,14 @@
 {
 "date": "2018-10-19",
 "mb": "2fda0cd0-db31-4448-81f6-4979b5192077",
-"sp": "",
+"sp": "6u8U2RICI3IGFr1Pyn7SBE",
 "title": "Broken Politics",
 "year": 2018
 },
 {
 "date": "2022-06-10",
 "mb": "fd10384e-e9a1-4c30-a937-727012ea8fa3",
-"sp": "",
+"sp": "2J0cL2vNheuVAuVJ5XPQRQ",
 "title": "The Versions",
 "year": 2022
 }
@@ -29004,7 +29271,7 @@
 "archival": true,
 "date": "2018-05-22",
 "mb": "5d132b4e-a782-4cd7-ba28-8f730e741dd9",
-"sp": "",
+"sp": "4wonGrifNoBQxCd42usUio",
 "title": "Medicaid Fraud Dogg",
 "year": 2018
 },
@@ -29013,6 +29280,7 @@
 "date": "2020-02-05",
 "mb": "88cb91f1-790a-4b07-b101-994d4212f0e4",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Straight From #1 Bimini Road",
 "year": 2020
 }
@@ -29751,6 +30019,7 @@
 "live": true,
 "mb": "20e6db50-80fd-4a15-9569-628fe0f56d3e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Kent State University, USA, 10 Mar 1973",
 "year": 2015
 },
@@ -29760,6 +30029,7 @@
 "live": true,
 "mb": "19285a6e-cf99-4955-99ab-7a6f2f203895",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Definitive Lille 1988",
 "year": 2015
 },
@@ -29769,6 +30039,7 @@
 "live": true,
 "mb": "8cae2c89-668e-3528-8c67-1c1230c40b73",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Landover 9.6.1975",
 "year": 2015
 },
@@ -29778,6 +30049,7 @@
 "live": true,
 "mb": "066af533-a9e3-4652-9b74-6fab64f5360f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1970-03-14: Nürnberg 1970: (Heiner B. Edition 02)",
 "year": 2015
 },
@@ -29787,6 +30059,7 @@
 "live": true,
 "mb": "01a9dec7-6253-4378-a65f-dc4ff60fc2ad",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1977-04-26: Animals at the Omni",
 "year": 2016
 },
@@ -29796,6 +30069,7 @@
 "live": true,
 "mb": "d4e613be-8b16-46b3-b1f6-49e614247b39",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Portsmouth 1972",
 "year": 2016
 },
@@ -29805,6 +30079,7 @@
 "live": true,
 "mb": "6a1ee8d6-49af-4119-af01-7a809b27e737",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Boston Music Hall, USA, 14 Mar 1973",
 "year": 2017
 },
@@ -29814,6 +30089,7 @@
 "live": true,
 "mb": "ddfcccd1-0e98-4bd7-bb90-dd3a5aa6e753",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Three Rivers Pittsburgh 1975",
 "year": 2017
 },
@@ -29823,6 +30099,7 @@
 "live": true,
 "mb": "0f5915f1-9200-45b9-9676-f981a7445846",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Vienna Stadthalle, Austria, 13 Oct 1973",
 "year": 2018
 },
@@ -29832,6 +30109,7 @@
 "live": true,
 "mb": "810ca127-4abf-4617-86a6-7fff7c45df1d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Definitive Tokyo 1972 2nd Night",
 "year": 2018
 },
@@ -29841,6 +30119,7 @@
 "live": true,
 "mb": "e7498c06-80a9-481a-9e35-1ec6abb7377b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Best of North American Tour 1977",
 "year": 2018
 },
@@ -29850,6 +30129,7 @@
 "live": true,
 "mb": "0493f7b8-cb3c-4a94-a82d-36ac30a1ea8e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1971‐10‐16: Civic Auditorium, Santa Monica, CA, USA",
 "year": 2019
 },
@@ -29859,6 +30139,7 @@
 "live": true,
 "mb": "3074b8a8-3b77-41a9-ab4b-0bf8673d69a5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Toledo 1971",
 "year": 2019
 },
@@ -29868,6 +30149,7 @@
 "live": true,
 "mb": "5175ee18-a5c3-4fd1-8d02-44695c25410e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at University of Cincinnati, USA, 8 Mar 1973",
 "year": 2020
 },
@@ -29877,6 +30159,7 @@
 "live": true,
 "mb": "c6aa5fe9-e78f-416a-8fe2-945c36cc01db",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Psychedelic Four",
 "year": 2020
 },
@@ -29886,6 +30169,7 @@
 "live": true,
 "mb": "0652c594-c415-44fb-9965-b3f097061a92",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live European Radio 1968: Live Radio Broadcast",
 "year": 2020
 },
@@ -29895,6 +30179,7 @@
 "live": true,
 "mb": "358f64b6-ef9c-45a1-8470-03799255ae66",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "State University of New York 1970",
 "year": 2020
 },
@@ -29904,6 +30189,7 @@
 "live": true,
 "mb": "52070984-0c55-3beb-ac58-31e3aac1b3d5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Kiel Opera House, St. Louis, USA, 6 Mar 1973",
 "year": 2020
 },
@@ -29913,6 +30199,7 @@
 "live": true,
 "mb": "02a309c6-59e7-4c81-a5b8-be19a93ef5b6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "In Concert 1987: A Momentary Lapse of Reason Tour",
 "year": 2021
 },
@@ -29922,6 +30209,7 @@
 "live": true,
 "mb": "1d0c24a2-cb95-4cf2-85d0-61b84ba66b43",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Earls Court 1980 Final Night: New Master Cassette",
 "year": 2021
 },
@@ -29931,6 +30219,7 @@
 "live": true,
 "mb": "80d59feb-e629-480c-ab56-a239079bc730",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Return of the Sun: Live in Italy 1971",
 "year": 2021
 },
@@ -29940,6 +30229,7 @@
 "live": true,
 "mb": "371bd21e-0ab7-49d9-8d9b-8cadeed0dbfa",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "FM Radio Broadcast Paris Cinema Regent Street London 19th July 1970",
 "year": 2021
 },
@@ -29949,6 +30239,7 @@
 "live": true,
 "mb": "4f681351-f6bc-42e5-8bf5-52e64d91ab2e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Screaming Abdabs: Quebec City, 10 Nov 1971",
 "year": 2021
 },
@@ -29958,6 +30249,7 @@
 "live": true,
 "mb": "78dd4124-b55d-4692-9b41-12c83003bc5e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "K.B. Hallen, Copenhagen, 23 Sept 1971",
 "year": 2021
 },
@@ -29967,6 +30259,7 @@
 "live": true,
 "mb": "c060779c-3157-42ed-8639-53d266dc57cd",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "They Came in Peace: Leeds University, 28 Feb 1970 & Washington University, 16 Nov 1971",
 "year": 2021
 },
@@ -29976,6 +30269,7 @@
 "live": true,
 "mb": "e73e1982-f68b-4fa5-a3e8-72e1bbbc5d9c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "K.B. Hallen, Copenhagen, Vol II, 23 Sept 1971",
 "year": 2021
 },
@@ -29985,6 +30279,7 @@
 "live": true,
 "mb": "c946269d-b362-4309-a882-9edda7784cdf",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Set the Controls (Live in Essex 1971)",
 "year": 2022
 },
@@ -29994,6 +30289,7 @@
 "live": true,
 "mb": "d3a9b72e-57b2-4abe-b2c6-5c4d6ce1b3a9",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Palace 1988",
 "year": 2022
 },
@@ -30003,6 +30299,7 @@
 "live": true,
 "mb": "073d135d-959d-41e2-95e1-029323515b5a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Southampton Guildhall, UK, 23 Jan 1972",
 "year": 2022
 },
@@ -30012,6 +30309,7 @@
 "live": true,
 "mb": "15bacab0-2235-3dd4-b728-0cee3151efa2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1972-12-09: In a Neutral Land, Rev 1: Hallenstadion, Zurich, Switzerland",
 "year": 2022
 },
@@ -30021,6 +30319,7 @@
 "live": true,
 "mb": "3cbd5601-2d06-4568-a899-9a304d7f04c9",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Palais des Sports de L’Ile de la Jatte, Saint Ouen, France, 01 Dec 1972",
 "year": 2022
 },
@@ -30030,6 +30329,7 @@
 "live": true,
 "mb": "4b638c26-39dc-4812-8b96-cdd3e152cc98",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Ernst‐Merck Halle, Hamburg, Germany, 12 Nov 1972",
 "year": 2022
 },
@@ -30039,6 +30339,7 @@
 "live": true,
 "mb": "8c97364b-148a-4995-a504-d075f5541795",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Rainbow Theatre, London, 18 Feb 1972",
 "year": 2022
 },
@@ -30048,6 +30349,7 @@
 "live": true,
 "mb": "a1975272-fb33-4be7-aeb1-ea1800bb8529",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Empire Pool, Wembley, London, 21 Oct 1972",
 "year": 2022
 },
@@ -30057,6 +30359,7 @@
 "live": true,
 "mb": "b50fef1d-26bd-4967-8b90-348319ad9355",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Vorst Nationaal, Brussels, Belgium, 5 Dec 1972",
 "year": 2022
 },
@@ -30066,6 +30369,7 @@
 "live": true,
 "mb": "d94ea585-d8c3-40a9-8040-8aaab6f80424",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1972-05-18: Berlin 1972: Deutschlandhalle, Berlin, Germany",
 "year": 2022
 },
@@ -30075,6 +30379,7 @@
 "live": true,
 "mb": "dba30998-1c99-4901-8c80-4cb594a9ad2c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Rainbow Theatre, London, 17 Feb 1972",
 "year": 2022
 },
@@ -30084,6 +30389,7 @@
 "live": true,
 "mb": "e5e17e31-fad6-4f66-b4e7-92c4cfe9e67a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Rainbow Theatre, London, 19 Feb 1972",
 "year": 2022
 },
@@ -30093,6 +30399,7 @@
 "live": true,
 "mb": "fb29c669-54e8-4889-98e0-47969052d8f0",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Taiikukan, Tokyo, Japan, 3 Mar 1972",
 "year": 2022
 },
@@ -30102,6 +30409,7 @@
 "live": true,
 "mb": "08dc54d5-de3d-407b-8afd-db72a83152e5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live Boston 1972",
 "year": 2023
 },
@@ -30111,6 +30419,7 @@
 "live": true,
 "mb": "860fb72a-c127-3a3b-870d-8fa7c2ef4265",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in Tokyo 1972",
 "year": 2023
 },
@@ -30120,6 +30429,7 @@
 "live": true,
 "mb": "fabaf35e-cc16-3c49-8bb8-b1dd7c7ce3fb",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1977-05-01: Iron Pigs on Fire: Tarrant County Convention Center, Fort Worth, TX, USA",
 "year": 2023
 },
@@ -30129,6 +30439,7 @@
 "live": true,
 "mb": "2755eb50-4611-4981-9715-6ffd375d4182",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1973‐03‐07: Childhood’s End: International Amphitheatre, Chicago, IL, USA",
 "year": 2023
 },
@@ -30138,16 +30449,8 @@
 "live": true,
 "mb": "9ba9833b-0c46-4a65-aa1c-a0fed340951b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1973‐06‐29: At the Stadium 1973: Tampa Stadium, Tampa, FL, USA",
-"year": 2023
-},
-{
-"archival": true,
-"date": "2023-12-08",
-"live": true,
-"mb": "b679776f-1ce3-4dea-95f3-fb9a49ee21db",
-"sp": "",
-"title": "Live at Earls Court, London, UK, 19 May 1973",
 "year": 2023
 },
 {
@@ -30156,6 +30459,7 @@
 "live": true,
 "mb": "fb0547a8-bffc-4907-96ce-404064ca6441",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Earls Court, London, UK, 18 May 1973",
 "year": 2023
 },
@@ -30165,6 +30469,7 @@
 "live": true,
 "mb": "4dae088d-7f12-4393-a4f8-ddba112fb37c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Roosevelt Stadium, Jersey City, USA, 18 June 1973",
 "year": 2023
 },
@@ -30174,7 +30479,18 @@
 "live": true,
 "mb": "52278fff-59ae-4ef2-9cac-a096caadff7d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Radio City Music Hall, New York, USA, 17 Mar 1973",
+"year": 2023
+},
+{
+"archival": true,
+"date": "2023-12-08",
+"live": true,
+"mb": "b679776f-1ce3-4dea-95f3-fb9a49ee21db",
+"sp": "",
+"sp_tried": "2026-12-28",
+"title": "Live at Earls Court, London, UK, 19 May 1973",
 "year": 2023
 },
 {
@@ -30183,6 +30499,7 @@
 "live": true,
 "mb": "c20e3fb5-00f3-48eb-a226-74c13c22a312",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Rainbow Theatre, London, UK, (early show) 4 Nov 1973",
 "year": 2023
 },
@@ -30192,6 +30509,7 @@
 "live": true,
 "mb": "dbb8a5e8-1ff4-4616-bdb7-80c97f38b1c7",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Merriweather Post Pavilion, Columbia, USA, 20 June 1973",
 "year": 2023
 },
@@ -30201,6 +30519,7 @@
 "live": true,
 "mb": "fa9ae658-66bd-4a65-b4b1-d51b42ae7645",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Olympiahalle, Munich, Germany, 12 Oct 1973",
 "year": 2023
 },
@@ -30210,6 +30529,7 @@
 "live": true,
 "mb": "ffc75a44-666c-46b6-85f0-240685eee15f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Sportatorium, Hollywood, USA, 28 June 1973",
 "year": 2023
 },
@@ -30219,6 +30539,7 @@
 "live": true,
 "mb": "4fbaff8b-7def-4e98-9646-a8cc700a4d40",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Houston 1977",
 "year": 2024
 },
@@ -30228,6 +30549,7 @@
 "live": true,
 "mb": "25a1dc51-7e10-4669-b8c7-2dd3fd452bad",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Odeon, Newcastle‐Upon‐Tyne, UK, 9 Nov 1974",
 "year": 2024
 },
@@ -30237,6 +30559,7 @@
 "live": true,
 "mb": "41dfe5d3-8512-4e1a-8dbf-eb7afb5804e5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Empire Theatre, Liverpool, UK, 29 Nov 1974",
 "year": 2024
 },
@@ -30246,6 +30569,7 @@
 "live": true,
 "mb": "49bad840-f827-3e20-8a9f-3143b71d4883",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "British Winter Tour 74",
 "year": 2024
 },
@@ -30255,7 +30579,8 @@
 "live": true,
 "mb": "672bb01d-dc26-33a0-a1b0-a81b199b3ad7",
 "sp": "",
-"title": "1974-12-09: Palace Theatre, Manchester, UK",
+"sp_tried": "2026-12-28",
+"title": "1974‐12‐09: Palace Theatre, Manchester, England, UK",
 "year": 2024
 },
 {
@@ -30264,6 +30589,7 @@
 "live": true,
 "mb": "85c58f04-d355-4606-abf6-f61aff1a080e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Hippodrome, Bristol, UK, 13 Dec 1974",
 "year": 2024
 },
@@ -30273,6 +30599,7 @@
 "live": true,
 "mb": "a7984ecb-9bf3-41cb-ac4a-3fd1f993d9c8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Palais de Sports, Paris, France, 24 June 1974",
 "year": 2024
 },
@@ -30282,6 +30609,7 @@
 "live": true,
 "mb": "aa23c62a-2831-4381-8a0a-528d4b33e99a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Hippodrome, Bristol, UK, 14 Dec 1974",
 "year": 2024
 },
@@ -30291,6 +30619,7 @@
 "live": true,
 "mb": "c303c567-0b1f-4e9e-8eb9-0dafa9dab66f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Usher Hall, Edinburgh, UK, 5 Nov 1974",
 "year": 2024
 },
@@ -30300,6 +30629,7 @@
 "live": true,
 "mb": "d2b9adbb-3b89-4977-b464-0ac2af71b81d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Usher Hall, Edinburgh, UK, 4 Nov 1974",
 "year": 2024
 },
@@ -30309,6 +30639,7 @@
 "live": true,
 "mb": "f79e7ef5-9718-4b42-bd96-5eeea8b8a983",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Atomic Saucers: Germany Broadcast 1970",
 "year": 2025
 },
@@ -30318,6 +30649,7 @@
 "live": true,
 "mb": "c0a1bccc-49dc-46a8-b5ee-be3354c2913b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "04-24-1972: Allen Theater, Cleveland, OH",
 "year": 2026
 },
@@ -30327,6 +30659,7 @@
 "live": true,
 "mb": "e88cdb2b-f483-4b63-adab-2d3a60a4e4d4",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live From the Memorial Coliseum, Portland, OR (May 12, 1977)",
 "year": 2026
 }
@@ -32015,14 +32348,14 @@
 {
 "date": "2017-09-22",
 "mb": "ae25ee43-51c5-4da7-9ffe-36c8c5c84ca2",
-"sp": "",
+"sp": "0IkioqpdjITJwhbRliLoCx",
 "title": "Laila’s Wisdom",
 "year": 2017
 },
 {
 "date": "2019-08-23",
 "mb": "b9052bf2-524b-491b-a848-c2bc10ad104c",
-"sp": "",
+"sp": "0wb1msWeFJSepZZ23FmGT5",
 "title": "Eve",
 "year": 2019
 },
@@ -32030,13 +32363,14 @@
 "date": "2024-05-17",
 "mb": "0e7d4377-561a-45d0-9652-084884490490",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Please Don’t Cry",
 "year": 2024
 },
 {
 "date": "2026-08-16",
 "mb": "c6fddec2-fd07-485e-845a-551ec99cd023",
-"sp": "",
+"sp": "73NbJlEaRBWILRfCocwVL4",
 "title": "God Gotta Afro & Gold Hoops",
 "year": 2026
 }
@@ -33795,28 +34129,28 @@
 {
 "date": "2019-05-05",
 "mb": "5620cb68-c239-4fec-aad6-2cc0c220653d",
-"sp": "",
+"sp": "57EkTny9UjqpLhFzMO4Hdb",
 "title": "5",
 "year": 2019
 },
 {
 "date": "2019-09-27",
 "mb": "b8f26553-ac42-4242-8e1b-f716810fa995",
-"sp": "",
+"sp": "19uWOx2aMKl7cdesfEyFms",
 "title": "7",
 "year": 2019
 },
 {
 "date": "2020-06-19",
 "mb": "3024784e-af94-4ff7-9755-d5df24556e37",
-"sp": "",
+"sp": "0GPmuVuCdC5hCsiuy1wXle",
 "title": "UNTITLED (Black Is)",
 "year": 2020
 },
 {
 "date": "2020-09-18",
 "mb": "c24db83b-e929-4dbf-b270-6344a7ea4fea",
-"sp": "",
+"sp": "0K8jX7CLwxJaML5iXdxveF",
 "title": "UNTITLED (Rise)",
 "year": 2020
 },
@@ -33824,70 +34158,78 @@
 "date": "2021-06-25",
 "mb": "f510ee22-32b9-42ce-9252-d8b1f7525622",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "NINE",
 "year": 2021
 },
 {
 "date": "2022-04-13",
 "mb": "8185d872-3e73-4445-8af8-03afbda05f32",
-"sp": "",
+"sp": "7KR3GaBmiaydLWXrzHDKMt",
 "title": "AIR",
 "year": 2022
 },
 {
 "date": "2022-11-01",
 "mb": "28d20241-45f6-4a0a-b764-48aae1d7a72f",
-"sp": "",
+"sp": "48PSzJhY6BJuNuDmWUOtwp",
 "title": "Earth",
 "year": 2022
 },
 {
 "date": "2022-11-01",
 "mb": "480b5208-88af-472b-98a3-6f7577dcc7c3",
-"sp": "",
+"sp": "106QT3POAohZwyjbesTK5L",
 "title": "UNTITLED (God)",
 "year": 2022
 },
 {
 "date": "2022-11-01",
 "mb": "84c9b4f5-673c-40df-b257-3a5998c274b9",
-"sp": "",
+"sp": "0e5GuQaryu1bLZL9Gk3hS8",
 "title": "11",
 "year": 2022
 },
 {
 "date": "2022-11-01",
 "mb": "aa760156-f5ba-4cd6-aa24-d86075a80941",
-"sp": "",
+"sp": "7A6aNtppf2VKZE9xTnvm7z",
 "title": "Today & Tomorrow",
 "year": 2022
 },
 {
 "date": "2022-11-01",
 "mb": "ae2bd795-cd4c-4cd0-bd01-6828ab8ca438",
-"sp": "",
+"sp": "1ZcsfK3qi8KNyoxCi9fWVQ",
 "title": "AIIR",
 "year": 2022
 },
 {
 "date": "2024-07-06",
 "mb": "33698c6d-811f-469c-9046-e88181806a1f",
-"sp": "",
+"sp": "0m8G0dSYf4rc8SRftPjZXU",
 "title": "Acts of Faith",
 "year": 2024
 },
 {
 "date": "2025-04-19",
 "mb": "69c03e83-eafe-45d8-b8b1-7dbdcc3e10f8",
-"sp": "",
+"sp": "6MT7ungOXS7u5TcKQt4fve",
 "title": "10",
 "year": 2025
 },
 {
 "date": "2026-01-09",
 "mb": "da6e8c6e-edcb-4fe6-a81a-aeb5148961de",
-"sp": "",
+"sp": "5vhfMWKuCtnJJ3DW5FESGe",
 "title": "Chapter 1",
+"year": 2026
+},
+{
+"date": "2026-12-21",
+"mb": "8be0a0ef-8695-4592-b84c-a332147825f1",
+"sp": "4Mu94fRjdSBRAMvNTTsXRW",
+"title": "Untitled (Courage)",
 "year": 2026
 }
 ],
@@ -33896,7 +34238,7 @@
 "date": "2026-05-22",
 "live": true,
 "mb": "d0dc3b21-b1c4-4ab5-9e7c-a3043a6223f8",
-"sp": "",
+"sp": "7Kji4slzxxdwqdfiiGBLER",
 "title": "It’s 10pm… Do You Know Where Your Sisters Are? - Live From The O2, London",
 "vchk": "2026-12-01",
 "year": 2026
@@ -33906,14 +34248,14 @@
 {
 "date": "2018-11-09",
 "mb": "42fd124a-5783-41f2-ae33-f12adf343272",
-"sp": "",
+"sp": "65L8trFjc2J73KntdXhr5H",
 "title": "Blast Furnace",
 "year": 2018
 },
 {
 "date": "2019-05-15",
 "mb": "debe32e9-fff6-4cad-a15a-6fb8a64b51c8",
-"sp": "",
+"sp": "7BNBN1Y8fefinhW48ECZkH",
 "title": "As the Screw Turns",
 "vinyl": true,
 "year": 2019
@@ -33921,7 +34263,7 @@
 {
 "date": "2022-09-09",
 "mb": "2073218b-271f-4918-a5bf-d949a417504b",
-"sp": "",
+"sp": "0PVwMvWWWHH6lRefnLEFE3",
 "title": "Brooklyn to Brooklin",
 "year": 2022
 }
@@ -33930,7 +34272,7 @@
 {
 "date": "2015-02-20",
 "mb": "28990334-3a38-4d6a-b837-0bff2e796b41",
-"sp": "",
+"sp": "3dg5ndOBIvaCt79uTpaYzj",
 "title": "Return to Forever",
 "vinyl": true,
 "year": 2015
@@ -33940,6 +34282,7 @@
 "live": true,
 "mb": "355a5241-7103-4d2a-b899-1d87965fb1a3",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Forever and a Day",
 "vchk": "2026-12-01",
 "year": 2016
@@ -33949,6 +34292,7 @@
 "live": true,
 "mb": "48a50519-06c6-4e2e-9d19-4ef7f2bcd991",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in Munich 2012",
 "vchk": "2026-12-01",
 "year": 2016
@@ -33956,7 +34300,7 @@
 {
 "date": "2022-02-25",
 "mb": "493b9d60-af1e-4c9c-a0d5-e5c6efa440e8",
-"sp": "",
+"sp": "1Wx6vTc4adeBbEJgQCbZV3",
 "title": "Rock Believer",
 "vinyl": true,
 "year": 2022
@@ -33965,7 +34309,7 @@
 "date": "2025-12-05",
 "live": true,
 "mb": "5c3da7d6-6f26-4802-81bd-e4a121634c4c",
-"sp": "",
+"sp": "3Tty06Fr9eZvkUjTOASgIh",
 "title": "Coming Home Live",
 "vchk": "2026-12-01",
 "year": 2025
@@ -33975,14 +34319,14 @@
 {
 "date": "2015-11-02",
 "mb": "33eff789-41b3-4cdf-b39b-cf1fee579248",
-"sp": "",
+"sp": "4b1teRyaSUaoDSRWdyz8JH",
 "title": "7",
 "year": 2015
 },
 {
 "date": "2017-11-10",
 "mb": "1efdef9a-b88f-43bf-90af-f22fa23df26f",
-"sp": "",
+"sp": "2Fd1KIL5aUNTl40H3OkOQi",
 "title": "Standards",
 "vinyl": true,
 "year": 2017
@@ -33991,7 +34335,7 @@
 "date": "2026-02-06",
 "live": true,
 "mb": "248ac338-8745-4c10-9881-fc119d5f245a",
-"sp": "",
+"sp": "6g6pRdw4gR8TAoH3GRMZ0R",
 "title": "Purpose",
 "vchk": "2026-12-01",
 "year": 2026
@@ -34001,7 +34345,7 @@
 {
 "date": "2016-08-19",
 "mb": "b886056a-0255-41f8-ba55-608ac0f0dd4e",
-"sp": "",
+"sp": "3DBTZpEdBcvaYEhSL0IUkp",
 "title": "Low Light",
 "year": 2016
 }
@@ -34013,6 +34357,7 @@
 "live": true,
 "mb": "5304fc0d-8c69-4ada-99e8-154dd2f9f777",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Anarchy Live in Chile",
 "year": 2016
 },
@@ -34022,6 +34367,7 @@
 "live": true,
 "mb": "6a48f75b-ccd8-41ee-a79c-dc19c0f1b681",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Cromer Links December 24th 1977",
 "year": 2016
 },
@@ -34030,6 +34376,7 @@
 "date": "2017-08-25",
 "mb": "2fab39c6-c73f-46a9-9edc-77e27dadd83b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "More Product",
 "year": 2017
 },
@@ -34039,6 +34386,7 @@
 "live": true,
 "mb": "219fb05a-7a67-474f-88b5-09bdd3d45b9c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "What You Gonna Do About It (live)",
 "year": 2019
 },
@@ -34047,6 +34395,7 @@
 "date": "2021-09-24",
 "mb": "7da25166-f367-4331-ba97-af285a6fd819",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "76–77",
 "year": 2021
 },
@@ -34056,6 +34405,7 @@
 "live": true,
 "mb": "c5258b29-61e4-4be7-be16-1df7f37ed55a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in the U.S.A. 1978",
 "year": 2025
 }
@@ -34064,7 +34414,7 @@
 {
 "date": "2015-10-30",
 "mb": "0d2e08b3-4856-40b8-bb39-e2a51d6c3a52",
-"sp": "",
+"sp": "206CtiH7Yc0YfOtW2UtP7T",
 "title": "It’s a Holiday Soul Party",
 "vinyl": true,
 "year": 2015
@@ -34072,7 +34422,7 @@
 {
 "date": "2017-11-17",
 "mb": "0225abc7-6b49-48cb-ab52-12146a7b0f81",
-"sp": "",
+"sp": "6Y3Hr84DBJ7oV76c3BuInv",
 "title": "Soul of a Woman",
 "year": 2017
 },
@@ -34080,7 +34430,7 @@
 "archival": true,
 "date": "2021-10-01",
 "mb": "e8607b3a-44b5-44ab-9ebe-3a2f2da95a13",
-"sp": "",
+"sp": "4E6a7mJdnD29S6PVayKVkF",
 "title": "The Daptone Super Soul Revue Live at the Apollo",
 "year": 2021
 },
@@ -34088,7 +34438,7 @@
 "archival": true,
 "date": "2025-05-02",
 "mb": "df5aa3de-6ca9-4dc0-9de1-176aeb823c08",
-"sp": "",
+"sp": "6OJAtrcMje6USyUiwL0RXt",
 "title": "Naturally - The Instrumentals",
 "year": 2025
 }
@@ -34097,7 +34447,7 @@
 {
 "date": "2019-01-18",
 "mb": "62cc7255-7e38-4214-badc-ce418a805414",
-"sp": "",
+"sp": "4bfvR9TMwCm2tzXpboLH3t",
 "title": "Remind Me Tomorrow",
 "vinyl": true,
 "year": 2019
@@ -34106,6 +34456,7 @@
 "date": "2022-05-06",
 "mb": "61219950-ea7f-4d85-8c8c-fabafcdb7394",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "We’ve Been Going About This All Wrong",
 "vinyl": true,
 "year": 2022
@@ -34113,7 +34464,7 @@
 {
 "date": "2025-02-07",
 "mb": "cdd03b77-429e-4fa4-82e2-452c82257e31",
-"sp": "",
+"sp": "5aGKc7OL3d1aJodCG2747F",
 "title": "Sharon Van Etten & The Attachment Theory",
 "vinyl": true,
 "year": 2025
@@ -34124,6 +34475,7 @@
 "live": true,
 "mb": "09119385-0055-4ff3-b3a4-46b26bbdc468",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "2012-04-22: Bottletree Café, Birmingham, USA + More",
 "year": 2026
 }
@@ -34132,7 +34484,7 @@
 {
 "date": "2015-09-25",
 "mb": "36ba06e9-274e-488c-a574-9ca324c5ae8a",
-"sp": "",
+"sp": "48RUKWr9oRjtkNiV74IVqn",
 "title": "Uncovered",
 "year": 2015
 },
@@ -34140,6 +34492,7 @@
 "date": "2016-06-10",
 "mb": "31f93fca-ae2c-4ed2-ac44-9a6e4943eff2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Colvin & Earle",
 "vinyl": true,
 "year": 2016
@@ -34149,6 +34502,7 @@
 "live": true,
 "mb": "01f9313f-0e1c-4713-aee6-c7132836b5c6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Big Bang Concert Series Live: Shawn Colvin",
 "vchk": "2026-12-01",
 "year": 2017
@@ -34157,6 +34511,7 @@
 "date": "2018-02-23",
 "mb": "b57cf8bd-2cca-440c-9c96-3bd3654a0704",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Starlighter",
 "year": 2018
 },
@@ -34165,6 +34520,7 @@
 "date": "2019",
 "mb": "4876a798-463b-45d5-b21e-4849781d2e06",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Steady On 30th Anniversary Acoustic Edition",
 "year": 2019
 },
@@ -34173,6 +34529,7 @@
 "live": true,
 "mb": "bd4975d5-d0b6-471f-94c4-1914056413e1",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Pleasure Island '98",
 "vchk": "2026-12-01",
 "year": 2020
@@ -34182,6 +34539,7 @@
 "live": true,
 "mb": "0b4cd150-7796-4e6e-8c15-015ad7cb6984",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live From These Four Walls: My Favorite Movie Songs",
 "vchk": "2026-12-01",
 "year": 2020
@@ -34191,6 +34549,7 @@
 "live": true,
 "mb": "a38d78ef-75eb-427d-b13c-cb5b2724c855",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Lockdown: Live From Arlyn Studios",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34200,7 +34559,7 @@
 {
 "date": "2017-07-14",
 "mb": "b5acb4c6-8aa4-446a-b59e-2834e8abd429",
-"sp": "",
+"sp": "15QgbuUJ0Rf4kzap0L0z1M",
 "title": "Need to Feel Your Love",
 "vinyl": true,
 "year": 2017
@@ -34208,7 +34567,7 @@
 {
 "date": "2019-08-23",
 "mb": "cd189ca3-b1a0-4c10-b53f-dd5eb54eda29",
-"sp": "",
+"sp": "5uSvE8hoTZ8kGrDSVCo88e",
 "title": "A Distant Call",
 "year": 2019
 },
@@ -34217,6 +34576,7 @@
 "live": true,
 "mb": "7bfd2134-1c13-4c30-bfa1-46c279f09313",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Sheer Mag – Live!",
 "vchk": "2026-12-01",
 "year": 2019
@@ -34224,7 +34584,7 @@
 {
 "date": "2024-03-01",
 "mb": "45b7d628-cd84-4192-b696-7e261e64bda3",
-"sp": "",
+"sp": "4WBgd1YKJuLyZOLGnqTJ4L",
 "title": "Playing Favorites",
 "year": 2024
 }
@@ -34234,6 +34594,7 @@
 "date": "2015-05-04",
 "mb": "c86a7f73-e971-48ce-83e2-7291db2d28b2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "I Can't Imagine",
 "vinyl": true,
 "year": 2015
@@ -34241,14 +34602,14 @@
 {
 "date": "2017-08-18",
 "mb": "76e69a5c-2ffc-437d-974e-e93b3c1f52b9",
-"sp": "",
+"sp": "6KLlg2TYo3TlQjoJ5kACeQ",
 "title": "Not Dark Yet",
 "year": 2017
 },
 {
 "date": "2020",
 "mb": "b99e45bf-df3d-4a24-87aa-6b72a08b2fa5",
-"sp": "",
+"sp": "6L9MAc8jkcsZLYFxMRmVYK",
 "title": "Shelby Lynne",
 "vinyl": true,
 "year": 2020
@@ -34257,20 +34618,21 @@
 "date": "2020-12-02",
 "mb": "781bc0a4-0239-4608-b7e6-dc5dfdc4f5f8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Healing: A-Tone Recordings",
 "year": 2020
 },
 {
 "date": "2021-09-13",
 "mb": "9d74f8da-0013-41e4-bf06-343d06ae3c97",
-"sp": "",
+"sp": "5GcpeGlmzXvSZnU8zX4h6Q",
 "title": "The Servant",
 "year": 2021
 },
 {
 "date": "2024-08-16",
 "mb": "31668b5d-aadb-4d6e-83cd-9a2a0c79cade",
-"sp": "",
+"sp": "2qTcRr7zNYZbGU5cjVgtHD",
 "title": "Consequences of the Crown",
 "year": 2024
 }
@@ -34281,6 +34643,7 @@
 "live": true,
 "mb": "6b40610c-7b32-408d-826d-9743eea0bcfa",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Sting",
 "vchk": "2026-12-01",
 "year": 2015
@@ -34291,13 +34654,14 @@
 "live": true,
 "mb": "822a96c2-4b99-4322-a25b-8f2d2e606771",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "All I Wanna Do - Live (New Britain, CT 1994) [Remastered]",
 "year": 2016
 },
 {
 "date": "2017-04-21",
 "mb": "de67dfa0-454a-4285-ad8e-307b5bfbf560",
-"sp": "",
+"sp": "7shFCy9ndIUNpp52TubkTa",
 "title": "Be Myself",
 "year": 2017
 },
@@ -34306,6 +34670,7 @@
 "live": true,
 "mb": "30e0c23d-2949-4400-9490-9abca39ea94d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Capitol Theatre: 2017 Be Myself Tour",
 "vchk": "2026-12-01",
 "year": 2017
@@ -34315,6 +34680,7 @@
 "live": true,
 "mb": "929a5b5e-3d69-4351-9994-b9f34c254c12",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "B’ham Jam Party",
 "vchk": "2026-12-01",
 "year": 2018
@@ -34322,7 +34688,7 @@
 {
 "date": "2019-08-30",
 "mb": "d54940ba-08d6-412d-9e7e-5fe5a4897c9d",
-"sp": "",
+"sp": "4b65ZJhMr04pEScAjHYpg7",
 "title": "Threads",
 "year": 2019
 },
@@ -34331,6 +34697,7 @@
 "live": true,
 "mb": "9ea2a4aa-2c74-42a5-976e-35075d877ed1",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Idiot's Delight (Live New York '94)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34339,7 +34706,7 @@
 "date": "2021-08-13",
 "live": true,
 "mb": "336dae8b-c0e7-495a-957a-47341f8501cf",
-"sp": "",
+"sp": "6umHfVdm0kTvSVsasefD6U",
 "title": "Live From the Ryman and More",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34347,7 +34714,7 @@
 {
 "date": "2024-03-29",
 "mb": "c635a1c6-725c-47a9-bf01-f4f79322e61b",
-"sp": "",
+"sp": "6ru3QyM9DiMwuzSZvqCkba",
 "title": "Evolution",
 "year": 2024
 },
@@ -34357,13 +34724,14 @@
 "live": true,
 "mb": "fa468dd8-fbd8-4433-b08f-b7adb75d1138",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in Tokyo 1998",
 "year": 2025
 },
 {
 "date": "2026-10-09",
 "mb": "07ae9d2f-e79f-4aa1-83c4-ef7bc9a6e9a0",
-"sp": "",
+"sp": "2jR3pofg0GEeOnfWWXNeVd",
 "title": "Pick You Up",
 "year": 2026
 }
@@ -34372,7 +34740,7 @@
 {
 "date": "2020-11-06",
 "mb": "9622d119-6efa-462d-a791-6ea83fadfca6",
-"sp": "",
+"sp": "6pwYoX2L9qT1YsiR08oeya",
 "title": "I Owe It All to You",
 "year": 2020
 },
@@ -34380,7 +34748,7 @@
 "date": "2024-08-09",
 "live": true,
 "mb": "ec39d014-cc86-4862-8ccb-0ea2793eb97b",
-"sp": "",
+"sp": "6U0YdT2INccIh1zw0lkchF",
 "title": "Live at the Talk of the Town (Live)",
 "vchk": "2026-12-01",
 "year": 2024
@@ -34391,7 +34759,7 @@
 "archival": true,
 "date": "2024-05-17",
 "mb": "bfb7218b-a853-4fbd-8e05-37299fa31ded",
-"sp": "",
+"sp": "7oBAC7hVvGjIOWYyPpRYYI",
 "title": "Fly, Robin, Fly",
 "year": 2024
 }
@@ -34403,6 +34771,7 @@
 "live": true,
 "mb": "306a6570-827b-4a22-aee5-d59080926747",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in ’67",
 "year": 2015
 },
@@ -34412,6 +34781,7 @@
 "live": true,
 "mb": "717787d2-0d3a-4947-8f17-da81075b51b6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Buffalo Wings",
 "year": 2019
 },
@@ -34421,6 +34791,7 @@
 "live": true,
 "mb": "6c2a96c9-e3e8-4080-9b96-8ba63fe773e2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "America (Live)",
 "year": 2019
 },
@@ -34430,6 +34801,7 @@
 "live": true,
 "mb": "dc78dd7c-42a1-4b71-b414-aaf8be722d58",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Back in the Big Apple (live radio broadcast)",
 "year": 2020
 },
@@ -34439,6 +34811,7 @@
 "live": true,
 "mb": "009b7e84-9e09-4f55-9996-3d3e7e90dbbb",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Final Hurrah!",
 "year": 2021
 },
@@ -34448,6 +34821,7 @@
 "live": true,
 "mb": "89d65770-15cb-47e9-b647-590ae5ff0a7e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "I Am a Rock",
 "year": 2022
 },
@@ -34457,6 +34831,7 @@
 "live": true,
 "mb": "b136d756-f9da-4786-a7f7-31c57852dff7",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Manchester, England, May ’67",
 "year": 2024
 }
@@ -34466,7 +34841,7 @@
 "date": "2015-11-13",
 "live": true,
 "mb": "12a5f9f3-6535-4594-806c-2c14b40e5378",
-"sp": "",
+"sp": "1Vq2j650qjCRn5pKWkCVac",
 "title": "Big Music Tour 2015",
 "vchk": "2026-12-01",
 "year": 2015
@@ -34474,7 +34849,7 @@
 {
 "date": "2016-11-11",
 "mb": "b9784057-a3d7-4297-ad4c-a66572d4f4d1",
-"sp": "",
+"sp": "3LoRzDcYL71eryGzHt2df9",
 "title": "Acoustic",
 "vinyl": true,
 "year": 2016
@@ -34484,6 +34859,7 @@
 "live": true,
 "mb": "e76ece7c-6c7b-4964-9fdc-86322de4519f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Acoustic in Concert",
 "vchk": "2026-12-01",
 "year": 2017
@@ -34491,7 +34867,7 @@
 {
 "date": "2018-02-02",
 "mb": "dbdc25f8-2c30-49d4-b72d-364be94b4c6a",
-"sp": "",
+"sp": "1SV5pB0Sxjyz8PleTokE17",
 "title": "Walk Between Worlds",
 "vinyl": true,
 "year": 2018
@@ -34500,7 +34876,7 @@
 "date": "2019-10-04",
 "live": true,
 "mb": "30ac3e75-8779-4651-94de-eca02a7189ed",
-"sp": "",
+"sp": "40DIjUGXjCHyQh04zmUndO",
 "title": "Live in the City of Angels",
 "vchk": "2026-12-01",
 "year": 2019
@@ -34508,7 +34884,7 @@
 {
 "date": "2022-10-21",
 "mb": "673b5144-b777-4ad7-97da-70f1123fb440",
-"sp": "",
+"sp": "2HW50pzz8fOkfdauYGPNYb",
 "title": "Direction of the Heart",
 "year": 2022
 },
@@ -34517,6 +34893,7 @@
 "live": true,
 "mb": "57a2e12a-d9a8-4e6a-b142-2a4e1f4f207a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "At The Bowl",
 "vchk": "2026-12-01",
 "year": 2023
@@ -34526,6 +34903,7 @@
 "live": true,
 "mb": "1ccba0ee-d518-4660-a068-95ec3df69872",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "New Gold Dream: Live From Paisley Abbey",
 "vchk": "2026-12-01",
 "year": 2023
@@ -34534,7 +34912,7 @@
 "date": "2025-04-25",
 "live": true,
 "mb": "4e0ec4a8-493d-4fed-9b14-1ea4c923732d",
-"sp": "",
+"sp": "2Gws5A4zK9vDmWm5SXa2hN",
 "title": "Live in the City of Diamonds",
 "vchk": "2026-12-01",
 "year": 2025
@@ -34547,6 +34925,7 @@
 "live": true,
 "mb": "1ffc22e7-d33e-4198-951c-f2694d5f77f1",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at De Nieuwe Kade, The Netherlands July 7, 1981",
 "year": 2015
 },
@@ -34556,6 +34935,7 @@
 "live": true,
 "mb": "90b6c07a-c7b2-4364-b733-9baa420c03ad",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Au Zénith",
 "year": 2022
 },
@@ -34565,6 +34945,7 @@
 "live": true,
 "mb": "9c526a90-736b-4139-8975-dab01610f4c8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Jumping Jacks",
 "year": 2022
 },
@@ -34574,6 +34955,7 @@
 "live": true,
 "mb": "ae1add85-bb39-4edd-b495-077b87f3ea20",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1980-11-26, California Hall, San Francisco, CA (Remastered, Live On Broadcasting)",
 "year": 2025
 }
@@ -34583,13 +34965,14 @@
 "date": "2017-06-30",
 "mb": "d6a64174-8f3b-4731-9692-32a5892302cb",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Don’t You Worry, Honey",
 "year": 2017
 },
 {
 "date": "2021-04-23",
 "mb": "4473fe3d-8b1a-4fd1-a6b0-3e73b1de7675",
-"sp": "",
+"sp": "06sZlPu6bWrd0Ki8xKOe0w",
 "title": "The Rise & Fall of Loverboy",
 "year": 2021
 }
@@ -34600,7 +34983,7 @@
 "date": "2022-09-09",
 "live": true,
 "mb": "b93ce706-5387-4196-b9c1-e94ee411fd3e",
-"sp": "",
+"sp": "0KYemGXVN6cjDL8IgGy4KS",
 "title": "The Hucknall Miners' Welfare Club",
 "year": 2022
 },
@@ -34609,7 +34992,7 @@
 "date": "2022-09-09",
 "live": true,
 "mb": "bdf303f1-96ff-4143-a782-cfe0bcfcc443",
-"sp": "",
+"sp": "6uaKumCUY0YegQKRdHcbiw",
 "title": "Alive! at Reading",
 "vinyl": true,
 "year": 2022
@@ -34620,6 +35003,7 @@
 "live": true,
 "mb": "e84e079b-2628-4ad4-9fb9-baf55b198787",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The New Victoria",
 "year": 2022
 },
@@ -34628,7 +35012,7 @@
 "date": "2023-10-27",
 "live": true,
 "mb": "6d341608-3815-4cab-876a-8490d07deea4",
-"sp": "",
+"sp": "6g95JSXiYFemSOUkci4tIO",
 "title": "Live and Loud!",
 "year": 2023
 },
@@ -34637,7 +35021,7 @@
 "date": "2024-02-23",
 "live": true,
 "mb": "5b1d86e4-9984-441b-b942-a16439055595",
-"sp": "",
+"sp": "5j9Mab9fm90BOLYHi1GqNj",
 "title": "Live At The New Victoria",
 "year": 2024
 }
@@ -34648,7 +35032,7 @@
 "date": "2015-07-17",
 "live": true,
 "mb": "d60cad1b-2695-4ec3-9619-b12589fcd0f7",
-"sp": "",
+"sp": "53hdS0o6mAxAzAPeclha5i",
 "title": "Live at the Fillmore East October 4th & 5th, 1968",
 "vinyl": true,
 "year": 2015
@@ -34659,6 +35043,7 @@
 "live": true,
 "mb": "d23e3c20-aeed-4d46-af9b-472d44e85c96",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Uptown Saturday Night (Live 1970)",
 "year": 2019
 },
@@ -34668,6 +35053,7 @@
 "live": true,
 "mb": "f722414b-d7dc-4476-aeb9-8945382542bf",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1970-10-24: Campus Gym, University of Maine, Portland, ME",
 "year": 2025
 },
@@ -34677,6 +35063,7 @@
 "live": true,
 "mb": "8c22594c-d8df-459e-8837-34a1d6490f81",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The First Family (Live At Winchester Cathedral 1967)",
 "year": 2025
 }
@@ -34687,6 +35074,7 @@
 "live": true,
 "mb": "f0133b65-b879-4783-ae92-d537f5ee939d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Inside the Dream Machine",
 "vchk": "2026-12-01",
 "year": 2015
@@ -34697,6 +35085,7 @@
 "live": true,
 "mb": "79eac0be-ad43-4c8c-bdb7-75b6e853675e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1993‐07‐26: Tower Records, Chicago, IL, USA (remastered)",
 "year": 2015
 },
@@ -34705,6 +35094,7 @@
 "live": true,
 "mb": "51d62827-e23c-450e-9fb6-5134f7577b6c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Rock the Riviera",
 "vchk": "2026-12-01",
 "year": 2015
@@ -34714,6 +35104,7 @@
 "live": true,
 "mb": "7ce00351-e4e3-4e43-9300-83a1f08834e6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Cherub Rock Live",
 "vchk": "2026-12-01",
 "year": 2015
@@ -34723,6 +35114,7 @@
 "live": true,
 "mb": "9c8e0375-2110-42bc-9717-bbc0379eb597",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at WZRD‐FM Studios 16 Mar 89",
 "vchk": "2026-12-01",
 "year": 2015
@@ -34733,13 +35125,14 @@
 "live": true,
 "mb": "b6d1b4ea-606c-4910-b61d-791818a6ff3c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1993‐10‐26: Del Mar Fairgrounds, Del Mar, CA, USA",
 "year": 2018
 },
 {
 "date": "2018-11-16",
 "mb": "503b2e20-dd4f-4ed2-905f-e774493c1e4f",
-"sp": "",
+"sp": "79hrsAJ5KarGlVHWOmbe9r",
 "title": "SHINY AND OH SO BRIGHT, VOL. 1 / LP: NO PAST. NO FUTURE. NO SUN.",
 "vinyl": true,
 "year": 2018
@@ -34749,6 +35142,7 @@
 "live": true,
 "mb": "7a81d7e3-4a59-4eb5-89c9-c906061b595e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Smashing Pumpkins Live",
 "vchk": "2026-12-01",
 "year": 2019
@@ -34758,6 +35152,7 @@
 "live": true,
 "mb": "ed4f7a4a-448e-413d-a357-7ea7734c71de",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Bullet With Butterfly Wings (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -34767,6 +35162,7 @@
 "live": true,
 "mb": "e1002b34-b439-499a-a3e9-63f26073a46e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Geek (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -34777,6 +35173,7 @@
 "live": true,
 "mb": "25a045da-a67c-4e2d-96a7-0e02f9d5f281",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "FM Broadcasts",
 "year": 2020
 },
@@ -34786,6 +35183,7 @@
 "live": true,
 "mb": "e70ec324-aab3-4e12-8831-41fcbe0127b8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "FM Broadcasts",
 "year": 2020
 },
@@ -34795,6 +35193,7 @@
 "live": true,
 "mb": "d4d572ef-3dd8-4cb0-bee6-93ba2b522aec",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "FM Broadcasts",
 "year": 2020
 },
@@ -34804,6 +35203,7 @@
 "live": true,
 "mb": "1587a508-6e61-4a8c-95cd-8a0cc16a12ca",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Zero Vol. 2 (live)",
 "year": 2020
 },
@@ -34813,6 +35213,7 @@
 "live": true,
 "mb": "70d53f1f-fdf5-4b82-9c22-068601352ba2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Zero Vol. 1 (live)",
 "year": 2020
 },
@@ -34821,6 +35222,7 @@
 "live": true,
 "mb": "17aa888f-ba06-46eb-8af7-7c032e4f003b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Cinnamon Girl (live)",
 "vchk": "2026-12-01",
 "year": 2020
@@ -34830,6 +35232,7 @@
 "live": true,
 "mb": "b9e32b6c-fd03-4cd0-9a7d-36b9057e3685",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "There It Goes (live)",
 "vchk": "2026-12-01",
 "year": 2020
@@ -34837,7 +35240,7 @@
 {
 "date": "2020-11-27",
 "mb": "58f7d043-4599-47ef-9392-fa61770625e1",
-"sp": "",
+"sp": "1hv6BR1NZCPSkiZUS2pruA",
 "title": "CYR",
 "vinyl": true,
 "year": 2020
@@ -34847,6 +35250,7 @@
 "live": true,
 "mb": "f2c0a0e2-2601-486c-b15b-eed107604ec3",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Acoustic live on DC101",
 "vchk": "2026-12-01",
 "year": 2020
@@ -34855,6 +35259,7 @@
 "date": "2020-12-18",
 "mb": "67bc65ca-8551-485b-bb32-2ea0921c36aa",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Thru the Eyes of Ruby (live)",
 "year": 2020
 },
@@ -34864,6 +35269,7 @@
 "live": true,
 "mb": "1009d510-3c1b-4d16-a0d0-d011609cc683",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in Chile 1998",
 "year": 2021
 },
@@ -34873,6 +35279,7 @@
 "live": true,
 "mb": "3adc87bc-0589-3d98-b241-1abc056981e6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1989‐03‐16: WZRD Radio Show, Chicago, IL, USA",
 "year": 2021
 },
@@ -34881,6 +35288,7 @@
 "live": true,
 "mb": "8a6ec443-847b-4127-8f04-d616f0018589",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Rocket (live)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34890,6 +35298,7 @@
 "live": true,
 "mb": "8a0abb3f-460e-4006-8106-ba79861a68d8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Buried Alive (live)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34899,6 +35308,7 @@
 "live": true,
 "mb": "b3b0be76-7e54-4c77-89c3-a903b0e86872",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Cherub Rock (live)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34909,6 +35319,7 @@
 "live": true,
 "mb": "2327dc1c-7fa6-45ec-9fab-7581a51ebd84",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live Radio Broadcast",
 "year": 2021
 },
@@ -34917,6 +35328,7 @@
 "live": true,
 "mb": "01363edc-abf3-43d5-b3fd-7fd4e5c42276",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Disarm (live)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34926,6 +35338,7 @@
 "live": true,
 "mb": "095c573b-abc3-4a75-8f4f-2c162e8ae767",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Geek U.S.A.: Smashing Pumpkins Recordings",
 "vchk": "2026-12-01",
 "year": 2021
@@ -34936,6 +35349,7 @@
 "live": true,
 "mb": "20c7064b-16c1-4fdc-b002-2f2b298a6a9a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Viper Room 1.15.98",
 "vinyl": true,
 "year": 2021
@@ -34946,6 +35360,7 @@
 "live": true,
 "mb": "b7be2f8b-d688-440c-879d-77b5bc2eae25",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Kawasaki 2.24.92",
 "vinyl": true,
 "year": 2022
@@ -34954,6 +35369,7 @@
 "date": "2022-11-15",
 "mb": "5a81e54a-2a4b-4cc7-b7b8-6f88fa4b4e21",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "ATUM: A Rock Opera in Three Acts",
 "vinyl": true,
 "year": 2022
@@ -34961,7 +35377,7 @@
 {
 "date": "2023",
 "mb": "5e42e29d-baf8-4045-8612-373ca2e687ce",
-"sp": "",
+"sp": "17llPIMPUtlH5azIRiPDhd",
 "title": "Zodeon at Crystal Hall",
 "vinyl": true,
 "year": 2023
@@ -34972,6 +35388,7 @@
 "live": true,
 "mb": "57b2a4f9-2533-4edb-b73a-4ce4375d2d92",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1994‐04‐12: Memorial Gymnasium, Nashville, TN, USA",
 "year": 2023
 },
@@ -34980,6 +35397,7 @@
 "live": true,
 "mb": "e03f21f4-91bc-43d3-80a1-9362fd53c876",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "London by Day",
 "vinyl": true,
 "year": 2023
@@ -34989,6 +35407,7 @@
 "live": true,
 "mb": "4ea05cfc-9329-45b8-8ea1-fdca06eeca0d",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Mayonaise Dream",
 "vchk": "2026-12-01",
 "year": 2024
@@ -34999,6 +35418,7 @@
 "live": true,
 "mb": "6d414695-8601-4734-bb17-b5f4566afe13",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "SP on the Radio 1988–89 / Starchildren Live 8.18.90",
 "vinyl": true,
 "year": 2024
@@ -35006,7 +35426,7 @@
 {
 "date": "2024-08-02",
 "mb": "6dbb6eb0-63ba-4e25-9857-352f2b806983",
-"sp": "",
+"sp": "2BoDjxlw4rrLUOaoVtarU1",
 "title": "Aghori Mhori Mei",
 "vinyl": true,
 "year": 2024
@@ -35017,6 +35437,7 @@
 "live": true,
 "mb": "670d1f76-aa84-4806-9aea-ad1e73d83d03",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in Europe 1992",
 "vinyl": true,
 "year": 2025
@@ -35028,6 +35449,7 @@
 "live": true,
 "mb": "25a1b6a9-41cd-4c75-bc9b-fb96152349b4",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "40 Years of Smegma",
 "vchk": "2026-12-01",
 "year": 2015
@@ -35036,6 +35458,7 @@
 "date": "2015",
 "mb": "8c83193c-668b-4918-95a4-fdaaf25f295e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1978 …Dives Headfirst Into Punk Rock",
 "year": 2015
 },
@@ -35043,6 +35466,7 @@
 "date": "2015-10-01",
 "mb": "508b76ff-f44c-4d68-aef9-d7550a8fd569",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Sonic Transgressions",
 "vinyl": true,
 "year": 2015
@@ -35051,6 +35475,7 @@
 "date": "2016",
 "mb": "2e54ca64-a818-44b3-9631-701b01b79f98",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Ya Gotta Get Really Crazy",
 "year": 2016
 },
@@ -35058,6 +35483,7 @@
 "date": "2017",
 "mb": "8fdb3ef1-ecdf-4d7c-b89d-a830fc9b6505",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Look'n for Ya",
 "vinyl": true,
 "year": 2017
@@ -35066,6 +35492,7 @@
 "date": "2017-03-06",
 "mb": "ca464e80-c818-4478-a1fa-a4c3ba565dac",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Endless Coast (2007)",
 "year": 2017
 },
@@ -35073,6 +35500,7 @@
 "date": "2017-05-06",
 "mb": "8e90ac4c-a65c-4f4f-ac60-69617a06c6ce",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Smegma Vs. Black Leather Jesus",
 "vinyl": true,
 "year": 2017
@@ -35081,6 +35509,7 @@
 "date": "2018-10-07",
 "mb": "a25c4653-e873-4636-9795-c601ad0ca305",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Belgium --- Portland",
 "year": 2018
 },
@@ -35088,6 +35517,7 @@
 "date": "2019-06-25",
 "mb": "20b950cd-7973-4229-b2ab-a818ee97d742",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Ballast",
 "year": 2019
 },
@@ -35095,6 +35525,7 @@
 "date": "2023-01-23",
 "mb": "8765ee59-d02f-4c0d-b646-50e01bbc3217",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Smegma, Wolf Eyes, Leif Elggren and Saturn and the Sun",
 "year": 2023
 },
@@ -35102,6 +35533,7 @@
 "date": "2023-06-02",
 "mb": "77861324-e43a-41c9-b7a3-e9a30e520a17",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "XCIII",
 "year": 2023
 },
@@ -35109,6 +35541,7 @@
 "date": "2024-06-28",
 "mb": "6aa87a56-f2b7-40c3-893f-de11deb7cf54",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Transmissions des fluides",
 "year": 2024
 },
@@ -35116,6 +35549,7 @@
 "date": "2025-11-13",
 "mb": "94baf16c-e582-4b38-8277-1725c08193f9",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Folklore & Concepts",
 "year": 2025
 },
@@ -35123,6 +35557,7 @@
 "date": "2026-01-18",
 "mb": "ee67b6fb-135b-49fc-86c8-d28df662a0c3",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Ever and Anon",
 "year": 2026
 },
@@ -35130,6 +35565,7 @@
 "date": "2026-06-22",
 "mb": "808b03ba-e1e1-4a5c-bfa1-30285aceaa5b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Electric Garden",
 "year": 2026
 }
@@ -35138,7 +35574,7 @@
 {
 "date": "2015-05-08",
 "mb": "1eb73eba-e5a9-4142-8a87-3feca60f34d6",
-"sp": "",
+"sp": "3UesepjW7Scwi8DV62Qqyn",
 "title": "BUSH",
 "year": 2015
 },
@@ -35146,27 +35582,28 @@
 "date": "2015-10",
 "mb": "104432e8-78f3-4160-81dc-12ec93ac8271",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Cuzznz",
 "year": 2015
 },
 {
 "date": "2016-07-01",
 "mb": "98c1e67d-d54f-47b4-b85e-c0dd9c6dd3f3",
-"sp": "",
+"sp": "5DFeUS36g69karxgb2pCvq",
 "title": "Coolaid",
 "year": 2016
 },
 {
 "date": "2017-05-19",
 "mb": "657fbcc6-63c1-4cbb-83fc-7bd2cd80a282",
-"sp": "",
+"sp": "4HGpekiabmZyat5xw23uZB",
 "title": "Neva Left",
 "year": 2017
 },
 {
 "date": "2018-03-16",
 "mb": "18ad0c5a-d180-4aed-9981-0232eda37e6f",
-"sp": "",
+"sp": "4zeITicw3oKpOV5EMQIUQH",
 "title": "Snoop Dogg Presents Bible of Love",
 "year": 2018
 },
@@ -35175,34 +35612,35 @@
 "date": "2019",
 "mb": "b53d15d6-09ac-4077-8f9a-942cd54101d1",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Shiznit: Rare Tracks & Radio Sessions 1993-1995",
 "year": 2019
 },
 {
 "date": "2019-08-15",
 "mb": "45456d45-6f46-4c09-9474-64d538be26ff",
-"sp": "",
+"sp": "0a8d4BfLP3XEiuZZTWxxEQ",
 "title": "I Wanna Thank Me",
 "year": 2019
 },
 {
 "date": "2021-04-20",
 "mb": "78af0891-34e9-4a44-bac2-08a25e0d2175",
-"sp": "",
+"sp": "6D1tydNOSP2pWcHlMexO49",
 "title": "From tha Streets 2 tha Suites",
 "year": 2021
 },
 {
 "date": "2022-02-11",
 "mb": "c36a48ce-b401-4b43-8689-0d16fa3c72e8",
-"sp": "",
+"sp": "4KzJG9VVC0zxlZrRqJTCvE",
 "title": "BODR",
 "year": 2022
 },
 {
 "date": "2024-12-13",
 "mb": "0f29804c-68a6-4670-b695-432931a4a4c5",
-"sp": "",
+"sp": "65naY9lNYSZh6h1mOeqsGN",
 "title": "Missionary",
 "vinyl": true,
 "year": 2024
@@ -35210,14 +35648,14 @@
 {
 "date": "2025-05-15",
 "mb": "7ea75ffc-cb2e-41e4-b72a-7f575b392e43",
-"sp": "",
+"sp": "0vXfUPD9qzE56c84RbUday",
 "title": "Iz It a Crime?",
 "year": 2025
 },
 {
 "date": "2026-04-10",
 "mb": "c7d64592-1342-4e65-bd01-4319807a38b5",
-"sp": "",
+"sp": "3uf6vlAG4bsGIA3H8yz15H",
 "title": "10 Til’ Midnight",
 "year": 2026
 }
@@ -35226,7 +35664,7 @@
 {
 "date": "2018-05-25",
 "mb": "a789b87c-5727-4380-9868-ee8595d360c0",
-"sp": "",
+"sp": "7CGzC8FDgpAMyp36T7yyEa",
 "title": "Wildness",
 "vinyl": true,
 "year": 2018
@@ -35234,7 +35672,7 @@
 {
 "date": "2024-09-06",
 "mb": "44a4f9dd-1cfb-4d57-903b-b3ea56158b67",
-"sp": "",
+"sp": "7cbi6YeBaCjEdyzMdtwG45",
 "title": "The Forest Is the Path",
 "year": 2024
 }
@@ -35243,28 +35681,28 @@
 {
 "date": "2018-04-13",
 "mb": "ddbc6bc5-87b8-442a-afaa-3a7a0775d09e",
-"sp": "",
+"sp": "4AjFGwCZjpAD8qQUbDXK4B",
 "title": "Treehouse",
 "year": 2018
 },
 {
 "date": "2022-04-29",
 "mb": "b1ddbd6b-a56d-4f99-ac0d-daf93ee04d2d",
-"sp": "",
+"sp": "1trgXKKFljz2x7KVfA5iZc",
 "title": "WET TENNIS",
 "year": 2022
 },
 {
 "date": "2024-08-23",
 "mb": "f4d5f775-da2e-41f6-866c-557882ae0744",
-"sp": "",
+"sp": "4diOe5MxsDKBVZbqKaoaex",
 "title": "BREAD",
 "year": 2024
 },
 {
 "date": "2025-05-16",
 "mb": "d93785ae-f7cd-4067-be9b-89ac305ab9f5",
-"sp": "",
+"sp": "4jjLX1iv8QjA5l3i6l4mKD",
 "title": "butter",
 "year": 2025
 }
@@ -35273,7 +35711,7 @@
 {
 "date": "2019-11-08",
 "mb": "ff1287d8-154b-4140-8885-4e0732e268a9",
-"sp": "",
+"sp": "5DNRLMYCFWYiXrp9RPdCM9",
 "title": "First Prize Bravery",
 "year": 2019
 },
@@ -35281,6 +35719,7 @@
 "date": "2022",
 "mb": "5e9b8e6f-d411-48de-a998-64efe9ceb3b1",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Hot Fuss",
 "vinyl": true,
 "year": 2022
@@ -35288,14 +35727,14 @@
 {
 "date": "2022-09-23",
 "mb": "2d487db9-c9ed-491a-a426-9178a7c52de4",
-"sp": "",
+"sp": "4Q86qieApCBrN9e2vnlzmG",
 "title": "Smiling Like an Idiot",
 "year": 2022
 },
 {
 "date": "2026-09-11",
 "mb": "941277bd-b708-4963-b2cd-24dcc5fa67a4",
-"sp": "",
+"sp": "0PauJqvrSVUHfzNAYp3lZZ",
 "title": "Draw the Outline",
 "year": 2026
 }
@@ -35307,6 +35746,7 @@
 "live": true,
 "mb": "2b9a38c9-42f1-4078-abb4-6d55c5c5152f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Left Coast Angst: Live Radio Broadcast Recordings 1982-1983",
 "vinyl": true,
 "year": 2015
@@ -35314,7 +35754,7 @@
 {
 "date": "2017-09-08",
 "mb": "b7115afd-babc-423b-812f-c2b584be3eeb",
-"sp": "",
+"sp": "0MngnORF2qS94ULHHO3ezD",
 "title": "Hippopotamus",
 "year": 2017
 },
@@ -35324,13 +35764,14 @@
 "live": true,
 "mb": "b9cee24f-4ff7-4754-a32d-e963da22d6dd",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Radio Killed The Video Star (Live 1974)",
 "year": 2019
 },
 {
 "date": "2020-05-15",
 "mb": "3504831c-ae6d-49b9-b11f-edac773820f6",
-"sp": "",
+"sp": "4fU4XhSsBtgsCdXi3JoLyM",
 "title": "A Steady Drip, Drip, Drip",
 "vinyl": true,
 "year": 2020
@@ -35338,7 +35779,7 @@
 {
 "date": "2023-05-06",
 "mb": "888c2db2-1f11-4a89-99f8-2169dfe2b725",
-"sp": "",
+"sp": "48efvnoBpkDKgy9yhMZ4iz",
 "title": "The Girl Is Crying in Her Latte",
 "vinyl": true,
 "year": 2023
@@ -35346,7 +35787,7 @@
 {
 "date": "2025-05-23",
 "mb": "03ad7eeb-c2db-4c68-80fe-7a7dceb8ea85",
-"sp": "",
+"sp": "6hkWptAhMkqAL74bdrD0IC",
 "title": "MAD!",
 "vinyl": true,
 "year": 2025
@@ -35356,6 +35797,7 @@
 "live": true,
 "mb": "f77506c6-6d3f-429b-8834-d95c5afa3348",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live on the Moon",
 "vchk": "2026-12-01",
 "year": 2026
@@ -35366,7 +35808,7 @@
 "date": "2015-05-18",
 "live": true,
 "mb": "ab62009f-58a7-441c-9726-446d369c466e",
-"sp": "",
+"sp": "45EXhHnZO2bSUXYpe7tM8O",
 "title": "Songs From the Road",
 "vchk": "2026-12-01",
 "year": 2015
@@ -35377,6 +35819,7 @@
 "live": true,
 "mb": "c860c784-cee9-4410-9d57-2ee932c1134a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Kings of New York (live 1993)",
 "year": 2019
 },
@@ -35385,6 +35828,7 @@
 "live": true,
 "mb": "5d74aaeb-ffb6-417c-a7f4-b2971e357f15",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Downtown",
 "vchk": "2026-12-01",
 "year": 2024
@@ -35392,7 +35836,7 @@
 {
 "date": "2025-04-11",
 "mb": "75ec3fe4-aad2-4af5-9527-c545ad925166",
-"sp": "",
+"sp": "3qGaGn8C8DcnmW6LrTx18k",
 "title": "Face Full of Cake",
 "year": 2025
 }
@@ -35404,6 +35848,7 @@
 "live": true,
 "mb": "34ccc3c5-aa3f-4321-b873-9302effa0398",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at Rockpalast 1978 (live, Essen, 1978)",
 "year": 2019
 },
@@ -35412,7 +35857,7 @@
 "date": "2019-11-29",
 "live": true,
 "mb": "ca2f32a6-d5ff-4aaa-a392-5761e47592a0",
-"sp": "",
+"sp": "3S6I1YUFuqFYP10uvlBNqL",
 "title": "Two Sides of a Rainbow: Live at the Rainbow 1978",
 "year": 2019
 },
@@ -35422,6 +35867,7 @@
 "live": true,
 "mb": "4b8d641c-d369-4f6f-8edb-9c0c646e5709",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "In the City of Brotherly Love (live 1979)",
 "year": 2020
 }
@@ -35430,7 +35876,7 @@
 {
 "date": "2016-09-09",
 "mb": "7288f624-c734-4354-b571-eb54b1ab0e32",
-"sp": "",
+"sp": "2fRc3TJSXKXGFdnmcm17p2",
 "title": "Sea of Noise",
 "vinyl": true,
 "year": 2016
@@ -35441,13 +35887,14 @@
 "live": true,
 "mb": "e7efb7fa-6ba3-40a3-bd8c-e77e9d89421b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "2018-04-20: Wanee Festival, Live Oak, FL",
 "year": 2018
 },
 {
 "date": "2018-09-07",
 "mb": "849307b6-0a73-41e0-99fe-53241efc01bc",
-"sp": "",
+"sp": "4EN9bVE0g7gUvQlNdPrUhL",
 "title": "Young Sick Camellia",
 "year": 2018
 },
@@ -35456,6 +35903,7 @@
 "live": true,
 "mb": "2efda41c-50af-4b0d-a14a-93c11bc39b26",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live from Witchita",
 "vchk": "2026-12-01",
 "year": 2020
@@ -35465,6 +35913,7 @@
 "live": true,
 "mb": "bcb4d5a7-1313-4635-8a2e-2440157f2708",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Half The City Live",
 "vchk": "2026-12-01",
 "year": 2021
@@ -35472,21 +35921,21 @@
 {
 "date": "2022-01-28",
 "mb": "e0662312-8845-4986-833b-aaa41e715b80",
-"sp": "",
+"sp": "07dZWmAaFk2XJfdKeUwadb",
 "title": "The Alien Coast",
 "year": 2022
 },
 {
 "date": "2023-04-20",
 "mb": "60389e78-1cf6-4c5f-9bc1-2af657a3bb6c",
-"sp": "",
+"sp": "15f4swdHoM3mfnML21afJs",
 "title": "Angels in Science Fiction",
 "year": 2023
 },
 {
 "date": "2025-10-10",
 "mb": "e3fd9823-7df7-453a-8b55-72eb0eaec8c8",
-"sp": "",
+"sp": "6EkqdSW6mNa7c7aCKbWJ38",
 "title": "St. Paul & The Broken Bones",
 "vinyl": true,
 "year": 2025
@@ -35496,7 +35945,7 @@
 {
 "date": "2017-10-13",
 "mb": "53dd291e-372f-4f76-844b-1b5b42df6832",
-"sp": "",
+"sp": "4RoOGpdrgfiIUyv0kLaC4e",
 "title": "MASSEDUCTION",
 "vinyl": true,
 "year": 2017
@@ -35505,6 +35954,7 @@
 "date": "2021-05-13",
 "mb": "57d00bbd-bbec-440d-9e93-7ae6798dd630",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Daddy’s Home",
 "vinyl": true,
 "year": 2021
@@ -35514,6 +35964,7 @@
 "live": true,
 "mb": "abf06446-5284-468a-8582-0d95858d01a8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live @ Life Is Beautiful, USA, 19‒09‒2021",
 "vchk": "2026-12-01",
 "year": 2021
@@ -35524,6 +35975,7 @@
 "live": true,
 "mb": "a4e182c7-1d08-4ce5-8510-ef899fe571e8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "2021-08-02: Los Angeles Theatre, Los Angeles, CA]",
 "year": 2021
 },
@@ -35533,13 +35985,14 @@
 "live": true,
 "mb": "93f6188f-71cc-478c-bfc1-bdc6013e4790",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "2009-02-27: Noise Pop Music and Arts Festival, San Francisco, CA",
 "year": 2022
 },
 {
 "date": "2024-04-26",
 "mb": "9eae5bc4-4c1c-4a6c-9aeb-145eb02f2a03",
-"sp": "",
+"sp": "3nRlJXz5W39luXRto5hc4f",
 "title": "All Born Screaming",
 "vinyl": true,
 "year": 2024
@@ -35547,7 +36000,7 @@
 {
 "date": "2024-11-15",
 "mb": "ae296c90-75b1-4371-9cf5-f3087b7bfc67",
-"sp": "",
+"sp": "1RXC4kHEPA006xjHMtlI7O",
 "title": "Todos Nacen Gritando",
 "year": 2024
 },
@@ -35555,7 +36008,7 @@
 "date": "2026-03-20",
 "live": true,
 "mb": "71d18db0-6a9d-437c-b860-b8d7deef749a",
-"sp": "",
+"sp": "2xdIxgu25l6fXk1OTjSobC",
 "title": "LIVE IN LONDON! (BBC Proms at the Royal Albert Hall)",
 "vchk": "2026-12-01",
 "year": 2026
@@ -35566,7 +36019,7 @@
 "archival": true,
 "date": "2016",
 "mb": "7cfbfc64-e0a6-4b9e-85f3-0a1acdf9da76",
-"sp": "",
+"sp": "6IhYCfMseTEKIsiJzzRB9Z",
 "title": "Moments In Time",
 "year": 2016
 },
@@ -35575,7 +36028,7 @@
 "date": "2016-02-19",
 "live": true,
 "mb": "7240b056-31c9-428a-86d3-98dad55ccf73",
-"sp": "",
+"sp": "6N2glPSb8ojSxzvGM0h8t8",
 "title": "Getz/Gilberto '76",
 "year": 2016
 },
@@ -35584,7 +36037,7 @@
 "date": "2016-02-19",
 "live": true,
 "mb": "db4be329-3219-484f-94a4-68d7a094da89",
-"sp": "",
+"sp": "6IhYCfMseTEKIsiJzzRB9Z",
 "title": "Moments in Time",
 "year": 2016
 },
@@ -35592,7 +36045,7 @@
 "archival": true,
 "date": "2016-04-29",
 "mb": "15274dc5-da74-48ab-8b47-966c3e3a998c",
-"sp": "",
+"sp": "4I26wT2bckDbv8Xl5iVInQ",
 "title": "The Girl from Ipanema",
 "year": 2016
 },
@@ -35601,6 +36054,7 @@
 "date": "2019",
 "mb": "7da05a4d-aad9-494f-a88d-d061915671f6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "For Musicians Only - The Complete Sessions: Live & Studio",
 "year": 2019
 },
@@ -35608,7 +36062,7 @@
 "archival": true,
 "date": "2020-01-24",
 "mb": "04de4413-e3ee-4fe1-8753-1625cf04edb4",
-"sp": "",
+"sp": "4Q0U8YpUSIcQ8cl08SbYkf",
 "title": "Stan Getz and Gerry Mulligan / Stan Getz and the Oscar Peterson Trio",
 "year": 2020
 },
@@ -35616,7 +36070,7 @@
 "archival": true,
 "date": "2024-04-22",
 "mb": "462421a1-5c8b-4d05-a70b-72e525797335",
-"sp": "",
+"sp": "1FOVDwGJUrM1hhivfNMoX8",
 "title": "The Oscar Pettiford Memorial Concert",
 "year": 2024
 },
@@ -35625,6 +36079,7 @@
 "date": "2025-02-10",
 "mb": "9255caef-7cf7-4df4-a7e9-b29fd0e98888",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "City Nights",
 "year": 2025
 }
@@ -35633,14 +36088,14 @@
 {
 "date": "2015-10-30",
 "mb": "24d1898c-73d4-4afb-9818-72457121e57d",
-"sp": "",
+"sp": "2PuPvrNyKJlWMdnUFZDVjT",
 "title": "So Familiar",
 "year": 2015
 },
 {
 "date": "2017-09-22",
 "mb": "1c3bc81e-d59a-4208-834e-9376af9433ab",
-"sp": "",
+"sp": "18a2XSMBz1cgZyqVnsG684",
 "title": "“The Long‐Awaited Album”",
 "year": 2017
 },
@@ -35648,6 +36103,7 @@
 "date": "2025-10-17",
 "mb": "83c2698b-b025-418b-80f0-a4775548e58f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Safe, Sensible and Sane",
 "year": 2025
 }
@@ -35659,6 +36115,7 @@
 "live": true,
 "mb": "e0758577-34d2-454c-b49d-412fd7be004b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Giants Stadium, East Rutherford, Nj. June 25th, 1978 (Remastered, Live On Broadcasting)",
 "year": 2015
 },
@@ -35666,7 +36123,7 @@
 "date": "2015-09-04",
 "live": true,
 "mb": "9f02daee-4c80-4c50-8297-b43f3b39686f",
-"sp": "",
+"sp": "7MFByirSsPb24NrUdfcqI9",
 "title": "The Joker Live in Concert",
 "vchk": "2026-12-01",
 "year": 2015
@@ -35676,6 +36133,7 @@
 "live": true,
 "mb": "f11bae92-e7dd-4c60-beef-03fd3aed5203",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in New York",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35685,6 +36143,7 @@
 "live": true,
 "mb": "665aaa7e-25ad-4e93-b896-4b5a91536306",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Living in the USA (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35694,6 +36153,7 @@
 "live": true,
 "mb": "f76b09d2-9940-43b0-8cb4-d390cfdfedbc",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Steve Miller Band (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35704,6 +36164,7 @@
 "live": true,
 "mb": "2dc8b81a-ea5e-49e9-9a34-6eca719a5153",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Bright Lights, Big City (live 1976)",
 "year": 2020
 },
@@ -35712,7 +36173,7 @@
 "date": "2021-05-14",
 "live": true,
 "mb": "9452bed1-0fff-435d-8e61-a50b4f22a2ba",
-"sp": "",
+"sp": "1GYpibjfj4EFsTsTI1DDjh",
 "title": "Live! Breaking Ground August 3, 1977",
 "year": 2021
 },
@@ -35721,6 +36182,7 @@
 "live": true,
 "mb": "d155a3bb-3e6e-49c4-b8c0-00eb0dc7fad5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Hempstead, New York, March ’72",
 "vchk": "2026-12-01",
 "year": 2024
@@ -35731,6 +36193,7 @@
 "live": true,
 "mb": "96312c42-9fe7-42a9-9a23-865dbdceaae1",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "1968-12-29: Fillmore West, San Francisco, CA",
 "year": 2026
 }
@@ -35740,7 +36203,7 @@
 "date": "2017-09-01",
 "live": true,
 "mb": "67b2e099-167f-4bb0-8a0d-31650f85c492",
-"sp": "",
+"sp": "2Py6LEurQ3BEE5pR95o0Me",
 "title": "Winwood: Greatest Hits Live",
 "vinyl": true,
 "year": 2017
@@ -35751,6 +36214,7 @@
 "live": true,
 "mb": "3db2ca81-d945-4a51-a9c7-a60413811111",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Ohio High Life (Cleveland broadcast 1986)",
 "year": 2019
 }
@@ -35761,6 +36225,7 @@
 "live": true,
 "mb": "36604887-fe2b-4a2e-9809-116546125ae3",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Summit",
 "vchk": "2026-12-01",
 "year": 2015
@@ -35770,6 +36235,7 @@
 "live": true,
 "mb": "a8190e95-0310-4796-9aa1-f70946712dab",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "On Yasgur's Farm: Upstate New York 1998",
 "vchk": "2026-12-01",
 "year": 2017
@@ -35778,7 +36244,7 @@
 "date": "2017-03-25",
 "live": true,
 "mb": "59eb5551-65ad-478e-a0f7-a3875eee82fb",
-"sp": "",
+"sp": "0H9GYry0N1tx97opqmA25P",
 "title": "Up Close & Live",
 "vchk": "2026-12-01",
 "year": 2017
@@ -35788,6 +36254,7 @@
 "live": true,
 "mb": "67b17cf9-cbc1-4ccf-8bbe-5332959901ba",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Greatest Hits Live",
 "vchk": "2026-12-01",
 "year": 2018
@@ -35796,6 +36263,7 @@
 "date": "2019",
 "mb": "07c77ee4-74f0-460c-abcb-2e3e660705f5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Edge of Seventeen (Live)",
 "year": 2019
 },
@@ -35804,6 +36272,7 @@
 "live": true,
 "mb": "e289622e-80ae-47c9-9539-1cb5a6515d98",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Lindsey Buckingham and Stevie Nicks Live (Live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35813,6 +36282,7 @@
 "live": true,
 "mb": "9e21b4fc-eb2a-46d8-92a9-7ab163529b6e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Talk to Me (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35822,6 +36292,7 @@
 "live": true,
 "mb": "6eedadf5-5771-4a38-8371-13c0a72b8a75",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Don’t Look Down (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35831,6 +36302,7 @@
 "live": true,
 "mb": "de1851e9-2e51-4516-b49d-0f60ad878a77",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Two Kinds of Love (live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -35841,6 +36313,7 @@
 "live": true,
 "mb": "cbd21967-07d8-4e54-9cfe-18e24c9e73c9",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Solo Broadcasts (live)",
 "year": 2019
 },
@@ -35848,7 +36321,7 @@
 "date": "2020-10-20",
 "live": true,
 "mb": "10c92ff1-5aea-4657-99f5-73120a9ff85f",
-"sp": "",
+"sp": "6RXy2mL8HlVhzHU0JOO9dq",
 "title": "Live in Concert: The 24 Karat Gold Tour",
 "vinyl": true,
 "year": 2020
@@ -35859,6 +36332,7 @@
 "live": true,
 "mb": "b3c26b90-659b-401f-a683-15efc2e9d3b3",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in Hollywood 1994",
 "year": 2023
 },
@@ -35868,6 +36342,7 @@
 "live": true,
 "mb": "adb0ca28-2038-47a3-99e7-9d611c46cc77",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Bella Donna Live 1981",
 "vinyl": true,
 "year": 2023
@@ -35877,6 +36352,7 @@
 "live": true,
 "mb": "69051ef0-1514-4b93-ac82-094d3960ea04",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Just An Invitation",
 "vchk": "2026-12-01",
 "year": 2023
@@ -35889,6 +36365,7 @@
 "live": true,
 "mb": "20329787-a04c-4a5f-9a2b-36ed351bd4dc",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "North of the Great Divide: The Seattle Broadcast, 1986",
 "year": 2015
 },
@@ -35897,6 +36374,7 @@
 "date": "2015-07-27",
 "mb": "3de814a4-c987-456c-8e68-63ff8bc58590",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Bumbershoot Arts Festival 1985 (Live)",
 "year": 2015
 },
@@ -35906,6 +36384,7 @@
 "live": true,
 "mb": "ef8acff6-0821-4480-9dc6-2b5d7b3be15a",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Bumbershoot Arts Festival 1985",
 "year": 2016
 },
@@ -35914,6 +36393,7 @@
 "date": "2016-04-22",
 "mb": "e76fb350-792b-45a3-a18f-a3257759c0c2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Happy New Year Blues",
 "year": 2016
 },
@@ -35923,6 +36403,7 @@
 "live": true,
 "mb": "e3d04d74-e957-4b2a-9fa1-e5a51fc0587e",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The Fire Meets The Fury 1989",
 "year": 2018
 },
@@ -35932,6 +36413,7 @@
 "live": true,
 "mb": "21f3403d-8e29-4e68-b572-94601a9588a9",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Cold Shot (live)",
 "year": 2019
 },
@@ -35941,6 +36423,7 @@
 "live": true,
 "mb": "39714676-7392-4746-898e-d7024a3e6a92",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Fillmore FM 1990: Live Radio Broadcast",
 "year": 2020
 },
@@ -35950,6 +36433,7 @@
 "live": true,
 "mb": "9c41c08c-6667-48d3-9d60-9b29fc540641",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Austin Blues Festival, 1979",
 "year": 2020
 },
@@ -35959,6 +36443,7 @@
 "live": true,
 "mb": "e9d66a95-f066-42ba-93df-fa77f57033e5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Reading Festival 1983",
 "year": 2023
 },
@@ -35968,6 +36453,7 @@
 "live": true,
 "mb": "f26d6a61-4cfb-4046-b709-ed38cf9f9f93",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Blues Guitar Virtuoso - Live Broadcast Collection",
 "year": 2025
 }
@@ -35979,6 +36465,7 @@
 "live": true,
 "mb": "27f23875-b719-4c74-a936-794e981c59cd",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Spectrum, Philadelphia May 23rd 1988",
 "year": 2015
 },
@@ -35988,6 +36475,7 @@
 "live": true,
 "mb": "f868ae1d-7443-4ff7-aa4a-9f7df4918d8c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Rude Mood",
 "year": 2015
 },
@@ -35997,6 +36485,7 @@
 "live": true,
 "mb": "250cb57c-69bf-4930-8655-331146a4fe92",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Transmission Impossible (Deluxe Edition)",
 "year": 2020
 },
@@ -36006,6 +36495,7 @@
 "live": true,
 "mb": "85aee949-777b-49b2-9442-bb811817d8fa",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "The First Broadcast",
 "year": 2021
 },
@@ -36014,6 +36504,7 @@
 "date": "2023-12-15",
 "mb": "1f747543-50b8-4d64-ae1a-262d4c41af24",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "New Orleans 1987",
 "year": 2023
 }
@@ -36023,6 +36514,7 @@
 "date": "2020-12-22",
 "mb": "cbda8b97-2f03-4f8e-a300-a6ab0f4a08b6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Stevie Wonder, Vol. 1 (DJM re‐edits)",
 "year": 2020
 },
@@ -36031,6 +36523,7 @@
 "live": true,
 "mb": "1c60dc9e-86d6-40df-8eca-3f112314536c",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live on Air Tonight",
 "vchk": "2026-12-01",
 "year": 2022
@@ -36041,6 +36534,7 @@
 "live": true,
 "mb": "3b58f750-771a-4174-b698-d5f895307f51",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live Berkeley 1973",
 "year": 2023
 },
@@ -36050,6 +36544,7 @@
 "live": true,
 "mb": "8936ce06-5185-47c9-87fc-0abcd6ecc821",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Greatest Hits Live Broadcast Collection",
 "year": 2025
 },
@@ -36059,6 +36554,7 @@
 "live": true,
 "mb": "9bbdf935-7a6e-4c77-853b-bcdbf24770db",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "2025-07-03: Lytham Green, Lytham St Annes, Lancashire, UK",
 "year": 2025
 }
@@ -36067,7 +36563,7 @@
 {
 "date": "2016-11-11",
 "mb": "434ec89a-50f2-4975-ab39-89b21969b811",
-"sp": "",
+"sp": "2mcQg5lM1KfhVZCte8PkhD",
 "title": "57th & 9th",
 "vinyl": true,
 "year": 2016
@@ -36077,6 +36573,7 @@
 "live": true,
 "mb": "760cad2b-5c86-4985-8bf9-412dad202682",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Bataclan",
 "vinyl": true,
 "year": 2017
@@ -36086,6 +36583,7 @@
 "live": true,
 "mb": "3729c39d-fe02-4dd7-a239-e98a5bdfaa37",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "57th & 9th: Live From Chicago",
 "vinyl": true,
 "year": 2017
@@ -36095,6 +36593,7 @@
 "live": true,
 "mb": "7070b90c-65e7-48ce-8c32-6743e5e8127f",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live at the Olympia Paris",
 "vchk": "2026-12-01",
 "year": 2017
@@ -36102,7 +36601,7 @@
 {
 "date": "2018-04-20",
 "mb": "a8b11bb6-f8c8-4441-9887-1db5e46acce9",
-"sp": "",
+"sp": "52T7BwzOJ4h2hmnqKBbG7n",
 "title": "44/876",
 "vinyl": true,
 "year": 2018
@@ -36111,7 +36610,7 @@
 "date": "2019-11-08",
 "live": true,
 "mb": "b9e6eede-69bb-4881-8cbb-2b85631f7f1b",
-"sp": "",
+"sp": "2u7k8AG9v2bpsndoope2Zz",
 "title": "My Songs (Live)",
 "vchk": "2026-12-01",
 "year": 2019
@@ -36120,13 +36619,14 @@
 "date": "2020",
 "mb": "8128aac1-70c7-4c02-a9b1-0183bc836549",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "A Touch of Jazz",
 "year": 2020
 },
 {
 "date": "2021-11-19",
 "mb": "d6749a4d-ca3b-4644-8089-0c7563710ae4",
-"sp": "",
+"sp": "3ZCIcCsU3wAG2o8p8WfNjk",
 "title": "The Bridge",
 "vinyl": true,
 "year": 2021
@@ -36136,6 +36636,7 @@
 "live": true,
 "mb": "aa8101e5-bd7f-4266-b08b-c92ceaa449e2",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Nothing Like the Rising Sun",
 "vchk": "2026-12-01",
 "year": 2023
@@ -36144,6 +36645,7 @@
 "date": "2024",
 "mb": "1a85f18c-ddd5-4719-a8ea-6220aea829a8",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "All We Get Is Life",
 "year": 2024
 },
@@ -36152,6 +36654,7 @@
 "live": true,
 "mb": "a9ec9972-5e0a-4285-b2e6-863eec579f74",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "3.0 Live",
 "vchk": "2026-12-01",
 "year": 2025
@@ -36160,7 +36663,7 @@
 "date": "2026-06-26",
 "live": true,
 "mb": "c9e27b0f-6246-4225-a91f-af96857c21f9",
-"sp": "",
+"sp": "7JydkZYUARwhV7r4bh3H9r",
 "title": "The Night Watch (Live at the Rijksmuseum)",
 "vchk": "2026-12-01",
 "year": 2026
@@ -36169,6 +36672,7 @@
 "date": "2026-11-27",
 "mb": "4c8609bc-522c-448e-94dd-0301db2d346b",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Seven Tears",
 "year": 2026
 }
@@ -36188,6 +36692,7 @@
 "live": true,
 "mb": "5846c883-b093-4338-8247-5e64e56534d5",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Clean & Dirty",
 "vchk": "2026-12-01",
 "year": 2015
@@ -36213,7 +36718,7 @@
 {
 "date": "2018-03-16",
 "mb": "09b803e1-e200-47f6-a6c3-189368ec1e36",
-"sp": "",
+"sp": "1kFN0IOnTnmfawj7xrOzKe",
 "title": "Stone Temple Pilots",
 "vinyl": true,
 "year": 2018
@@ -36232,6 +36737,7 @@
 "live": true,
 "mb": "8ca14117-e173-4b6c-a8b8-c375e4dca1f0",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live 2018",
 "vinyl": true,
 "year": 2018
@@ -36251,13 +36757,14 @@
 "live": true,
 "mb": "34650d60-9c7a-488a-ac14-081fdc0c40cb",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "As the Dawn Fades (live 1994)",
 "year": 2020
 },
 {
 "date": "2020-02-07",
 "mb": "52c4607d-47da-401e-888a-a65cdd572ad1",
-"sp": "",
+"sp": "27evZfDFySSv4dcje8afMI",
 "title": "Perdida",
 "year": 2020
 },
@@ -36266,6 +36773,7 @@
 "live": true,
 "mb": "88ff0585-c14d-48b8-84ba-201fdd4727e6",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Unplugged (live)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -36276,6 +36784,7 @@
 "live": true,
 "mb": "36c5631f-d90a-4ec6-803d-3006c3c16897",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Midnight Ramble (live 1994)",
 "year": 2022
 },
@@ -36294,6 +36803,7 @@
 "live": true,
 "mb": "8c7c2fde-d6ee-49a7-bcf0-6ddcf9d52658",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Live in New Haven, 1994",
 "vinyl": true,
 "year": 2025
@@ -36312,6 +36822,7 @@
 "live": true,
 "mb": "1c5d854d-da9b-341f-8dd4-aac2811771df",
 "sp": "",
+"sp_tried": "2026-12-28",
 "title": "Rolling Rock 2.0",
 "vinyl": true,
 "year": 2026
@@ -36628,6 +37139,15 @@
 },
 {
 "archival": true,
+"date": "2015-09-04",
+"live": true,
+"mb": "f6065201-da9c-4a04-b835-311ecaf1a7dd",
+"sp": "",
+"title": "Still Don’t Make No Sense (live)",
+"year": 2015
+},
+{
+"archival": true,
 "date": "2015-09-30",
 "live": true,
 "mb": "dbfbd85c-ce57-431c-b948-0083d04c3232",
@@ -36695,6 +37215,15 @@
 "mb": "e4c12185-3427-4772-b6c3-243485ee8767",
 "sp": "",
 "title": "It’s Not Yesterday (live Hempstead ’78 WLIR broadcast)",
+"year": 2022
+},
+{
+"archival": true,
+"date": "2022-06-10",
+"live": true,
+"mb": "40b8eac4-4a3f-4a4e-95b5-ec3d45d4fda2",
+"sp": "",
+"title": "Vital Signs (live)",
 "year": 2022
 },
 {
@@ -37572,6 +38101,14 @@
 {
 "archival": true,
 "date": "2023",
+"mb": "237505a4-951f-446e-b8ef-3df8e05e1ac4",
+"sp": "",
+"title": "Unplugged",
+"year": 2023
+},
+{
+"archival": true,
+"date": "2023",
 "mb": "6762ecb7-45bc-4008-bab0-df2185d7e3b8",
 "sp": "",
 "title": "Magical Mystery Tour - The Alternate Album Collection",
@@ -37912,13 +38449,6 @@
 "title": "For That Beautiful Feeling",
 "vinyl": true,
 "year": 2023
-},
-{
-"date": "2026-12-18",
-"mb": "533eaa01-19c3-4c33-8492-a3455788a3b4",
-"sp": "",
-"title": "Deep Cuts",
-"year": 2026
 }
 ],
 "The Clash": [
@@ -38216,6 +38746,42 @@
 "sp": "",
 "title": "In the End",
 "year": 2019
+},
+{
+"archival": true,
+"date": "2021",
+"live": true,
+"mb": "14517903-439f-4755-9d54-a41388d00512",
+"sp": "",
+"title": "Radio & TV Sessions, 1991–2017",
+"year": 2021
+},
+{
+"archival": true,
+"date": "2023-06-30",
+"live": true,
+"mb": "b0ce64e5-dc82-44d2-8b6a-52445c4f024d",
+"sp": "",
+"title": "Live at the Alabamahalle, Munich, October 26th, 1994",
+"year": 2023
+},
+{
+"archival": true,
+"date": "2026-08-07",
+"live": true,
+"mb": "9d36e833-88a6-4d50-b4d5-e90811f26162",
+"sp": "",
+"title": "The Black Sessions",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-08-26",
+"live": true,
+"mb": "4b9fa4b3-1ca3-4f3a-a3ad-9813e2504a80",
+"sp": "",
+"title": "Zombie, Will You Remember",
+"year": 2026
 },
 {
 "archival": true,
@@ -38633,6 +39199,15 @@
 "title": "As It Ever Was, So It Will Be Again",
 "vinyl": true,
 "year": 2024
+},
+{
+"archival": true,
+"date": "2025-01-23",
+"live": true,
+"mb": "f2c282f7-d9b0-455b-b778-789a77b93ae6",
+"sp": "",
+"title": "2005-07-17: Intonation Fest, Chicago, IL, USA",
+"year": 2025
 }
 ],
 "The Doobie Brothers": [
@@ -44237,13 +44812,6 @@
 "year": 2025
 },
 {
-"date": "2026-08-07",
-"mb": "3f70cafa-1563-485d-8ad1-5a301d66d873",
-"sp": "",
-"title": "Dragon's Breath",
-"year": 2026
-},
-{
 "date": "2026-11-06",
 "mb": "be15bf39-b441-491e-86eb-485d6169b093",
 "sp": "",
@@ -44409,13 +44977,13 @@
 "ri": "2026-11-24"
 },
 "AC/DC": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
 "ri": "2026-11-24"
 },
 "Aaron Dessner & Bryce Dessner": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "1890e726-4817-42f4-92e7-ca78bef6692a",
 "with": [
@@ -44423,13 +44991,13 @@
 ]
 },
 "Aaron Hibell": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "9d2328f6-b608-4103-895a-e04375580d83",
 "ri": "2026-11-24"
 },
 "Abbey Lincoln": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 2010,
 "mbid": "ce8cbced-8719-47b9-b728-6024e8b19b15",
 "ri": "2026-11-24"
@@ -44438,13 +45006,13 @@
 "tried": "2026-12-18"
 },
 "Adele": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
 "ri": "2026-11-24"
 },
 "Afro Celt Sound System": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "2f0baf2a-bfa7-4116-8c75-8240aed74553",
 "ri": "2026-11-24"
@@ -44456,25 +45024,25 @@
 "ri": "2026-11-24"
 },
 "Against All Logic": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "c8e6242c-bc88-446c-8723-e354b806243d",
 "ri": "2026-11-24"
 },
 "Ahmad Jamal": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 2023,
 "mbid": "cf816800-4e0e-4d80-9cca-50a725e93787",
 "ri": "2026-11-24"
 },
 "Aimee Mann": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "db3c0a20-bf05-4b30-ac22-f294aea24172",
 "ri": "2026-11-24"
 },
 "Al Di Meola, John McLaughlin & Paco De Lucía": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "09c0f334-f9de-4970-b9ee-ef799cd093be",
 "with": [
@@ -44483,13 +45051,13 @@
 ]
 },
 "Al Green": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "fb7272ba-f130-4f0a-934d-6eeea4c18c9a",
 "ri": "2026-11-24"
 },
 "Al Stewart": {
-"chk": "2026-12-21",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "ab7d49fa-c383-4c41-b890-3fe68e559dc4",
 "ri": "2026-11-24"
@@ -44718,7 +45286,7 @@
 "ri": "2026-11-23"
 },
 "Beyoncé": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "859d0860-d480-4efd-970c-c05d5f1776b8",
 "ri": "2026-11-23"
@@ -45048,6 +45616,11 @@
 "end": 1979,
 "mbid": "f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
 "ri": "2026-11-23"
+},
+"Charles Webster": {
+"chk": "2026-12-28",
+"end": 0,
+"mbid": "5c1fc72f-5bb3-4f87-8155-17dabca1d16b"
 },
 "Charli XCX": {
 "chk": "2026-12-21",
@@ -45713,7 +46286,7 @@
 "ri": "2026-11-23"
 },
 "Frank Sinatra, Dean Martin & Sammy Davis Jr.": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1989,
 "mbid": "35e227e5-f724-4699-91b2-d5184cdc7411"
 },
@@ -46093,8 +46666,13 @@
 "mbid": "ee190f6b-7d98-43ec-b924-da5f8018eca0",
 "ri": "2026-11-23"
 },
+"Janet Jackson": {
+"chk": "2026-12-28",
+"end": 0,
+"mbid": "6be2828f-6c0d-4059-99d4-fa18acf1a296"
+},
 "Janis Joplin": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 1970,
 "mbid": "76c9a186-75bd-436a-85c0-823e3efddb7f",
 "ri": "2026-11-23"
@@ -46185,7 +46763,7 @@
 "ri": "2026-11-23"
 },
 "Joe Henderson": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 2001,
 "mbid": "bcab8301-c7e5-4689-a4ad-9ee947b4ce37",
 "ri": "2026-11-23"
@@ -46203,12 +46781,12 @@
 "ri": "2026-11-23"
 },
 "John Cougar": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "0aad6b52-fd93-4ea4-9c5d-1f66e1bc9f0a"
 },
 "John Lee Hooker": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 2001,
 "mbid": "b0122194-c49a-46a1-ade7-84d1d76bd8e9",
 "ri": "2026-11-23"
@@ -46255,7 +46833,7 @@
 "ri": "2026-11-23"
 },
 "Johnny Cash, Jeannie C. Riley & Jerry Lee Lewis": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2003,
 "mbid": "d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",
 "with": [
@@ -46287,7 +46865,7 @@
 "ri": "2026-11-23"
 },
 "Joss Stone": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "dbbc47a5-1338-4830-9298-a8d0b11c0a46",
 "ri": "2026-11-23"
@@ -46353,7 +46931,7 @@
 "tried": "2026-12-15"
 },
 "Kay Starr": {
-"chk": "2026-12-15",
+"chk": "2026-12-28",
 "end": 2016,
 "mbid": "d25d395a-3891-4243-9a05-8308ad24969d",
 "ri": "2026-11-23"
@@ -46903,7 +47481,7 @@
 "ri": "2026-11-23"
 },
 "Neneh Cherry": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "527c65d1-9fdb-4482-8796-dde2980bd63a",
 "ri": "2026-11-23"
@@ -47029,7 +47607,7 @@
 "ri": "2026-11-23"
 },
 "Pablo Cruise": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "c24f87ef-72f9-4488-9dbd-63601322edba",
 "ri": "2026-11-23"
@@ -47053,7 +47631,7 @@
 "ri": "2026-11-23"
 },
 "Parliament": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1980,
 "mbid": "d1947987-9614-49ae-bd36-8000e6b6f7d0",
 "ri": "2026-11-23"
@@ -47083,7 +47661,7 @@
 "ri": "2026-11-23"
 },
 "Paul Ngozi": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1989,
 "mbid": "399a6026-aa31-4a6b-b347-82c2636b4fd4",
 "ri": "2026-11-23"
@@ -47154,7 +47732,7 @@
 "ri": "2026-11-23"
 },
 "Pink Floyd": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2014,
 "mbid": "83d91898-7763-47d7-b03b-b92132375c47",
 "ri": "2026-11-23"
@@ -47244,7 +47822,7 @@
 "ri": "2026-11-23"
 },
 "Rapsody": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "d6302903-1f62-420a-8d8b-c54941ac754e",
 "ri": "2026-11-23"
@@ -47425,97 +48003,97 @@
 "ri": "2026-11-23"
 },
 "Sarah Webster Fabio": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1979,
 "mbid": "f20ae2c1-ef4a-4cd7-8436-03cdcc582efd",
 "ri": "2026-11-23"
 },
 "Sault": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "23b19bc5-813e-4456-bbae-ac3ca118f535",
 "ri": "2026-11-23"
 },
 "Scissor Sisters": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "4236d929-9a81-4c8e-97c3-8d3306780f50",
 "ri": "2026-11-23"
 },
 "Scone Cash Players": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "3e884590-41c9-4db6-9079-d49fc9afcc6f",
 "ri": "2026-11-23"
 },
 "Scorpions": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "c3cceeed-3332-4cf0-8c4c-bbde425147b6",
 "ri": "2026-11-23"
 },
 "Seal": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f053ae01-dae6-4aae-9883-e8c279fdbef4",
 "ri": "2026-11-23"
 },
 "Sean Hayes": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "edcadc09-a913-4e09-87db-cd432d488b9b",
 "ri": "2026-11-23"
 },
 "Sex Pistols": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1978,
 "mbid": "e5db18cb-4b1f-496d-a308-548b611090d3",
 "ri": "2026-11-23"
 },
 "Sharon Jones & The Dap Kings": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2018,
 "mbid": "8d50cd20-34f2-4abe-ba16-0759ee0fb9f5",
 "ri": "2026-11-23"
 },
 "Sharon Van Etten": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "5a2e9cd3-010a-4aae-9f83-629253284202",
 "ri": "2026-11-23"
 },
 "Shawn Colvin": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "42222090-c5e5-4243-8582-c29bc8b63ec6",
 "ri": "2026-11-23"
 },
 "She Wants Revenge": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f434ae2b-b203-490d-a8ac-aa9cd51c0e73",
 "ri": "2026-11-23"
 },
 "Sheer Mag": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "cdf4785a-e2da-47b0-b98c-4bfac0665850",
 "ri": "2026-11-23"
 },
 "Shelby Lynne": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f4992dae-69f2-4c0d-95fa-0b65f47906f2",
 "ri": "2026-11-23"
 },
 "Sheryl Crow": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "80ccfede-c258-4575-a7ad-c982e9932e0f",
 "ri": "2026-11-23"
 },
 "Shirley Bassey": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "05ec70a5-3858-4346-a649-fda0a297b8c1",
 "ri": "2026-11-23"
@@ -47529,19 +48107,19 @@
 ]
 },
 "Silver Convention": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1979,
 "mbid": "e5dd4cdf-8588-4f10-b06e-77e1d2472b60",
 "ri": "2026-11-23"
 },
 "Simon And Garfunkel": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1970,
 "mbid": "5d02f264-e225-41ff-83f7-d9b1f0b1874a",
 "ri": "2026-11-23"
 },
 "Simple Minds": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f41490ce-fe39-435d-86c0-ab5ce098b423",
 "ri": "2026-11-23"
@@ -47550,199 +48128,199 @@
 "same": true
 },
 "Sinéad O'Connor": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2023,
 "mbid": "c78a77fa-507c-4c07-947a-0355029453bd",
 "ri": "2026-11-23"
 },
 "Siouxsie And The Banshees": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1996,
 "mbid": "78ea5ea1-3c4d-4b7e-ac5d-68900319ebe2",
 "ri": "2026-11-23"
 },
 "Sir Sly": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "bd9b60e5-f008-4e1d-a059-ca9c665789d3",
 "ri": "2026-11-23"
 },
 "Skin Alley": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1974,
 "mbid": "a63a3308-db37-4f7d-9a86-fab8ffa86d1e",
 "ri": "2026-11-23"
 },
 "Slade": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1992,
 "mbid": "2e700147-56a3-416b-a95d-381ea42f947f",
 "ri": "2026-11-23"
 },
 "Sly & The Family Stone": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1975,
 "mbid": "b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
 "ri": "2026-11-23"
 },
 "Smashing Pumpkins": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "ba0d6274-db14-4ef5-b28d-657ebde1a396",
 "ri": "2026-11-23"
 },
 "Smegma": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "2150e0eb-46f6-4108-918a-f3f32bf5b07f",
 "ri": "2026-11-23"
 },
 "Snoop Dogg": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f90e8b26-9e52-4669-a5c9-e28529c47894",
 "ri": "2026-11-23"
 },
 "Snow Patrol": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "a66999a7-ae5c-460e-ba94-1a01143ae847",
 "ri": "2026-11-23"
 },
 "Sofi Tukker": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "4ac723f4-8be8-4a0d-a3ae-d5dda20f0a9a",
 "ri": "2026-11-23"
 },
 "Sorcha Richardson": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "3fff05f5-f617-49a1-8870-05a9791189c7",
 "ri": "2026-11-23"
 },
 "Sparks": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f319b57a-a494-40f6-a467-3d196d3484e6",
 "ri": "2026-11-23"
 },
 "Spin Doctors": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "1bcb61f3-ca9c-4a26-b16e-0547ad6c21be",
 "ri": "2026-11-23"
 },
 "Spirit": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1997,
 "mbid": "ca5db97b-ba17-4e85-a876-46065e2052b3",
 "ri": "2026-11-23"
 },
 "St. Paul & The Broken Bones": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "4486702e-7b26-43fd-babc-c0df7be0e1d9",
 "ri": "2026-11-23"
 },
 "St. Vincent": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "5334edc0-5faf-4ca5-b1df-000de3e1f752",
 "ri": "2026-11-23"
 },
 "Stan Getz": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1991,
 "mbid": "8f2422ab-0ec6-4c92-80c4-afe9622fab32",
 "ri": "2026-11-23"
 },
 "Steve Martin": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "0da08c43-c04c-4016-968d-b9d3eb9b7751",
 "ri": "2026-11-23"
 },
 "Steve Miller Band": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "e57f0cac-4f56-473c-8d7e-d93f753fd586",
 "ri": "2026-11-23"
 },
 "Steve Winwood": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "885f90ef-6bd9-409a-b2df-e165e553c68e",
 "ri": "2026-11-23"
 },
 "Stevie Nicks": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "b7f2cca2-72c6-41fb-ae33-53370fc62fe7",
 "ri": "2026-11-23"
 },
 "Stevie Ray Vaughan": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1990,
 "mbid": "f5426431-f490-4678-ad44-a75c71097bb4",
 "ri": "2026-11-23"
 },
 "Stevie Ray Vaughan And Double Trouble": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1990,
 "mbid": "e3c8b0c8-3fa0-464b-b1f5-119cb52d3817",
 "ri": "2026-11-23"
 },
 "Stevie Wonder": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e",
 "ri": "2026-11-23"
 },
 "Sting": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "7944ed53-2a58-4035-9b93-140a71e41c34",
 "ri": "2026-11-23"
 },
 "Stone Temple Pilots": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "8c32bb01-58a3-453b-8050-8c0620edb0e5",
 "ri": "2026-11-23"
 },
 "Styx": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "835a6d9c-fea0-4a71-ae52-9c4da946433a",
 "ri": "2026-11-23"
 },
 "Sugar Minott": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2010,
 "mbid": "01d336ae-7f79-496d-94f9-211b57517b17",
 "ri": "2026-11-23"
 },
 "Superstar Quamallah": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "8d28920c-8870-40cb-9b39-3ecc21a1adc6",
 "ri": "2026-11-23"
 },
 "Supertramp": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "d2ff6b6b-fc30-48dc-8952-06f9d8fc64f8",
 "ri": "2026-11-23"
 },
 "Suzanne Vega": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "cf119120-7df5-47d7-9dec-49f8837a4e40",
 "ri": "2026-11-24"
 },
 "System Of A Down": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
 "ri": "2026-11-24"
@@ -47751,37 +48329,37 @@
 "tried": "2026-12-15"
 },
 "TV On The Radio": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "eb872766-98f6-453d-883f-2ae908a18315",
 "ri": "2026-11-24"
 },
 "Taj Mahal": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "4f48167c-29b8-4bde-a749-6803ce0a3922",
 "ri": "2026-11-24"
 },
 "Talk Talk": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1991,
 "mbid": "a74f43e4-50c4-4b19-a2ce-c05ce9bccb03",
 "ri": "2026-11-24"
 },
 "Talking Heads": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1991,
 "mbid": "a94a7155-c79d-4409-9fcf-220cb0e4dc3a",
 "ri": "2026-11-24"
 },
 "Tame Impala": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
 "ri": "2026-11-24"
 },
 "Taylor Swift": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "20244d07-534f-4eff-b4d4-930878889970",
 "ri": "2026-11-24"
@@ -47791,19 +48369,19 @@
 "mbid": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9"
 },
 "Tears For Fears": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "7c7f9c94-dee8-4903-892b-6cf44652e2de",
 "ri": "2026-11-24"
 },
 "Television": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2023,
 "mbid": "490bde43-5edb-4a93-b3b3-7a0465fd8909",
 "ri": "2026-11-24"
 },
 "Terry Snyder And The All Stars": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "58ada55b-a951-48bc-b667-9c2c3899acdc",
 "ri": "2026-11-24"
@@ -47819,7 +48397,7 @@
 "ri": "2026-11-16"
 },
 "The Alan Parsons Project": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1987,
 "mbid": "f98711e5-06f7-43ed-8239-da0f61a9c460",
 "ri": "2026-11-24"
@@ -47830,30 +48408,30 @@
 "mbid": "127f591a-7e27-4435-92db-0780f219f3a1"
 },
 "The Band": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1999,
 "mbid": "8c90ad8c-9150-4c51-a1eb-342232e99d06",
 "ri": "2026-11-16"
 },
 "The Bangles": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f31ec2ac-9071-4306-acd1-d2c8321033b5",
 "ri": "2026-11-16"
 },
 "The Beach Boys": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "ebfc1398-8d96-47e3-82c3-f782abcdb13d",
 "ri": "2026-11-24"
 },
 "The Beat": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "83d32236-de45-4351-a664-6f22754eab9a"
 },
 "The Beatles": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1970,
 "mbid": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
 "ri": "2026-11-24"
@@ -47862,67 +48440,67 @@
 "tried": "2026-12-15"
 },
 "The Books": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2012,
 "mbid": "1270af14-9c17-4400-8ebb-3f0ac40dcfb0",
 "ri": "2026-11-24"
 },
 "The Brian Jonestown Massacre": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "381e8434-109a-439c-8acc-5d328359f2e0",
 "ri": "2026-11-24"
 },
 "The Buggles": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1981,
 "mbid": "20278bbd-271a-4a1c-b6fd-43a13d43203d",
 "ri": "2026-11-23"
 },
 "The California Aggie Marching Band-uh!": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "80362adb-5dc0-4bd9-92fd-59a20b4d3f63",
 "ri": "2026-11-24"
 },
 "The Call": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2000,
 "mbid": "38633e0c-1296-49f5-bacc-2e80ae1e18c4",
 "ri": "2026-11-24"
 },
 "The Cars": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1988,
 "mbid": "092b603f-eb4c-4958-b10e-02420de5885b",
 "ri": "2026-11-24"
 },
 "The Cat Empire": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "a530492f-8806-4bd7-9c14-80c237eb92fe",
 "ri": "2026-11-24"
 },
 "The Chemical Brothers": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "1946a82a-f927-40c2-8235-38d64f50d043",
 "ri": "2026-11-24"
 },
 "The Clash": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1986,
 "mbid": "8f92558c-2baa-4758-8c38-615519e9deda",
 "ri": "2026-11-24"
 },
 "The Cranberries": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2019,
 "mbid": "c98d40fd-f6cf-4b26-883e-eaa515ee2851",
 "ri": "2026-11-24"
 },
 "The Cult": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "8846e4ff-0c19-4af2-872b-7a8dc7497f68",
 "ri": "2026-11-24"
@@ -47931,13 +48509,13 @@
 "tried": "2026-12-15"
 },
 "The Cure": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "69ee3720-a7cb-4402-b48d-a02c366f2bcf",
 "ri": "2026-11-24"
 },
 "The Daktaris": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "58724240-bdfc-4301-aea9-06c1138233dd",
 "ri": "2026-11-24"
@@ -47946,25 +48524,25 @@
 "tried": "2026-12-15"
 },
 "The Dave Brubeck Quartet": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1967,
 "mbid": "7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7",
 "ri": "2026-11-24"
 },
 "The Decemberists": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "97b1142f-c71e-4971-8736-4a8ceaf6b4c3",
 "ri": "2026-11-24"
 },
 "The Doobie Brothers": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "588dea29-eea3-456b-a815-3ee04f75c8e7",
 "ri": "2026-11-24"
 },
 "The Doors": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1973,
 "mbid": "9efff43b-3b29-4082-824e-bc82f646f93d",
 "ri": "2026-11-24"
@@ -47985,7 +48563,7 @@
 "mbid": "ea321799-9b1d-4e74-a074-a5facf597d82"
 },
 "The George Benson Quartet": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1967,
 "mbid": "a2fadf89-103d-4d3b-8dc9-c6185af38bd9",
 "ri": "2026-11-24"
@@ -48000,67 +48578,67 @@
 "same": true
 },
 "The Grease Traps": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f2341ec5-097e-4028-a37b-26909a641161",
 "ri": "2026-11-24"
 },
 "The Gun Club": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1996,
 "mbid": "e78cc47f-9b89-4ef7-86f8-8f9df4f9dac9",
 "ri": "2026-11-24"
 },
 "The Herbaliser": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "bf48d271-9595-4043-9064-52f43707d4ab",
 "ri": "2026-11-24"
 },
 "The Hip Priests": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "6e2cf8be-068a-40e5-972c-4a6049d456b9",
 "ri": "2026-11-24"
 },
 "The Humblebums": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "16142eff-9eb2-4e7c-a3a3-0d737daf5e5b",
 "ri": "2026-11-24"
 },
 "The J. Geils Band": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2015,
 "mbid": "43b9b30b-f719-464a-8bf3-07c294c257b2",
 "ri": "2026-11-23"
 },
 "The Jimi Hendrix Experience": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1969,
 "mbid": "33b3c323-77c2-417c-a5b4-af7e6a111cc9",
 "ri": "2026-11-24"
 },
 "The Jimmy Castor Bunch": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1980,
 "mbid": "60a6cae9-9fd2-4ec8-b890-2751f991c54b",
 "ri": "2026-11-24"
 },
 "The Killers": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
 "ri": "2026-11-24"
 },
 "The Kingstonians": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "ed877ee1-dddc-4fe3-9aa7-4a3486a45ead",
 "ri": "2026-11-16"
 },
 "The Kinks": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1996,
 "mbid": "17b53d9f-5c63-4a09-a593-dde4608e0db9",
 "ri": "2026-11-24"
@@ -48069,13 +48647,13 @@
 "tried": "2026-12-15"
 },
 "The Linda Lindas": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "ecd00b8b-f697-4d90-8641-6633af356747",
 "ri": "2026-11-24"
 },
 "The Little Willies": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "e4b3177f-8131-462f-805a-5d2583a69bac",
 "ri": "2026-11-24"
@@ -48092,43 +48670,43 @@
 "tried": "2026-12-15"
 },
 "The Meters": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "851827d6-ae31-4093-a166-1420cac610a4",
 "ri": "2026-11-24"
 },
 "The Miracles": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1978,
 "mbid": "6a4c2d34-7f7f-4f87-b17f-b5540aa840db",
 "ri": "2026-11-24"
 },
 "The Monkees": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1970,
 "mbid": "b8549efe-f4fd-4dc0-8ef1-226e9c400233",
 "ri": "2026-11-16"
 },
 "The Mono Men": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "82544085-8474-4fb9-be23-6b513b31c09b",
 "ri": "2026-11-24"
 },
 "The Moody Blues": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2018,
 "mbid": "774666d2-2064-4d6c-856c-f8cda0aaf9f0",
 "ri": "2026-11-24"
 },
 "The National": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "664c3e0e-42d8-48c1-b209-1efca19c0325",
 "ri": "2026-11-24"
 },
 "The Notorious B.I.G.": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1997,
 "mbid": "d5d97b2b-b83b-4976-814a-056d9076c8c3",
 "ri": "2026-11-24"
@@ -48139,25 +48717,25 @@
 "ri": "2026-11-08"
 },
 "The Peace": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "875d299b-3c5a-4eee-bdc8-5c1726b51299",
 "ri": "2026-11-24"
 },
 "The Poets Of Rhythm": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "96a0ffd8-d1dd-4cc1-aa9b-f43f1fafafcf",
 "ri": "2026-11-24"
 },
 "The Police": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2008,
 "mbid": "9e0e2b01-41db-4008-bd8b-988977d6019a",
 "ri": "2026-11-24"
 },
 "The Postal Service": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "299278d3-25dd-4f30-bae4-5b571c28034d",
 "ri": "2026-11-24"
@@ -48168,66 +48746,66 @@
 "mbid": "e9c832b0-384b-4ee6-aec0-111372784aac"
 },
 "The Psychedelic Furs": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "9f930ddf-be2f-4de5-a39f-7ae47305752e"
 },
 "The Quantic Soul Orchestra": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "4b2c889c-b4ef-45df-b4f0-59bb1b6e2a41",
 "ri": "2026-11-24"
 },
 "The Replacements": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1991,
 "mbid": "dc0d05ce-2f47-4962-b4fa-8631a0a51987",
 "ri": "2026-11-24"
 },
 "The Rolling Stones": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "b071f9fa-14b0-4217-8e97-eb41da73f598",
 "ri": "2026-11-16"
 },
 "The Roots": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "80b3cf5e-18fe-4c59-98c7-e5bb87210710",
 "ri": "2026-11-24"
 },
 "The Shins": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "6c8b9855-ba8b-48f9-ac1d-42167f7f7b18",
 "ri": "2026-11-24"
 },
 "The Sisters Of Mercy": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "553d8166-27b0-49fe-b8e4-89a984e2c375",
 "ri": "2026-11-24"
 },
 "The Slickee Boys": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "742f08e7-b976-41f4-9593-3a411de66eaf",
 "ri": "2026-11-24"
 },
 "The Slits": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2010,
 "mbid": "ff9ef2ef-73a6-496c-8528-4b12b21afbfd",
 "ri": "2026-11-24"
 },
 "The Smithereens": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "fae2cd4c-f847-4cb3-b311-60c8906cdb0b",
 "ri": "2026-11-24"
 },
 "The Smiths": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1987,
 "mbid": "40f5d9e4-2de7-4f2d-ad41-e31a9a9fea27",
 "ri": "2026-11-24"
@@ -48242,7 +48820,7 @@
 "tried": "2026-12-15"
 },
 "The Tubes": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "e5180390-dacf-49fb-a4ad-68af9ca7bb13",
 "ri": "2026-11-24"
@@ -48253,31 +48831,31 @@
 "mbid": "94b0fb9d-a066-4823-b2ec-af1d324bcfcf"
 },
 "The Ventures": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "b2cc8903-0077-4bef-8454-ac5cef53d126",
 "ri": "2026-11-24"
 },
 "The Watson Twins": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "7f4b5546-a3c3-4e55-ba8d-53bf937fed30",
 "ri": "2026-11-24"
 },
 "The Who": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa",
 "ri": "2026-11-24"
 },
 "The xx": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "c5c2ea1c-4bde-4f4d-bd0b-47b200bf99d6",
 "ri": "2026-11-24"
 },
 "Thelonious Monk": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1982,
 "mbid": "8e8c7417-c905-46b1-b42a-5260b4274ed4",
 "ri": "2026-11-24"
@@ -48297,85 +48875,85 @@
 "ri": "2026-11-24"
 },
 "Thievery Corporation": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "a505bb48-ad65-4af4-ae47-29149715bff9",
 "ri": "2026-11-24"
 },
 "Thin Lizzy": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "6a726ac6-019e-455c-8bbb-571a77bed52e",
 "ri": "2026-11-24"
 },
 "Thompson Twins": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1993,
 "mbid": "228af6b5-f691-4ed2-a63b-10cc6fcc1144",
 "ri": "2026-11-24"
 },
 "Thunder Jackson": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "49d65ac3-787f-4483-bb32-cf47e92d07a8",
 "ri": "2026-11-24"
 },
 "Tito Puente & His Latin Ensemble": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "dd599b91-e814-4fd5-95cd-2b99f372dbb1",
 "ri": "2026-11-24"
 },
 "Tom Chapin": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "979acd47-df26-4863-943d-8c44f52cddc0",
 "ri": "2026-11-24"
 },
 "Tom Jones": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "57c6f649-6cde-48a7-8114-2a200247601a",
 "ri": "2026-11-24"
 },
 "Tom Petty And The Heartbreakers": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2017,
 "mbid": "f93dbc64-6f08-4033-bcc7-8a0bb4689849",
 "ri": "2026-11-24"
 },
 "Tony Mottola": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2004,
 "mbid": "f007f0e4-b41e-45c4-8f23-ba20194483e7",
 "ri": "2026-11-24"
 },
 "Toots & The Maytals": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103",
 "ri": "2026-11-24"
 },
 "Toro Y Moi": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "3a6d6481-142d-423f-91d4-55bbfff318ed",
 "ri": "2026-11-24"
 },
 "Tower of Power": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "6c4d81f8-8a34-4cda-9a4b-538c539b50f4",
 "ri": "2026-11-24"
 },
 "Townes Van Zandt": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1997,
 "mbid": "d67d1a21-6e45-4dd6-aef0-0191ba3796e0",
 "ri": "2026-11-24"
 },
 "Tracy Chapman": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "1129817c-488a-4096-80c1-77fc1b107c93",
 "ri": "2026-11-24"
@@ -48386,91 +48964,91 @@
 "ri": "2026-11-08"
 },
 "Tuck Andress": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "d262fbb8-af80-479d-a541-ed7ba64918ba",
 "ri": "2026-11-24"
 },
 "Turnstile": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "7b748dac-f5ce-45a7-9b95-c1d8b5b013ed",
 "ri": "2026-11-24"
 },
 "U-Roy": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2021,
 "mbid": "c40fa847-7501-4eee-9a20-12d5d1c5c0db",
 "ri": "2026-11-24"
 },
 "U2": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
 "ri": "2026-11-24"
 },
 "UB40": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "7113aab7-628f-4050-ae49-dbecac110ca8",
 "ri": "2026-11-24"
 },
 "UnkleJam": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "8ecd5e2a-94f8-4763-83db-c265cc633b25",
 "ri": "2026-11-24"
 },
 "Usher": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "3414d446-735a-443c-931f-10634f57e5b9",
 "ri": "2026-11-24"
 },
 "Vampire Weekend": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "af37c51c-0790-4a29-b995-456f98a6b8c9",
 "ri": "2026-11-24"
 },
 "Van Halen": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2019,
 "mbid": "b665b768-0d83-4363-950c-31ed39317c15",
 "ri": "2026-11-24"
 },
 "Van Morrison": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "a41ac10f-0a56-4672-9161-b83f9b223559",
 "ri": "2026-11-24"
 },
 "Viagra Boys": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "9df0c0ec-619e-447d-a155-23e19d9c84ce",
 "ri": "2026-11-24"
 },
 "Vikki Carr": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "06e7ad00-7257-4f5e-837f-81eeda8e0685",
 "ri": "2026-11-24"
 },
 "Village People": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f19d3d49-be22-4ca6-9903-64d86984fbf2",
 "ri": "2026-11-24"
 },
 "Vince Guaraldi Trio": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "744b52c8-509b-4451-abfd-a17d18d4bd1d",
 "ri": "2026-11-24"
 },
 "Violent Femmes": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "2aab61bc-67f4-4722-8c6e-e1821b2e32a6",
 "ri": "2026-11-24"
@@ -48482,43 +49060,43 @@
 "tried": "2026-12-15"
 },
 "Wang Chung": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1991,
 "mbid": "47c8a452-4efb-45b4-a0d3-df506dbe42b2",
 "ri": "2026-11-24"
 },
 "War": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1994,
 "mbid": "3e6bbdb8-66c8-439c-a3d9-87391ce88740",
 "ri": "2026-11-24"
 },
 "Warpaint": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "cf82a38f-9413-4333-bacb-ca5b6db95794",
 "ri": "2026-11-24"
 },
 "Waylon Jennings & Willie Nelson": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "45716fc0-8e06-4143-a47b-327a7906ffb4",
 "ri": "2026-11-24"
 },
 "Wes Montgomery": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1968,
 "mbid": "663f8232-8c46-4851-803f-a91d31593b14",
 "ri": "2026-11-24"
 },
 "Westside Strutters": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "1dad0cd3-e744-471a-92e1-8f36c715083e",
 "ri": "2026-11-24"
 },
 "Wet Leg": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "90744b3e-363a-458e-8da1-e3e392a489c4",
 "ri": "2026-11-24"
@@ -48529,7 +49107,7 @@
 "ri": "2026-11-08"
 },
 "Wilco": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "9e53f84d-ef44-4c16-9677-5fd4d78cbd7d",
 "ri": "2026-11-24"
@@ -48538,19 +49116,19 @@
 "tried": "2026-12-15"
 },
 "Wild Cherry": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1979,
 "mbid": "da5ff827-174b-48d1-9a39-9fa290bb2925",
 "ri": "2026-11-24"
 },
 "William Onyeabor": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2017,
 "mbid": "53dd0229-8a42-4bd7-8ffb-29bdec25e9c6",
 "ri": "2026-11-24"
 },
 "Willie Nelson": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "668fd73c-bf54-4310-a139-305517f05311",
 "ri": "2026-11-24"
@@ -48572,43 +49150,43 @@
 ]
 },
 "Wire": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "7f2a8098-50e3-451c-8696-c5d9f64f4762",
 "ri": "2026-11-24"
 },
 "Witch": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "6fc531d2-9a47-496b-b4b5-01e2b17fe99d",
 "ri": "2026-11-24"
 },
 "World Class Wreckin Cru": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1988,
 "mbid": "f2c428ae-b55b-4774-9b4f-fd7297d637bf",
 "ri": "2026-11-24"
 },
 "World Party": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "f7691e08-2824-4e40-b126-4e4a20675036",
 "ri": "2026-11-24"
 },
 "Wu-Tang Clan": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "0febdcf7-4e1f-4661-9493-b40427de2c13",
 "ri": "2026-11-24"
 },
 "X": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "ddd553d4-977e-416c-8f57-e4b72c0fc746",
 "ri": "2026-11-24"
 },
 "X-Ray Spex": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 2008,
 "mbid": "f4c967a4-7591-4bba-8237-82e171a2fa7f",
 "ri": "2026-11-16"
@@ -48622,7 +49200,7 @@
 "mbid": "42922db2-2e80-44b8-9cdf-0b3a6634c124"
 },
 "Yeah Yeah Yeahs": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "584c04d2-4acc-491b-8a0a-e63133f4bfc4",
 "ri": "2026-11-24"
@@ -48632,13 +49210,13 @@
 "mbid": "62fe877d-b7a5-43e8-952e-2610d7614bff"
 },
 "Yvonne Fair": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 1994,
 "mbid": "0333f705-90bb-4858-a8d3-ee1b3cb29143",
 "ri": "2026-11-24"
 },
 "ZZ Top": {
-"chk": "2026-12-18",
+"chk": "2026-12-28",
 "end": 0,
 "mbid": "a81259a0-a2f5-464b-866e-71220f2739f1",
 "ri": "2026-11-24"
@@ -48646,6 +49224,6 @@
 },
 "first_year": 2015,
 "match_version": 2,
-"updated": "2026-12-24",
+"updated": "2026-12-28",
 "version": 2
 }
