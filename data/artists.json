@@ -51798,5 +51798,70 @@
     "title": "Unbreakable"
    }
   ]
+ },
+ "Charles Webster": {
+  "name": "Charles Webster",
+  "wiki_url": "https://en.wikipedia.org/wiki/Charles_Webster_(musician)",
+  "summary": "British DJ and producer from Matlock, Derbyshire, known for deep house, downtempo and jazz-tinged electronic music. His 1999 album as Presence, All Systems Gone, was a critical favorite before he began releasing under his own name with Born on the 24th of July.",
+  "studio_albums": [
+   {
+    "year": 1999,
+    "title": "All Systems Gone",
+    "type": "as Presence"
+   },
+   {
+    "year": 2001,
+    "title": "Born on the 24th of July"
+   },
+   {
+    "year": 2003,
+    "title": "Remixed on the 24th of July",
+    "type": "Remixes"
+   },
+   {
+    "year": 2005,
+    "title": "What's Phat Pussy Cat 4",
+    "type": "Compilation"
+   },
+   {
+    "year": 2007,
+    "title": "Defected Presents Charles Webster",
+    "type": "Compilation"
+   },
+   {
+    "year": 2008,
+    "title": "Coast 2 Coast",
+    "type": "Compilation"
+   },
+   {
+    "year": 2010,
+    "title": "Strictly Rhythms Vol. 4",
+    "type": "Compilation"
+   },
+   {
+    "year": 2010,
+    "title": "Pioneers of House: Charles Webster",
+    "type": "Compilation"
+   },
+   {
+    "year": 2011,
+    "title": "Studio Soul",
+    "type": "Compilation"
+   },
+   {
+    "year": 2013,
+    "title": "No Lucky Days",
+    "type": "as Webster Wraight Ensemble"
+   },
+   {
+    "year": 2013,
+    "title": "House Masters Charles Webster",
+    "type": "Compilation"
+   },
+   {
+    "year": 2020,
+    "title": "Decision Time"
+   }
+  ]
  }
 }
