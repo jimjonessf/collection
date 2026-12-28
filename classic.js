@@ -280,8 +280,10 @@ function normGenres(a){
   const normCat = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   const keep = new Map();
   [...ALBUMS].sort((x,y) => (x.acquired||'9').localeCompare(y.acquired||'9') || x.id.localeCompare(y.id)).forEach(a => {
-    const id = normCat(a.catno) || (a.discogs ? 'D' + a.discogs.replace(/\D+/g, ' ').trim().split(' ')[0] : 'T' + titleKey(a.title));
-    const key = `${mediaLabel(a)}|${titleKey(a.artist)}|${id}`;
+    const dg = /\/(?:release|master)\/(\d+)/.exec(a.discogs || '');   // a Discogs search link has no release number: go by the title (Dec 27: Post and Homogenic were merged)
+    const cat = /^(NONE|NA|UNKNOWN)$/.test(normCat(a.catno)) ? '' : normCat(a.catno);   // "none" is not a catalog number (it hid Bukue One and two KFOG CDs)
+    const id = cat || (dg ? 'D' + dg[1] : 'T' + titleKey(a.title));
+    const key = `${mediaLabel(a)}|${titleKey(a.artist)}|${id}` + (/^various/i.test(a.artist) ? '|' + titleKey(a.title) : '');   // compilations in a series can share a catalog number
     const first = keep.get(key);
     if (!first) return keep.set(key, a);
     ['cover','spAlbum','discogs','released','wiki','about','label','vinylColor'].forEach(f => { if (!first[f] && a[f]) first[f] = a[f]; });
