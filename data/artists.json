@@ -51889,5 +51889,47 @@
     "title": "Big Disgrace"
    }
   ]
+ },
+ "Caravan Palace": {
+  "name": "Caravan Palace",
+  "wiki_url": "https://en.wikipedia.org/wiki/Caravan_Palace",
+  "summary": "French electro swing band from Paris, formed in 2005, who mix 1930s Gypsy jazz and swing with house, hip hop and electronic dance music. Singer Zoé Colotis fronts a lineup of violin, clarinet, trombone, double bass, guitar and turntables.",
+  "studio_albums": [
+   {
+    "year": 2008,
+    "title": "Caravan Palace"
+   },
+   {
+    "year": 2012,
+    "title": "Panic"
+   },
+   {
+    "year": 2015,
+    "title": "<I°_°I>"
+   },
+   {
+    "year": 2019,
+    "title": "Chronologic"
+   },
+   {
+    "year": 2024,
+    "title": "Gangbusters Melody Club"
+   }
+  ]
+ },
+ "The Last Dinner Party": {
+  "name": "The Last Dinner Party",
+  "wiki_url": "https://en.wikipedia.org/wiki/The_Last_Dinner_Party",
+  "summary": "London five-piece formed in 2020, known for theatrical, baroque-flavored art rock and period-costume staging. Their debut Prelude to Ecstasy (2024) went to No. 1 in the UK, and they won the BRIT Award for Rising Star that year.",
+  "studio_albums": [
+   {
+    "year": 2024,
+    "title": "Prelude to Ecstasy"
+   },
+   {
+    "year": 2025,
+    "title": "From the Pyre"
+   }
+  ]
  }
 }
