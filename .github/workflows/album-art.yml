@@ -38,12 +38,15 @@ jobs:
         run: |
           git config user.name "The Collection album art"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add album_art_editions.json
-          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
-          git commit -m "Album art editions"
-          # the site may have been published while this ran: add the results on top of the newest version, then save
+          cp album_art_editions.json /tmp/ours.json
+          # the site may have been published, or another run may have saved, while this ran: start from the newest
+          # version and add this run's results to it (both keep everything; this run's picks win where they differ)
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 -c "import json,os; p='album_art_editions.json'; t=json.load(open(p)) if os.path.exists(p) else {}; t.update(json.load(open('/tmp/ours.json'))); json.dump(t,open(p,'w'),ensure_ascii=False,separators=(',',':'))"
+            git add album_art_editions.json
+            if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+            git commit -q -m "Album art editions" && git push origin HEAD:main && exit 0
             echo "Saving didn't work (try $i), trying again in 20 seconds"; sleep 20
           done
           exit 1
