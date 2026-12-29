@@ -51863,5 +51863,31 @@
     "title": "Decision Time"
    }
   ]
+ },
+ "The Power Station": {
+  "name": "The Power Station",
+  "wiki_url": "https://en.wikipedia.org/wiki/The_Power_Station_(band)",
+  "summary": "British-American supergroup formed in 1984 by singer Robert Palmer, Duran Duran's John Taylor and Andy Taylor, and Chic drummer Tony Thompson, with Chic's Bernard Edwards producing. Their 1985 debut gave them hits with \"Some Like It Hot\" and a cover of T. Rex's \"Get It On (Bang a Gong)\".",
+  "studio_albums": [
+   {
+    "year": 1985,
+    "title": "The Power Station"
+   },
+   {
+    "year": 1996,
+    "title": "Living in Fear"
+   }
+  ]
+ },
+ "Haute & Freddy": {
+  "name": "Haute & Freddy",
+  "wiki_url": "",
+  "summary": "Los Angeles duo of singer-songwriter Michelle Buzz (\"Haute\") and producer Lance Shipp (\"Freddy\"), making theatrical, dark-edged synth-pop. Big Disgrace (2026) is their debut album.",
+  "studio_albums": [
+   {
+    "year": 2026,
+    "title": "Big Disgrace"
+   }
+  ]
  }
 }
