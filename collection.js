@@ -484,6 +484,11 @@ const CD_STYLE = 'background:' + [
   'radial-gradient(circle,transparent 0 69.4%,rgba(110,116,122,.65) 69.6% 70.7%,transparent 70.8%)',
   'repeating-radial-gradient(circle,transparent 0 2px,rgba(255,255,255,.09) 2px 3px)',
   'conic-gradient(#cfd2d6,#f4f5f7 12%,#b3b7bd 25%,#eceef1 38%,#c0c4c9 50%,#f7f7f9 62%,#b2b6bb 75%,#e6e8eb 88%,#cfd2d6)'].join(',');
+// Splatter: ~40 fixed dots spread over the playing surface (including the right edge that shows beside the sleeve)
+const SPLAT_DOTS = (() => { let k = 7; const rnd = () => (k = (k * 16807) % 2147483647) / 2147483647, out = [];
+  while (out.length < 42){ const ang = rnd() * Math.PI * 2, rad = 17 + rnd() * 29, r = 0.8 + rnd() * rnd() * 3.2;
+    out.push([+(50 + Math.cos(ang) * rad).toFixed(1), +(50 + Math.sin(ang) * rad).toFixed(1), +r.toFixed(1)]); }
+  return out; })();
 function discStyle(a){
   if (!hasVinyl(a)) return CD_STYLE;
   const look = vinylLook(a.vinylColor);
@@ -502,8 +507,7 @@ function discStyle(a){
   const base = look.style === 'split' ? `linear-gradient(90deg,${c1} 50%,${c2} 50%)`
     : look.style === 'marble' ? `conic-gradient(from 20deg,${c1},${c2} 18%,${c1} 31%,${c2} 47%,${c1} 63%,${c2} 80%,${c1})`
     : look.style === 'splatter' ? (() => { const sp = look.colors.slice(1).length ? look.colors.slice(1) : ['#151515'];
-        const dots = [[30,35,4],[68,28,3],[62,70,5],[26,72,2.5],[78,52,2.5],[44,84,3],[50,22,2]];
-        return dots.map(([x,y,r],i) => `radial-gradient(circle at ${x}% ${y}%,${alpha(sp[i % sp.length],1)} 0 ${r}%,transparent ${r+1}%)`).join(',') + `,${c1}`; })()
+        return SPLAT_DOTS.map(([x,y,r],i) => `radial-gradient(circle at ${x}% ${y}%,${alpha(sp[i % sp.length],1)} 0 ${r}%,transparent ${r+1}%)`).join(',') + `,${c1}`; })()
     : c1;
   return layers(base);
 }
