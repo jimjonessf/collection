@@ -87,7 +87,7 @@ const PAREN = /\s*[\(\[](?![^\)\]]*taylor)[^\)\]]*[\)\]]/gi;
 const NEWREL_SKIP = { 'U2': ['Denver 117'] };   // Nov 21
 const NEWREL = (() => { try { return (window.__COLLECTION_DATA && window.__COLLECTION_DATA.newrel) || {}; } catch (e) { return {}; } })();
 // artists shown on one combined page (the same list as postfix.py's KEY): their new releases go to that page too
-const ARTIST_ALIAS = { 'The Ahmad Jamal Trio':'Ahmad Jamal', 'Ahmad Jamal Trio':'Ahmad Jamal', 'The Ahmad Jamal Quintet':'Ahmad Jamal', 'Haute and Freddy':'Haute & Freddy' };
+const ARTIST_ALIAS = { 'The Ahmad Jamal Trio':'Ahmad Jamal', 'Ahmad Jamal Trio':'Ahmad Jamal', 'The Ahmad Jamal Quintet':'Ahmad Jamal', 'Haute and Freddy':'Haute & Freddy', 'Bruce Springsteen & The E Street Band':'Bruce Springsteen', 'Bruce Springsteen And The E Street Band':'Bruce Springsteen', 'Bruce Springsteen and the E Street Band':'Bruce Springsteen' };
 {
   const L = NEWREL.albums || {};
   for (const [from, to] of Object.entries(ARTIST_ALIAS)) if (L[from]) { L[to] = [...(L[to] || []), ...L[from].filter(n => !(L[to] || []).some(m => m.title === n.title))]; delete L[from]; }
@@ -308,8 +308,9 @@ function normGenres(a){
 // one artist page and one discography for an artist's duets / band credits ("Willie Nelson & Ray Price" -> Willie Nelson)
 const ARTIST_GROUP = { 'Willie Nelson & Ray Price':'Willie Nelson', 'Waylon Jennings & Willie Nelson':'Willie Nelson', 'Willie Nelson & Family':'Willie Nelson',
   'The Ahmad Jamal Trio':'Ahmad Jamal', 'Ahmad Jamal Trio':'Ahmad Jamal', 'The Ahmad Jamal Quintet':'Ahmad Jamal',
-  'Haute and Freddy':'Haute & Freddy', 'Prince & The New Power Generation':'Prince', 'Prince And The Revolution':'Prince', 'Prince & The Revolution':'Prince', 'Prince and The Revolution':'Prince' };   // Dec 27
-const groupKey = n => ARTIST_GROUP[n] || n;
+  'Haute and Freddy':'Haute & Freddy', 'Prince & The New Power Generation':'Prince', 'Bruce Springsteen & The E Street Band':'Bruce Springsteen', 'Bruce Springsteen And The E Street Band':'Bruce Springsteen', 'Bruce Springsteen and the E Street Band':'Bruce Springsteen', 'Bruce Springsteen & the E Street Band':'Bruce Springsteen', 'Prince And The Revolution':'Prince', 'Prince & The Revolution':'Prince', 'Prince and The Revolution':'Prince' };   // Dec 27
+const GROUP_LC = Object.fromEntries(Object.entries(ARTIST_GROUP).map(([k, v]) => [k.toLowerCase(), v]));   // "and"/"&" and capital letters vary
+const groupKey = n => ARTIST_GROUP[n] || GROUP_LC[String(n || '').toLowerCase()] || n;
 ALBUMS.forEach(a => { a.aslug = slug(groupKey(a.artist)); a.decade = decadeOf(a.year); a.type = normType(a.type); normGenres(a); });
 // Each album shows only its own genres and styles (from its own Discogs release); nothing is shared across an artist's albums.
 const num = n => Math.round(n).toLocaleString('en-US');   // whole numbers with commas: 1,234
