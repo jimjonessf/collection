@@ -51931,5 +51931,95 @@
     "title": "From the Pyre"
    }
   ]
+ },
+ "Noah Kahan": {
+  "name": "Noah Kahan",
+  "wiki_url": "https://en.wikipedia.org/wiki/Noah_Kahan",
+  "summary": "American singer-songwriter from Strafford, Vermont, whose folk-pop songs draw on New England small-town life and mental health. His third album, Stick Season (2022), and its title track made him a major star, and he was nominated for Best New Artist at the 2024 Grammys.",
+  "studio_albums": [
+   {
+    "year": 2019,
+    "title": "Busyhead"
+   },
+   {
+    "year": 2021,
+    "title": "I Was / I Am"
+   },
+   {
+    "year": 2022,
+    "title": "Stick Season"
+   }
+  ]
+ },
+ "Guns N' Roses": {
+  "name": "Guns N' Roses",
+  "wiki_url": "https://en.wikipedia.org/wiki/Guns_N%27_Roses",
+  "summary": "Hard rock band formed in Los Angeles in 1985. Their debut Appetite for Destruction (1987) is the best-selling debut album in the US, with the No. 1 hit \"Sweet Child o' Mine\". Axl Rose, Slash and Duff McKagan reunited in 2016 for one of the highest-grossing tours ever.",
+  "studio_albums": [
+   {
+    "year": 1987,
+    "title": "Appetite for Destruction"
+   },
+   {
+    "year": 1988,
+    "title": "G N' R Lies",
+    "type": "EP"
+   },
+   {
+    "year": 1991,
+    "title": "Use Your Illusion I"
+   },
+   {
+    "year": 1991,
+    "title": "Use Your Illusion II"
+   },
+   {
+    "year": 1993,
+    "title": "\"The Spaghetti Incident?\""
+   },
+   {
+    "year": 2008,
+    "title": "Chinese Democracy"
+   }
+  ]
+ },
+ "Cocteau Twins": {
+  "name": "Cocteau Twins",
+  "wiki_url": "https://en.wikipedia.org/wiki/Cocteau_Twins",
+  "summary": "Scottish band formed in Grangemouth in 1979, defined by Elizabeth Fraser's soaring, often wordless vocals and Robin Guthrie's shimmering guitars. Signed to 4AD, they helped invent dream pop; Simon Raymonde joined on bass in 1983, before Treasure.",
+  "studio_albums": [
+   {
+    "year": 1982,
+    "title": "Garlands"
+   },
+   {
+    "year": 1983,
+    "title": "Head over Heels"
+   },
+   {
+    "year": 1984,
+    "title": "Treasure"
+   },
+   {
+    "year": 1986,
+    "title": "Victorialand"
+   },
+   {
+    "year": 1988,
+    "title": "Blue Bell Knoll"
+   },
+   {
+    "year": 1990,
+    "title": "Heaven or Las Vegas"
+   },
+   {
+    "year": 1993,
+    "title": "Four-Calendar Café"
+   },
+   {
+    "year": 1996,
+    "title": "Milk & Kisses"
+   }
+  ]
  }
 }

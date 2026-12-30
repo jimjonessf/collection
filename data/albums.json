@@ -220592,5 +220592,702 @@
   "vinylColor": "Amber Translucent",
   "medium": "Vinyl",
   "rpm": "33"
+ },
+ {
+  "id": "ALB1301",
+  "artist": "Noah Kahan",
+  "title": "Busyhead",
+  "year": 2019,
+  "label": "Republic Records",
+  "catno": "B0030162-01",
+  "edition": "Original",
+  "reissue": "",
+  "type": "Debut Studio Album",
+  "personnel": [
+   "Noah Kahan – vocals, guitar",
+   "Joel Little – bass, keyboards, percussion, guitar, vocals, piano",
+   "Todd Clark – vocals, guitar, keyboards, percussion"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/13781167-Noah-Kahan-Busyhead",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Indie Pop",
+   "Acoustic"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1301.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "False Confidence",
+    "d": "3:43",
+    "sp": "7nDFTHHwfe32a8qdp9XqPy",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "Mess",
+    "d": "3:33",
+    "sp": "1BlQWQgGP84r4GYUVty4Ar",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "Hurt Somebody",
+    "d": "2:47",
+    "sp": "2Zg0aB5oVQlbQE1vzQmIIY",
+    "src": "Your label"
+   },
+   {
+    "p": "A4",
+    "t": "Young Blood",
+    "d": "3:28",
+    "sp": "5ngcqrs4Xq915GUqNtNNr5",
+    "src": "Your label"
+   },
+   {
+    "p": "A5",
+    "t": "Busyhead",
+    "d": "4:14",
+    "sp": "2rh74erKixxVL5jybdahEd",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Cynic",
+    "d": "3:28",
+    "sp": "6IW6mD0OrfYXXkTgdLBQ83",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "Save Me",
+    "d": "2:58",
+    "sp": "6e9NA7CWZwoT6V2c91fw8q",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "Sink",
+    "d": "3:45",
+    "sp": "3lTxG17fsMrjrNkTNJ9NaZ",
+    "src": "Your label"
+   },
+   {
+    "p": "B4",
+    "t": "Tidal",
+    "d": "3:34",
+    "sp": "2DPI5lHpb0wmjaL222fPdF",
+    "src": "Your label"
+   },
+   {
+    "p": "B5",
+    "t": "Carlo's Song",
+    "d": "3:54",
+    "sp": "7qjCmoM2kKXAt2QIPhLVIg",
+    "src": "Your label"
+   }
+  ],
+  "released": "2019",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Noah Kahan",
+  "spAlbum": "3DNQrMjvVGiueVrj1qquJd",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "yellow",
+   "faces"
+  ]
+ },
+ {
+  "id": "ALB1302",
+  "artist": "Adele",
+  "title": "21",
+  "year": 2011,
+  "label": "XL Recordings",
+  "catno": "XL1138LP",
+  "edition": "Reissue",
+  "reissue": 2024,
+  "type": "2nd Studio Album",
+  "personnel": [
+   "Adele Adkins – lead vocals",
+   "Jerrod Bettis, Chris Dave – drums",
+   "Neil Cowley, James Poyser – piano",
+   "Paul Epworth – bass, guitar, percussion, vocals",
+   "Stephanie Bennett – harp",
+   "David Hidalgo – accordion, banjo",
+   "Smokey Hormel, Matt Sweeney – guitar",
+   "Pino Palladino – bass"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/31206463-Adele-21",
+  "genres": [
+   "Funk / Soul",
+   "Blues",
+   "Pop"
+  ],
+  "styles": [
+   "Soul",
+   "Pop Rock",
+   "Ballad"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1302.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Rolling In The Deep",
+    "d": "3:48",
+    "sp": "1c8gk2PeTE04A1pIDH9YMk",
+    "src": "Spotify"
+   },
+   {
+    "p": "A2",
+    "t": "Rumor Has It",
+    "d": "3:43",
+    "sp": "2A73XBDBQgmdXO8VsXPWIs",
+    "src": "Spotify"
+   },
+   {
+    "p": "A3",
+    "t": "Turning Tables",
+    "d": "4:10",
+    "sp": "4oy98QoABnGKpvapDkI525",
+    "src": "Spotify"
+   },
+   {
+    "p": "A4",
+    "t": "Don't You Remember",
+    "d": "4:03",
+    "sp": "4RyjMERDcCJHTkFpXzgUw4",
+    "src": "Spotify"
+   },
+   {
+    "p": "A5",
+    "t": "Set Fire To The Rain",
+    "d": "4:03",
+    "sp": "73CMRj62VK8nUS4ezD2wvi",
+    "src": "Spotify"
+   },
+   {
+    "p": "A6",
+    "t": "He Won't Go",
+    "d": "4:38",
+    "sp": "3uVsdnIglL7aTjm8X08J0M",
+    "src": "Spotify"
+   },
+   {
+    "p": "B1",
+    "t": "Take It All",
+    "d": "3:48",
+    "sp": "08YJEcxGtYXwCGqXMZDiyQ",
+    "src": "Spotify"
+   },
+   {
+    "p": "B2",
+    "t": "I'll Be Waiting",
+    "d": "4:01",
+    "sp": "5AKAyMEL5LqCkafztPdBSI",
+    "src": "Spotify"
+   },
+   {
+    "p": "B3",
+    "t": "One And Only",
+    "d": "5:48",
+    "sp": "43dcCpx19I0R4zLr4KH1UC",
+    "src": "Spotify"
+   },
+   {
+    "p": "B4",
+    "t": "Lovesong",
+    "d": "5:16",
+    "sp": "7nm6DlSzzJTH1rk2e6EgJz",
+    "src": "Spotify"
+   },
+   {
+    "p": "B5",
+    "t": "Someone Like You",
+    "d": "4:45",
+    "sp": "1zwMYTA5nlNjZxYrvBB2pV",
+    "src": "Spotify"
+   }
+  ],
+  "released": "2011",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Adele",
+  "spAlbum": "0Lg1uZvI312TPqxNWShFXL",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "black_white",
+   "faces"
+  ]
+ },
+ {
+  "id": "ALB1303",
+  "artist": "The Strokes",
+  "title": "Is This It",
+  "year": 2001,
+  "label": "RCA",
+  "catno": "07863 68045-1",
+  "edition": "Reissue",
+  "reissue": 2014,
+  "type": "Debut Studio Album",
+  "personnel": [
+   "Julian Casablancas – vocals",
+   "Nick Valensi – guitar",
+   "Albert Hammond Jr. – guitar",
+   "Nikolai Fraiture – bass guitar",
+   "Fab Moretti – drums"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/6925275-The-Strokes-Is-This-It",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Indie Rock",
+   "Garage Rock"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1303.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Is This It",
+    "d": "2:34",
+    "sp": "0jBE7Fn78EAvmIs3dCd6GO",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "The Modern Age",
+    "d": "3:32",
+    "sp": "1420BGhbXGkIJtbtBlfpYE",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "Soma",
+    "d": "2:37",
+    "sp": "6gU7ohksNd6LsEJMWfDRhp",
+    "src": "Your label"
+   },
+   {
+    "p": "A4",
+    "t": "Barely Legal",
+    "d": "3:58",
+    "sp": "21Ay8Y9Pr91nSauPGtK6MW",
+    "src": "Your label"
+   },
+   {
+    "p": "A5",
+    "t": "Someday",
+    "d": "3:07",
+    "sp": "7hm4HTk9encxT0LYC0J6oI",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Alone, Together",
+    "d": "3:12",
+    "sp": "4UmJMAY5TqXPAnsDW1Mci7",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "Last Nite",
+    "d": "3:17",
+    "sp": "3SUusuA9jH1v6PVwtYMbdv",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "Hard To Explain",
+    "d": "3:47",
+    "sp": "0OM9ri37LIbPc9hffwsyb1",
+    "src": "Your label"
+   },
+   {
+    "p": "B4",
+    "t": "New York City Cops",
+    "d": "3:36",
+    "sp": "5g4cz7u4MrUTKDdo1TmABo",
+    "src": "Your label"
+   },
+   {
+    "p": "B5",
+    "t": "Trying Your Luck",
+    "d": "3:27",
+    "sp": "5KupfEBaVJwL7D2ZN0n1Q1",
+    "src": "Your label"
+   },
+   {
+    "p": "B6",
+    "t": "Take It Or Leave It",
+    "d": "3:16",
+    "sp": "0seTertVGvHrEJu7hlIWRq",
+    "src": "Your label"
+   }
+  ],
+  "released": "2001",
+  "wiki": "",
+  "about": "",
+  "artistKey": "The Strokes",
+  "spAlbum": "2k8KgmDp9oHrmu0MIj4XDE",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "orange"
+  ]
+ },
+ {
+  "id": "ALB1304",
+  "artist": "Guns N' Roses",
+  "title": "Appetite For Destruction",
+  "year": 1987,
+  "label": "Geffen Records",
+  "catno": "GHS 24148",
+  "edition": "Reissue",
+  "reissue": 2008,
+  "type": "Debut Studio Album",
+  "personnel": [
+   "W. Axl Rose – vocals, synthesizer, percussion",
+   "Slash – guitar",
+   "Izzy Stradlin – guitar, vocals, percussion",
+   "Duff \"Rose\" McKagan – bass, vocals",
+   "Steven Adler – drums"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/2060661-Guns-N-Roses-Appetite-For-Destruction",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1304.jpg",
+  "tracks": [
+   {
+    "p": "G1",
+    "t": "Welcome To The Jungle",
+    "d": "4:31",
+    "sp": "0G21yYKMZoHa30cYVi1iA8",
+    "src": "Your label"
+   },
+   {
+    "p": "G2",
+    "t": "It's So Easy",
+    "d": "3:23",
+    "sp": "58YL9Jo1T0wyijCOZWRmyL",
+    "src": "Spotify"
+   },
+   {
+    "p": "G3",
+    "t": "Nightrain",
+    "d": "4:26",
+    "sp": "7CBFRsUz1pz1cS12soVhih",
+    "src": "Your label"
+   },
+   {
+    "p": "G4",
+    "t": "Out Ta Get Me",
+    "d": "4:20",
+    "sp": "62pJJQjiTaTsFYFjDIYjYU",
+    "src": "Your label"
+   },
+   {
+    "p": "G5",
+    "t": "Mr. Brownstone",
+    "d": "3:46",
+    "sp": "65G4Ib3w7tgLjUkO5GseN0",
+    "src": "Your label"
+   },
+   {
+    "p": "G6",
+    "t": "Paradise City",
+    "d": "6:46",
+    "sp": "6eN1f9KNmiWEhpE2RhQqB5",
+    "src": "Your label"
+   },
+   {
+    "p": "R1",
+    "t": "My Michelle",
+    "d": "3:39",
+    "sp": "1NQPc9znr56Ci6f02HoLpg",
+    "src": "Your label"
+   },
+   {
+    "p": "R2",
+    "t": "Think About You",
+    "d": "3:50",
+    "sp": "4WPyOlL7E6ckUcCUzIKNJe",
+    "src": "Your label"
+   },
+   {
+    "p": "R3",
+    "t": "Sweet Child O' Mine",
+    "d": "5:55",
+    "sp": "7snQQk1zcKl8gZ92AnueZW",
+    "src": "Your label"
+   },
+   {
+    "p": "R4",
+    "t": "You're Crazy",
+    "d": "3:15",
+    "sp": "4WWUSzyxCUengfmWvKCdhR",
+    "src": "Your label"
+   },
+   {
+    "p": "R5",
+    "t": "Anything Goes",
+    "d": "3:25",
+    "sp": "4x1iqAZIrfetO4o45KHhcC",
+    "src": "Your label"
+   },
+   {
+    "p": "R6",
+    "t": "Rocket Queen",
+    "d": "6:13",
+    "sp": "0xaNdYwK8ZF3cHSjraQGC0",
+    "src": "Your label"
+   }
+  ],
+  "released": "1987",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Guns N' Roses",
+  "spAlbum": "28yHV3Gdg30AiB8h8em1eW",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "words"
+  ]
+ },
+ {
+  "id": "ALB1305",
+  "artist": "Bruce Springsteen",
+  "title": "Born To Run",
+  "year": 1975,
+  "label": "Columbia",
+  "catno": "88875014241",
+  "edition": "Reissue",
+  "reissue": 2022,
+  "type": "3rd Studio Album",
+  "personnel": [
+   "Bruce Springsteen – vocals, guitar, harmonica",
+   "E Street Band:",
+   "Roy Bittan – piano, organ, glockenspiel, harpsichord, vocals",
+   "Clarence Clemons – saxophones",
+   "Garry Tallent – bass",
+   "Max Weinberg – drums"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/24858233-Bruce-Springsteen-Born-To-Run",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Classic Rock"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1305.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Thunder Road",
+    "d": "4:49",
+    "sp": "56lhDZNQ5J47aog6mGKeGk",
+    "src": "Spotify"
+   },
+   {
+    "p": "A2",
+    "t": "Tenth Avenue Freeze-Out",
+    "d": "3:11",
+    "sp": "4Gmdm6oRVwJgsM8gYnwRoE",
+    "src": "Spotify"
+   },
+   {
+    "p": "A3",
+    "t": "Night",
+    "d": "3:01",
+    "sp": "305AMS2fhp16LoYxKiYsXF",
+    "src": "Spotify"
+   },
+   {
+    "p": "A4",
+    "t": "Backstreets",
+    "d": "6:32",
+    "sp": "4cKJsZuzbNBpdxeMC9pBQG",
+    "src": "Spotify"
+   },
+   {
+    "p": "B1",
+    "t": "Born To Run",
+    "d": "4:30",
+    "sp": "6hTcuIQa0sxrrByu9wTD7s",
+    "src": "Spotify"
+   },
+   {
+    "p": "B2",
+    "t": "She's The One",
+    "d": "4:30",
+    "sp": "5St2IxnaIYOPflaomWB3Pz",
+    "src": "Spotify"
+   },
+   {
+    "p": "B3",
+    "t": "Meeting Across The River",
+    "d": "3:19",
+    "sp": "22wGmrE8HQZHvHC44n7Htm",
+    "src": "Spotify"
+   },
+   {
+    "p": "B4",
+    "t": "Jungleland",
+    "d": "9:33",
+    "sp": "3R2q3FCnNIw2XhuEbYtYk6",
+    "src": "Spotify"
+   }
+  ],
+  "released": "1975",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Bruce Springsteen",
+  "spAlbum": "43YIoHKSrEw2GJsWmhZIpu",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "black_white"
+  ]
+ },
+ {
+  "id": "ALB1306",
+  "artist": "Cocteau Twins",
+  "title": "Treasure",
+  "year": 1984,
+  "label": "4AD",
+  "catno": "CAD 3710",
+  "edition": "Reissue",
+  "reissue": 2018,
+  "type": "3rd Studio Album",
+  "personnel": [
+   "Elizabeth Fraser – vocals",
+   "Robin Guthrie – guitar, keyboards",
+   "Simon Raymonde – bass"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/11703605-Cocteau-Twins-Treasure",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Ethereal",
+   "Dream Pop"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1306.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Ivo",
+    "d": "3:53",
+    "sp": "7anJBerQqBKIbbKvLf9eAq",
+    "src": "Spotify"
+   },
+   {
+    "p": "A2",
+    "t": "Lorelei",
+    "d": "3:43",
+    "sp": "1ZnXuijpwEBjhNxpEnb8WH",
+    "src": "Spotify"
+   },
+   {
+    "p": "A3",
+    "t": "Beatrix",
+    "d": "3:12",
+    "sp": "00kG2B5W9MQYdPxrICYhNg",
+    "src": "Spotify"
+   },
+   {
+    "p": "A4",
+    "t": "Persephone",
+    "d": "4:20",
+    "sp": "05qq2YTWLzDSiIUiiKozWh",
+    "src": "Spotify"
+   },
+   {
+    "p": "A5",
+    "t": "Pandora",
+    "d": "5:35",
+    "sp": "2Vqi1Si1dQjMtAZ79UreqL",
+    "src": "Spotify"
+   },
+   {
+    "p": "B1",
+    "t": "Amelia",
+    "d": "3:32",
+    "sp": "4ntp2q3gyTuegfrlwVFngJ",
+    "src": "Spotify"
+   },
+   {
+    "p": "B2",
+    "t": "Aloysius",
+    "d": "3:27",
+    "sp": "4LHaWbM9P8WR2Ypcw2aeEq",
+    "src": "Spotify"
+   },
+   {
+    "p": "B3",
+    "t": "Cicely",
+    "d": "3:30",
+    "sp": "4ozN7zR5VaSXkm6wbQtWwA",
+    "src": "Spotify"
+   },
+   {
+    "p": "B4",
+    "t": "Otterley",
+    "d": "4:04",
+    "sp": "5GO0qzKdvndy7g9r0iKEDz",
+    "src": "Spotify"
+   },
+   {
+    "p": "B5",
+    "t": "Donimo",
+    "d": "6:19",
+    "sp": "3Lf7TZurgJF7PexdrE5TOf",
+    "src": "Spotify"
+   }
+  ],
+  "released": "1984",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Cocteau Twins",
+  "spAlbum": "7pBPB9vwqCMLKNmUCK4k62",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "blue"
+  ]
  }
 ]
