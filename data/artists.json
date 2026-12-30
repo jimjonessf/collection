@@ -52021,5 +52021,71 @@
     "title": "Milk & Kisses"
    }
   ]
+ },
+ "Sufjan Stevens": {
+  "name": "Sufjan Stevens",
+  "wiki_url": "https://en.wikipedia.org/wiki/Sufjan_Stevens",
+  "summary": "American singer-songwriter and multi-instrumentalist from Detroit, known for intricate orchestral folk and electronic albums. Illinois (2005), from his tongue-in-cheek plan to record an album for each US state, is his best-known record; his song \"Mystery of Love\" from Call Me by Your Name earned an Oscar nomination.",
+  "studio_albums": [
+   {
+    "year": 2000,
+    "title": "A Sun Came"
+   },
+   {
+    "year": 2001,
+    "title": "Enjoy Your Rabbit"
+   },
+   {
+    "year": 2003,
+    "title": "Michigan"
+   },
+   {
+    "year": 2004,
+    "title": "Seven Swans"
+   },
+   {
+    "year": 2005,
+    "title": "Illinois"
+   },
+   {
+    "year": 2010,
+    "title": "The Age of Adz"
+   },
+   {
+    "year": 2015,
+    "title": "Carrie & Lowell"
+   },
+   {
+    "year": 2020,
+    "title": "The Ascension"
+   },
+   {
+    "year": 2023,
+    "title": "Javelin"
+   }
+  ]
+ },
+ "Hiatus Kaiyote": {
+  "name": "Hiatus Kaiyote",
+  "wiki_url": "https://en.wikipedia.org/wiki/Hiatus_Kaiyote",
+  "summary": "Australian future-soul band from Melbourne, formed in 2011 and fronted by singer-guitarist Nai Palm. Their mix of neo soul, jazz, funk and psychedelia has earned several Grammy nominations, and their songs have been sampled by Drake, Kendrick Lamar and Beyoncé.",
+  "studio_albums": [
+   {
+    "year": 2012,
+    "title": "Tawk Tomahawk"
+   },
+   {
+    "year": 2015,
+    "title": "Choose Your Weapon"
+   },
+   {
+    "year": 2021,
+    "title": "Mood Valiant"
+   },
+   {
+    "year": 2024,
+    "title": "Love Heart Cheat Code"
+   }
+  ]
  }
 }

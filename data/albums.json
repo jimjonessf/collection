@@ -221289,5 +221289,459 @@
   "ct": [
    "blue"
   ]
+ },
+ {
+  "id": "ALB1307",
+  "artist": "Sufjan Stevens",
+  "title": "Illinois",
+  "year": 2005,
+  "label": "Asthmatic Kitty Records",
+  "catno": "AKR 014",
+  "edition": "Reissue",
+  "reissue": 2016,
+  "type": "5th Studio Album",
+  "personnel": [
+   "Sufjan Stevens – guitar, piano, bass, drums, oboe, saxophone, flute, banjo, glockenspiel, accordion, vibraphone, recorders, sleigh bells, shakers, tambourine, triangle, electronic organ, vocals",
+   "The Illinoisemaker Choir – vocals",
+   "James McAlister – drums",
+   "Katrina Kerns – vocals",
+   "Craig Montoro – trumpet"
+  ],
+  "discs": "2",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/11076713-Sufjan-Stevens-Illinois",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Indie Pop",
+   "Chamber Pop"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1307.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Concerning The UFO Sighting Near Highland, Illinois",
+    "d": "2:08",
+    "sp": "2BjRhZ2IJmsO1GRquNldsP",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "The Black Hawk War, Or, How To Demolish An Entire Civilization And Still Feel Good About Yourself In The Morning, Or, We Apologize For The Inconvenience But You're Going To Have To Leave Now, Or, \"I Have Fought The Big Knives And Will Continue To Fight Them Until They Are Off Our Lands!\"",
+    "d": "2:17",
+    "sp": "4LyO99BhEMAyVGe4J5genE",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "Come On! Feel The Illinoise! Part I: The World's Columbian Exposition Part II: Carl Sandburg Visits Me In A Dream",
+    "d": "6:49",
+    "sp": "3vbxQpZdIXJ3oALBd8OyQ6",
+    "src": "Your label"
+   },
+   {
+    "p": "A4",
+    "t": "John Wayne Gacy, Jr.",
+    "d": "3:22",
+    "sp": "2R3g9k14OAcUzZYwo90Tx6",
+    "src": "Your label"
+   },
+   {
+    "p": "A5",
+    "t": "Jacksonville",
+    "d": "5:29",
+    "sp": "7iYaPj3pAQ3UJrSmYZChYY",
+    "src": "Your label"
+   },
+   {
+    "p": "A6",
+    "t": "A Short Reprise For Mary Todd, Who Went Insane, But For Very Good Reasons",
+    "d": "0:48",
+    "sp": "6hfxGStZ4L3IBvRaCqmPQc",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Decatur, Or, Round Of Applause For Your Stepmother!",
+    "d": "3:07",
+    "sp": "5PrrtlnYNokmpECpZtQhVO",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "One Last \"Whoo-Hoo!\" For The Pullman",
+    "d": "0:06",
+    "sp": "5bve8lKmi1CafK0olcfU0l",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "Chicago",
+    "d": "6:09",
+    "sp": "1yupbrI7ROhigIHpQBevPh",
+    "src": "Your label"
+   },
+   {
+    "p": "B4",
+    "t": "Casimir Pulaski Day",
+    "d": "5:57",
+    "sp": "53TIOhzNpRpl8xKdscSQSv",
+    "src": "Your label"
+   },
+   {
+    "p": "B5",
+    "t": "To The Workers Of The Rock River Valley Region, I Have An Idea Concerning Your Predicament",
+    "d": "1:43",
+    "sp": "4nHnXZfr4IdxYgmYkH8ivZ",
+    "src": "Your label"
+   },
+   {
+    "p": "C1",
+    "t": "The Man Of Metropolis Steals Our Hearts",
+    "d": "6:26",
+    "sp": "0kyZp51e1snCfUtDJlXVhq",
+    "src": "Your label"
+   },
+   {
+    "p": "C2",
+    "t": "Prairie Fire That Wanders About",
+    "d": "2:14",
+    "sp": "6VwLJAvYv7oUVKMAvC46sH",
+    "src": "Your label"
+   },
+   {
+    "p": "C3",
+    "t": "A Conjunction Of Drones Simulating The Way In Which Sufjan Stevens Has An Existential Crisis In The Great Godfrey Maze",
+    "d": "0:20",
+    "sp": "4a82CKrAXdeHFJPTwEuEm8",
+    "src": "Your label"
+   },
+   {
+    "p": "C4",
+    "t": "The Predatory Wasp Of The Palisades Is Out To Get Us!",
+    "d": "5:30",
+    "sp": "4wFBbeR03fah9nwy0isyO8",
+    "src": "Your label"
+   },
+   {
+    "p": "C5",
+    "t": "They Are Night Zombies!! They Are Neighbors!! They Have Come Back From The Dead!! Ahhhh!",
+    "d": "5:17",
+    "sp": "6pvwYMVs13EJ8jj4LMX0aV",
+    "src": "Your label"
+   },
+   {
+    "p": "C6",
+    "t": "Let's Hear That String Part Again, Because I Don't Think They Heard It All The Way Out In Bushnell",
+    "d": "0:41",
+    "sp": "6dZms5gdDcCFvfuBzGPRDH",
+    "src": "Your label"
+   },
+   {
+    "p": "C7",
+    "t": "In This Temple As In The Hearts Of Man For Whom He Saved The Earth",
+    "d": "0:35",
+    "sp": "4AXlxpofniQO0rJrXuc3U5",
+    "src": "Your label"
+   },
+   {
+    "p": "D1",
+    "t": "The Seer's Tower",
+    "d": "4:10",
+    "sp": "4tcxg3xWf4y0V6mTt1VSFo",
+    "src": "Your label"
+   },
+   {
+    "p": "D2",
+    "t": "The Tallest Man, The Broadest Shoulders Part I: The Great Frontier Part II: Come To Me Only With Playthings Now",
+    "d": "7:13",
+    "sp": "5LLa7Xb6xfRVpRXgjyevvM",
+    "src": "Your label"
+   },
+   {
+    "p": "D3",
+    "t": "Riffs And Variations On A Single Note For Jelly Roll, Earl Hines, Louis Armstrong, Baby Dodds, And The King Of Swing, To Name A Few",
+    "d": "0:47",
+    "sp": "0Hq2ZhF4uuDJheQBfsXU4p",
+    "src": "Your label"
+   },
+   {
+    "p": "D4",
+    "t": "Out Of Egypt, Into The Great Laugh Of Mankind, And I Shake The Dirt From My Sandals As I Run",
+    "d": "4:28",
+    "sp": "3zFy1R0QhiT3YMXTxV0KRd",
+    "src": "Your label"
+   },
+   {
+    "p": "D5",
+    "t": "The Avalanche",
+    "d": "3:26",
+    "sp": "5qQXZq5CIYXLFv5E68UVRO",
+    "src": "Your label"
+   }
+  ],
+  "released": "2005",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Sufjan Stevens",
+  "spAlbum": "1pOl0KEC1iQnA6F0XxV4To",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "words",
+   "animal"
+  ]
+ },
+ {
+  "id": "ALB1308",
+  "artist": "Hiatus Kaiyote",
+  "title": "Love Heart Cheat Code",
+  "year": 2024,
+  "label": "Brainfeeder Records",
+  "catno": "BF144",
+  "edition": "Original",
+  "reissue": "",
+  "type": "4th Studio Album",
+  "personnel": [
+   "Nai Palm – vocals, guitar",
+   "Paul Bender – bass",
+   "Simon Mavin – keyboards",
+   "Perrin Moss – drums"
+  ],
+  "discs": "",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/31082909-Hiatus-Kaiyote-Love-Heart-Cheat-Code",
+  "genres": [
+   "Funk / Soul",
+   "Jazz",
+   "Electronic"
+  ],
+  "styles": [
+   "Neo Soul",
+   "Contemporary R&B"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1308.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Dreamboat",
+    "d": "2:11",
+    "sp": "7bjWAx2V9fC2rfb47FvtUY",
+    "src": "Spotify"
+   },
+   {
+    "p": "A2",
+    "t": "Telescope",
+    "d": "4:46",
+    "sp": "23OSfYuny7LLnWHtWVV3bs",
+    "src": "Spotify"
+   },
+   {
+    "p": "A3",
+    "t": "Make Friends",
+    "d": "4:54",
+    "sp": "4T00O9XarvvieIHifx1qO1",
+    "src": "Spotify"
+   },
+   {
+    "p": "A4",
+    "t": "BMO Is Beautiful",
+    "d": "0:41",
+    "sp": "3Lp44Io8aFqgKy1om9vCZe",
+    "src": "Spotify"
+   },
+   {
+    "p": "A5",
+    "t": "Everything's Beautiful",
+    "d": "2:50",
+    "sp": "2QxvLe1I66wUsvxO34TS0r",
+    "src": "Spotify"
+   },
+   {
+    "p": "A6",
+    "t": "Dimitri",
+    "d": "4:28",
+    "sp": "1a4uzwj1AaLhwWN8rUQxjg",
+    "src": "Spotify"
+   },
+   {
+    "p": "B1",
+    "t": "Longcat",
+    "d": "1:48",
+    "sp": "4GndOj8yctyxmd5Yx2v00m",
+    "src": "Spotify"
+   },
+   {
+    "p": "B2",
+    "t": "How To Meet Yourself",
+    "d": "3:17",
+    "sp": "0d6tfBzCCJTB8yO2pUu82A",
+    "src": "Spotify"
+   },
+   {
+    "p": "B3",
+    "t": "Love Heart Cheat Code",
+    "d": "4:33",
+    "sp": "5tQHT9IkBEqa6I027gchZh",
+    "src": "Spotify"
+   },
+   {
+    "p": "B4",
+    "t": "Cinnamon Temple",
+    "d": "3:21",
+    "sp": "6PzV5vEnJSng3LmZ23Y7DB",
+    "src": "Spotify"
+   },
+   {
+    "p": "B5",
+    "t": "White Rabbit",
+    "d": "3:34",
+    "sp": "4Ih7Ipvo31rGP4LbtoDUKP",
+    "src": "Spotify"
+   }
+  ],
+  "released": "2024",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Hiatus Kaiyote",
+  "spAlbum": "4JdePMYeuoe34rqQ1D19K0",
+  "vinylColor": "Blue",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "blue",
+   "naked"
+  ]
+ },
+ {
+  "id": "ALB1309",
+  "artist": "Tame Impala",
+  "title": "Lonerism",
+  "year": 2012,
+  "label": "Modular Recordings",
+  "catno": "MODVL161",
+  "edition": "Original",
+  "reissue": "",
+  "type": "2nd Studio Album",
+  "personnel": [
+   "Kevin Parker – production, recording; all vocals and instruments",
+   "Jay Watson – writer, piano and keys, drums",
+   "Melody Prochet – spoken word"
+  ],
+  "discs": "2",
+  "acquired": "2026-12-29",
+  "discogs": "https://www.discogs.com/release/3925637-Tame-Impala-Lonerism",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Indie Rock"
+  ],
+  "notes": "",
+  "cover": "covers/ALB1309.jpg",
+  "tracks": [
+   {
+    "p": "A1",
+    "t": "Be Above It",
+    "d": "3:21",
+    "sp": "2Gl1Qdx5Px5kVYe0PQoGI0",
+    "src": "Your label"
+   },
+   {
+    "p": "A2",
+    "t": "Endors Toi",
+    "d": "3:06",
+    "sp": "0YuePEX4KyfLIPMdNLPwgQ",
+    "src": "Your label"
+   },
+   {
+    "p": "A3",
+    "t": "Apocalypse Dreams",
+    "d": "5:56",
+    "sp": "7qU7vhCPKhkDiJYGoboISc",
+    "src": "Your label"
+   },
+   {
+    "p": "B1",
+    "t": "Mind Mischief",
+    "d": "4:31",
+    "sp": "6ewQE1dNPv9qqlnB1CxrvM",
+    "src": "Your label"
+   },
+   {
+    "p": "B2",
+    "t": "Music To Walk Home By",
+    "d": "5:12",
+    "sp": "0pJTrMWCiR0TuJ5FApIqrz",
+    "src": "Your label"
+   },
+   {
+    "p": "B3",
+    "t": "Why Won't They Talk To Me?",
+    "d": "4:46",
+    "sp": "6IM45SqAURH6PrvziDs1RQ",
+    "src": "Your label"
+   },
+   {
+    "p": "C1",
+    "t": "Feels Like We Only Go Backwards",
+    "d": "3:12",
+    "sp": "0LtOwyZoSNZKJWHqjzADpW",
+    "src": "Your label"
+   },
+   {
+    "p": "C2",
+    "t": "Keep On Lying",
+    "d": "5:53",
+    "sp": "2UYHP0RQqPFvue0Ygs5Amm",
+    "src": "Your label"
+   },
+   {
+    "p": "C3",
+    "t": "Elephant",
+    "d": "3:31",
+    "sp": "6qZjm61s6u8Ead9sWxCDro",
+    "src": "Your label"
+   },
+   {
+    "p": "D1",
+    "t": "She Just Won't Believe Me",
+    "d": "0:57",
+    "sp": "4Klyx5dYqZV9YefSecDwDv",
+    "src": "Your label"
+   },
+   {
+    "p": "D2",
+    "t": "Nothing That Has Happened So Far Has Been Anything We Could Control",
+    "d": "5:59",
+    "sp": "33JMMgxQKL3zJsZeMNC3gR",
+    "src": "Your label"
+   },
+   {
+    "p": "D3",
+    "t": "Sun's Coming Up",
+    "d": "5:20",
+    "sp": "7Jk2pg4g0c5rz5AfkEGMRp",
+    "src": "Your label"
+   }
+  ],
+  "released": "2012",
+  "wiki": "",
+  "about": "",
+  "artistKey": "Tame Impala",
+  "spAlbum": "3C2MFZ2iHotUQOSBzdSvM7",
+  "vinylColor": "",
+  "medium": "Vinyl",
+  "rpm": "33",
+  "ct": [
+   "green"
+  ]
  }
 ]
