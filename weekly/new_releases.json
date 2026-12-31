@@ -914,7 +914,7 @@
 "live": true,
 "mb": "5523590f-26a1-4a5d-9574-a644f845f319",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "2015-07-09 - Jazz Festival Montreux, Switzerland - l1 radio",
 "year": 2015
 },
@@ -923,7 +923,7 @@
 "live": true,
 "mb": "10fd8ac0-e82d-47d2-b6a8-0bbc477e4d75",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Roger Sherman Baldwin Park",
 "vchk": "2026-12-01",
 "year": 2017
@@ -942,7 +942,7 @@
 "live": true,
 "mb": "1e6e1238-d5fe-484d-9fa4-69a159d98d46",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Philadelphia Electric Factory",
 "vchk": "2026-12-01",
 "year": 2016
@@ -953,7 +953,7 @@
 "live": true,
 "mb": "c81d07f6-c574-46af-b385-7716b4f55e1d",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Lost Broadcast 1996",
 "year": 2016
 },
@@ -969,7 +969,7 @@
 "live": true,
 "mb": "5bd883cc-63e7-463f-9b20-6a5a65c2af56",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at London’s O2 Shepherd’s Bush Empire 2020",
 "vinyl": true,
 "year": 2020
@@ -987,6 +987,13 @@
 "sp": "2K21J8ZQ4ObeB4FNgm6Cff",
 "title": "Good Weather for Immaculate Conception",
 "year": 2026
+},
+{
+"date": "2026-10-09",
+"mb": "a760b5f1-c750-4f49-88ae-cff1a99638b5",
+"sp": "2K21J8ZQ4ObeB4FNgm6Cff",
+"title": "Good Weather for Immaculate Conception",
+"year": 2026
 }
 ],
 "Alice Cooper": [
@@ -994,7 +1001,7 @@
 "date": "2016-01-01",
 "mb": "6ade958b-c083-41c6-9534-1eb3ca7e83c5",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Pink Floyd’s Wish You Were Here Symphonic",
 "year": 2016
 },
@@ -1004,7 +1011,7 @@
 "live": true,
 "mb": "41a2dad4-8611-4e54-8c1d-7b62a031cfe3",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "School’s Out Live: The Los Angeles Forum, 17th June 1975",
 "year": 2017
 },
@@ -1022,7 +1029,7 @@
 "live": true,
 "mb": "dd43476b-bad0-4050-8134-01d4c6d120de",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1975-06-18: Great Western Forum, Inglewood, CA, USA",
 "year": 2017
 },
@@ -1032,7 +1039,7 @@
 "live": true,
 "mb": "f839bfea-2098-492b-978d-4eeec5d683db",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Inside Out Live 1979: Live Radio Broadcast",
 "year": 2018
 },
@@ -1051,7 +1058,7 @@
 "live": true,
 "mb": "3e4fa999-77fe-43b1-8115-3fc5d429e8cd",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live: Wendler Arena 1978",
 "year": 2018
 },
@@ -1060,7 +1067,7 @@
 "live": true,
 "mb": "ff164412-f126-4c36-a2bd-eb8412e1af4f",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Whiskey a Go Go 2011",
 "vchk": "2026-12-01",
 "year": 2020
@@ -1071,7 +1078,7 @@
 "live": true,
 "mb": "5dfe7650-ba9b-4e51-ae94-ce3b25adc5da",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "FM Broadcast May 1978",
 "year": 2020
 },
@@ -1081,7 +1088,7 @@
 "live": true,
 "mb": "6bdc81f5-45f5-482d-9510-38b2c7ed8fc8",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live From the Apollo Theatre Glasgow Feb 19.1982",
 "vinyl": true,
 "year": 2020
@@ -1137,7 +1144,7 @@
 "live": true,
 "mb": "bd849fa3-e24b-4dc1-abe8-9b2b5cb215ac",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Apple Music Live: Alicia Keys",
 "vchk": "2026-12-01",
 "year": 2022
@@ -1201,7 +1208,7 @@
 "live": true,
 "mb": "6ec5646e-5a52-4119-9bc0-4879acfc7a7a",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Playlist: The Very Best of America",
 "vchk": "2026-12-01",
 "year": 2016
@@ -1232,7 +1239,7 @@
 "live": true,
 "mb": "8d095eee-1066-45a0-98be-2e6760b401aa",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Hague 2004",
 "year": 2024
 },
@@ -1242,7 +1249,7 @@
 "live": true,
 "mb": "00b50315-3b0a-46e7-ae66-1ca747c70ac3",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Transmission Impossible",
 "year": 2025
 },
@@ -1252,7 +1259,7 @@
 "live": true,
 "mb": "db984b8e-57cc-46c8-99a6-07052291c1f1",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Summer Soul Festival",
 "year": 2026
 },
@@ -1262,7 +1269,7 @@
 "live": true,
 "mb": "777c87b9-1b80-4410-ba8b-eacded3b7204",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Germany (Official Radio Broadcast, 2004)",
 "year": 2026
 }
@@ -1288,7 +1295,7 @@
 "live": true,
 "mb": "993dea4b-df01-4f64-bdb8-05eb264e4c9e",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Halloween Meltdown 2022",
 "vchk": "2026-12-01",
 "year": 2022
@@ -1342,7 +1349,7 @@
 "live": true,
 "mb": "ce5ceab6-5913-41ea-812e-3f04795a561f",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "2018-07-01: TRNSMT Festival, Scotland",
 "year": 2018
 },
@@ -1359,7 +1366,7 @@
 "live": true,
 "mb": "d2850acf-28c8-423a-89d0-a85c800461c1",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Royal Albert Hall",
 "vinyl": true,
 "year": 2020
@@ -1378,7 +1385,7 @@
 "live": true,
 "mb": "baaaf0b1-cb06-4522-8a37-dc32b98e5efd",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "11-05-2022: Primavera Sound Festival, Sao Paulo, Brazil",
 "year": 2026
 }
@@ -1390,7 +1397,7 @@
 "live": true,
 "mb": "b8cd3850-ed1c-43d2-87c6-a410945b8a90",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Legendary FM Broadcasts: Les Festival de Jazz, Antibes, France 1st August 1970",
 "year": 2017
 },
@@ -1407,7 +1414,7 @@
 "date": "2017-11-10",
 "mb": "2a6fe3e3-5bb9-4a4d-84cc-b0fdbea921fb",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "A Brand New Me",
 "year": 2017
 },
@@ -1416,7 +1423,7 @@
 "live": true,
 "mb": "c9e37ada-d716-493c-91d4-6d4a6d3b320d",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live Montego Bay ’82",
 "vinyl": true,
 "year": 2018
@@ -1427,7 +1434,7 @@
 "live": true,
 "mb": "b7db9d31-026b-440f-aa23-902aaad3b28a",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Stockholm",
 "year": 2019
 },
@@ -1437,7 +1444,7 @@
 "live": true,
 "mb": "491ef57a-7bb6-44f4-a5e4-d5b3b0f69ce8",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Antibies",
 "year": 2021
 },
@@ -1447,7 +1454,7 @@
 "live": true,
 "mb": "037da9ea-9f54-49e0-a440-a00d71aafe01",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Taking Care Of Business (Live 1971)",
 "year": 2022
 },
@@ -1457,7 +1464,7 @@
 "live": true,
 "mb": "d9485416-c7ed-4451-bb39-5f1874091343",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Got a Feelin' (live Uniondale '73)",
 "year": 2023
 },
@@ -1467,7 +1474,7 @@
 "live": true,
 "mb": "aa27b19f-2135-4afd-a2da-4478af0fa2c3",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Montreux Jazz Festival, Switzerland, July ’71",
 "year": 2025
 }
@@ -1478,7 +1485,7 @@
 "date": "2015",
 "mb": "43df1313-cec1-445c-b80e-a9359ef0f3a1",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "At The Free Trade Hall 1961",
 "year": 2015
 },
@@ -1488,7 +1495,7 @@
 "live": true,
 "mb": "67705120-2cb2-40fc-92f3-ca475531e09e",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Holland 1958 / Newport 1959",
 "year": 2015
 },
@@ -1505,7 +1512,7 @@
 "date": "2016-06-12",
 "mb": "1edc4817-ede2-4712-b908-9eb8ccad22ea",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live In Moers 1976",
 "year": 2016
 },
@@ -1515,7 +1522,7 @@
 "live": true,
 "mb": "4cbe11d4-0922-4b15-9a77-30ed048d87c9",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Scheveningen 1958",
 "year": 2018
 },
@@ -1544,7 +1551,7 @@
 "live": true,
 "mb": "cccc448a-6b4f-451b-84a6-c56748a53c56",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "In Concert",
 "year": 2022
 },
@@ -1554,7 +1561,7 @@
 "live": true,
 "mb": "aabdf6aa-aff3-4d9a-baba-a3ae84350276",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "At the Jazz Workshop 1970",
 "vinyl": true,
 "year": 2023
@@ -1565,7 +1572,7 @@
 "live": true,
 "mb": "9f6f7f50-1264-4069-863d-87e46699a562",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Sanremo, 1963",
 "year": 2024
 },
@@ -1586,7 +1593,7 @@
 "live": true,
 "mb": "2e51b3b4-1f34-4f07-aa64-2d44b4f3fc5c",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Recorded Live At Montreux Jazz Festival - 1979",
 "year": 2016
 },
@@ -1596,7 +1603,7 @@
 "live": true,
 "mb": "50510f97-f959-4be4-929b-824e8be9052f",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Park West, Chicago, October 5th 1978 (Remastered, Live On Broadcasting)",
 "year": 2018
 },
@@ -1606,7 +1613,7 @@
 "live": true,
 "mb": "028f83a4-5ed8-419d-9ada-2ac7d29fa060",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live on Air Tonight",
 "year": 2022
 },
@@ -1616,7 +1623,7 @@
 "live": true,
 "mb": "cac0e766-4303-47ba-b004-d0a2da5e7f0f",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Amis Ensemble (Live)",
 "year": 2024
 },
@@ -1626,7 +1633,7 @@
 "live": true,
 "mb": "372eda15-cf1d-4c44-9df3-c0df9c09efb2",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "New York 1968 Radio Broadcast Recording",
 "year": 2024
 },
@@ -1645,7 +1652,7 @@
 "date": "2025",
 "mb": "000f88c9-6c3d-4c3f-86af-f892f4289d62",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Let The Good Times Roll In Berlin",
 "year": 2025
 },
@@ -1673,7 +1680,7 @@
 "date": "2015",
 "mb": "56dbe66a-5a04-4736-b7f3-7f317c7aa6e8",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Old Waldorf, San Francisco '82",
 "year": 2015
 },
@@ -1683,7 +1690,7 @@
 "live": true,
 "mb": "eb94a74a-16c8-355c-a5a9-e58d093fdc6a",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1982-10-20: Old Waldorf, San Francisco, CA, USA",
 "year": 2015
 },
@@ -1692,7 +1699,7 @@
 "live": true,
 "mb": "e10df6cb-7048-4b06-b4eb-e6fca3e730cd",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Lift Up Your Heads: San Francisco ’82",
 "vchk": "2026-12-07",
 "year": 2023
@@ -1703,7 +1710,7 @@
 "live": true,
 "mb": "f94f633f-abcc-4867-bad0-622e09e0312c",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at the Bayou (Washington D.C. July 14, 1980 / March 15, 1981)",
 "year": 2025
 }
@@ -1724,7 +1731,7 @@
 "live": true,
 "mb": "ead84d85-c26c-4f6e-86de-e82fc6b101c3",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live 1977",
 "vinyl": true,
 "year": 2016
@@ -1744,7 +1751,7 @@
 "live": true,
 "mb": "2baf38f6-de2e-409c-9823-1b1529c44c6a",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Still Running - Maryland Broadcast 1979",
 "year": 2020
 },
@@ -1753,7 +1760,7 @@
 "live": true,
 "mb": "bec970f8-48df-4450-aa1b-8eb10eb46622",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Unplugged At The Hall Of Fame",
 "vchk": "2026-12-07",
 "year": 2020
@@ -1764,7 +1771,7 @@
 "live": true,
 "mb": "68f3869b-9b01-4806-aebb-a3f91dacf821",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live 1979",
 "vinyl": true,
 "year": 2022
@@ -1775,7 +1782,7 @@
 "live": true,
 "mb": "a82fd52e-1e36-337d-a369-f6938bc023a4",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1974-03-08: City Hall, Newcastle, UK",
 "year": 2023
 },
@@ -1795,7 +1802,7 @@
 "live": true,
 "mb": "26645deb-486b-448c-8197-4d022f66b864",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live At Rock Am Ring June 3rd, 2018",
 "vchk": "2026-12-01",
 "year": 2019
@@ -1814,7 +1821,7 @@
 "live": true,
 "mb": "967a9fdc-1957-47be-883a-acf5bce9de3d",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Fear and Loathing in Los Angeles (Live 1993)",
 "year": 2019
 }
@@ -1833,7 +1840,7 @@
 "live": true,
 "mb": "e6aa9394-554f-493c-b67b-2f75eb32fcde",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Barbra: The Music … The Mem’ries … The Magic!",
 "vchk": "2026-12-07",
 "year": 2017
@@ -1852,7 +1859,7 @@
 "live": true,
 "mb": "13580d0d-0c53-4341-a9bd-09885d99772f",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Rose Of New York City: Barbra, 1961-1962 Live Recordings (Remastered)",
 "year": 2022
 },
@@ -1869,7 +1876,7 @@
 "date": "2022-12-30",
 "mb": "1f1ec6fb-1fd2-4187-b4f0-4544f2f4b34e",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Filipino Babe",
 "year": 2022
 },
@@ -1933,7 +1940,7 @@
 "live": true,
 "mb": "f7aa7607-0eb2-45b0-a6a4-7c95e4c2a7cd",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Horseshoe Tavern Toronto 1991",
 "year": 2024
 }
@@ -2000,7 +2007,7 @@
 "live": true,
 "mb": "b1c1be50-ac34-4f31-8bb9-5bc16aedf365",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Kawasaki 1992",
 "year": 2023
 }
@@ -2012,7 +2019,7 @@
 "live": true,
 "mb": "bcd5d2de-6735-4a8d-a4ef-d3c111fed8b8",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Best Of: Live in Australia",
 "year": 2015
 },
@@ -2022,7 +2029,7 @@
 "live": true,
 "mb": "953880ab-25c7-4387-83d7-8cd650f071d8",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live On Air 1967 - 1968",
 "year": 2019
 },
@@ -2032,7 +2039,7 @@
 "live": true,
 "mb": "dad44933-3c00-4c12-b5c0-142a363d400b",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Spick And Span",
 "year": 2019
 }
@@ -2051,7 +2058,7 @@
 "live": true,
 "mb": "a34e72b2-5b83-4958-be96-158fa72c974a",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live 2015",
 "vchk": "2026-12-07",
 "year": 2015
@@ -2062,7 +2069,7 @@
 "live": true,
 "mb": "1d9fd7f1-0d97-44b3-aec8-f2810ffc25b6",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "2016-06-22 Belle & Sebastian Live at Royal Albert Hall",
 "year": 2016
 },
@@ -2089,7 +2096,7 @@
 "live": true,
 "mb": "00a770e0-8769-4f54-9131-378e5343e740",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "2022-05-27: Palace Theatre, St. Paul, Minnesota",
 "year": 2022
 },
@@ -2107,7 +2114,7 @@
 "live": true,
 "mb": "32782f9a-56b8-492f-8ec7-328c1ba5f4e1",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "2015-04-04: Overture Center for the Arts, Madison, WI, USA",
 "year": 2024
 }
@@ -2212,7 +2219,7 @@
 "live": true,
 "mb": "58f78ec8-bda3-4855-81e9-5fa69b6e8a71",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Combination of the Two (live at the Monterey International Pop Festival)",
 "vinyl": true,
 "year": 2021
@@ -2259,7 +2266,7 @@
 "live": true,
 "mb": "b1ad9d48-8cd2-4791-a767-44104cbb8cf2",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Soul!",
 "year": 2022
 },
@@ -2269,7 +2276,7 @@
 "live": true,
 "mb": "9093041c-539e-49b3-9cd6-7de9af6de4e6",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Stay For Happiness (Live ’71)",
 "year": 2022
 },
@@ -2278,7 +2285,7 @@
 "date": "2026-11-27",
 "mb": "2d8efdb7-2d5d-4635-a678-6d86b47a3e01",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "In Concert (Live At The BBC, 1974)",
 "year": 2026
 }
@@ -2297,7 +2304,7 @@
 "live": true,
 "mb": "fbd079d3-ae70-49b1-847e-069033ee2a48",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Third Man Records",
 "vinyl": true,
 "year": 2019
@@ -2323,7 +2330,7 @@
 "live": true,
 "mb": "14fcdc7c-8b2c-481c-8f7e-9d53d31a5db1",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "HIT ME HARD AND SOFT: THE TOUR (LIVE)",
 "vinyl": true,
 "year": 2026
@@ -2335,7 +2342,7 @@
 "date": "2015-01-01",
 "mb": "342259b2-9ef2-4d64-9126-ed7e41f3b4a2",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "All Of Me (The Columbia Singles 1940 - 1941)",
 "year": 2015
 },
@@ -2344,18 +2351,19 @@
 "date": "2023-11-10",
 "mb": "65aa1124-94b0-4f3c-9565-5bbd4433d22b",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Misty & Blue",
 "year": 2023
 },
 {
 "archival": true,
-"date": "2026-10-02",
-"mb": "f94947c5-1a4c-4a60-b9cd-33a02fed8da5",
+"date": "2024-06-07",
+"live": true,
+"mb": "6f80359c-174c-4b38-8b8a-ce29b723aff1",
 "sp": "",
-"sp_tried": "2026-12-21",
-"title": "Fall, Through Her Voice: Nina, Billie & Sarah",
-"year": 2026
+"sp_tried": "2026-12-31",
+"title": "Jazz Party, New York City 1958",
+"year": 2024
 }
 ],
 "Billy Idol": [
@@ -2364,7 +2372,7 @@
 "live": true,
 "mb": "01862661-f4b5-461c-9a0f-cdec5b68169b",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Wembley Arena",
 "vchk": "2026-12-07",
 "year": 2016
@@ -2384,7 +2392,7 @@
 "live": true,
 "mb": "31d1d92f-fd2c-4e9a-86c6-9880d2c9aaf9",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Europe FM 1990: Live Radio Broadcast",
 "year": 2020
 },
@@ -2404,7 +2412,7 @@
 "live": true,
 "mb": "849b209e-7f5c-40c4-8bdb-b4f4edbcc548",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1972-04-02: Mar Y Sol, Puerto Rico",
 "year": 2016
 },
@@ -2412,7 +2420,7 @@
 "date": "2018-07-13",
 "mb": "41283c41-4428-47c7-8d42-036384bedd64",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "And So It Goes: Songs of Folk & Lore",
 "year": 2018
 },
@@ -2421,7 +2429,7 @@
 "live": true,
 "mb": "116fd14b-98c7-4317-ae11-a4c0b1e97024",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Carnegie Hall",
 "vinyl": true,
 "year": 2019
@@ -2432,7 +2440,7 @@
 "live": true,
 "mb": "f28fddfb-c8ea-3358-a0a0-773f989edc5d",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1977‐05‐06: C. W. Post Campus, Long Island University, Brookville, NY, USA",
 "year": 2022
 },
@@ -2442,7 +2450,7 @@
 "live": true,
 "mb": "c7c2c87a-06e2-4822-9364-f3a5834d81c9",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at The Great American Music Hall, 1975",
 "vinyl": true,
 "year": 2023
@@ -2452,7 +2460,7 @@
 "live": true,
 "mb": "e6521803-2483-40d9-822b-ee51d98e4a66",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Philadelphia '72",
 "vchk": "2026-12-07",
 "year": 2024
@@ -2462,7 +2470,7 @@
 "live": true,
 "mb": "e131cd4b-5519-4664-9558-2e98a9a83f67",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The 100th: Live At Madison Square Garden (The Complete Concert)",
 "vchk": "2026-12-07",
 "year": 2026
@@ -2482,7 +2490,7 @@
 "live": true,
 "mb": "35800dbb-407c-4a2a-b063-290dd19d48bc",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Vulnicura Live",
 "vinyl": true,
 "year": 2015
@@ -2500,7 +2508,7 @@
 "live": true,
 "mb": "31af151a-3744-42dd-b163-2c2770827baf",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Björk’s Vespertine: A Pop Album as an Opera",
 "vchk": "2026-12-01",
 "year": 2019
@@ -2519,7 +2527,7 @@
 "live": true,
 "mb": "219f74de-3c9b-4ef2-9017-421d37e54377",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Toronto 1995",
 "year": 2023
 },
@@ -2528,7 +2536,7 @@
 "live": true,
 "mb": "6661a61a-559c-4036-85b7-b33d517bdb58",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Apple Music Live: Björk (Cornucopia)",
 "vchk": "2026-12-01",
 "year": 2025
@@ -2547,7 +2555,7 @@
 "live": true,
 "mb": "09b0e1e5-5186-4210-8534-183a478808a5",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Orkestral Live",
 "vchk": "2026-12-01",
 "year": 2026
@@ -2730,7 +2738,7 @@
 "live": true,
 "mb": "c1865ac1-9a43-4479-98c4-bc521d6b9e25",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Glastonbury Festival",
 "vchk": "2026-12-07",
 "year": 2018
@@ -2741,7 +2749,7 @@
 "live": true,
 "mb": "04d7be4d-6e7e-4d7f-b273-7acadb6e0197",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "BBC Radio 1 Broadcast John Peel Sessions 5th May 1997",
 "year": 2021
 },
@@ -2750,7 +2758,7 @@
 "live": true,
 "mb": "b567f25d-6fe1-4da6-96b3-c6317d011dd4",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at Newcastle City Hall",
 "vchk": "2026-12-07",
 "year": 2023
@@ -2761,7 +2769,7 @@
 "live": true,
 "mb": "76a3fd4b-b7ff-4870-9a13-6157e7c669e0",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live in Sweden 1996",
 "year": 2023
 },
@@ -2785,6 +2793,25 @@
 ],
 "Bob Dylan": [
 {
+"archival": true,
+"date": "2015",
+"mb": "600094ec-8c61-471c-8b72-079bd435edb3",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Freewheelin' Outtakes",
+"year": 2015
+},
+{
+"archival": true,
+"date": "2015",
+"live": true,
+"mb": "6d779b48-695e-4afc-93d5-34a72617aaec",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Neil Young & Friends at Kezar Stadium, San Francisco, March 23, 1975 (Bob Dylan, Levon Helm & Rick Danko)",
+"year": 2015
+},
+{
 "date": "2015-02-02",
 "mb": "5e3e123f-0746-49fa-ac3a-1acf0dc254a0",
 "sp": "2mVpSZrllFAWhOgCoyz8ow",
@@ -2792,11 +2819,96 @@
 "year": 2015
 },
 {
+"archival": true,
+"date": "2015-10-27",
+"live": true,
+"mb": "66fc787b-bdc4-4c7b-aec4-d0cb5fdc3d57",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2015-10-27: O2 Apollo Manchester, Manchester, UK",
+"year": 2015
+},
+{
+"date": "2016",
+"mb": "5d0f84d9-c4e3-4ce0-92ca-b695d4f7f18a",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The 1985 Rehearsal Tape",
+"year": 2016
+},
+{
+"date": "2016",
+"live": true,
+"mb": "751076e1-24ef-411a-bef1-ab39c4e7486b",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Sendai 2016",
+"vchk": "2026-12-31",
+"year": 2016
+},
+{
+"date": "2016",
+"live": true,
+"mb": "7a7608e0-ff88-4679-b028-f4348fcad455",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Across the Borderline",
+"vchk": "2026-12-31",
+"year": 2016
+},
+{
+"date": "2016",
+"live": true,
+"mb": "f0f49df8-e204-4cb4-9ffa-6f24c9195010",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "This Land Is Your Land",
+"vchk": "2026-12-31",
+"year": 2016
+},
+{
+"date": "2016-03-22",
+"live": true,
+"mb": "242e41df-0a92-488c-bc77-e13f3701da30",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live on Air",
+"vchk": "2026-12-31",
+"year": 2016
+},
+{
 "date": "2016-05-20",
 "mb": "3e9553c6-786a-4f85-8a2a-1b70cd166742",
 "sp": "3wjymdW6uOqrgCLWBb6ph4",
 "title": "Fallen Angels",
 "year": 2016
+},
+{
+"archival": true,
+"date": "2016-12-02",
+"live": true,
+"mb": "47914346-6c41-4663-b389-6de3d7000056",
+"sp": "4MTOvlFGtVby5EuSotjvVS",
+"title": "The Real Royal Albert Hall 1966 Concert",
+"year": 2016
+},
+{
+"date": "2017",
+"mb": "bc84ce71-c050-4581-af70-4ee56789f647",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Deep Dylan",
+"year": 2017
+},
+{
+"date": "2017",
+"live": true,
+"mb": "fb9e1b9c-e22f-40f8-aec9-a9aaad0cbecc",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Firefly Music Festival 2017",
+"vchk": "2026-12-31",
+"year": 2017
 },
 {
 "date": "2017-03-13",
@@ -2807,12 +2919,757 @@
 "year": 2017
 },
 {
+"archival": true,
+"date": "2017-11-03",
+"live": true,
+"mb": "b31099af-d3af-47d0-91c5-648b145356cc",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live in San Diego: November 28, 1979",
+"year": 2017
+},
+{
+"date": "2018",
+"live": true,
+"mb": "1227d291-1528-4f32-8fac-692b582f107d",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Earls Court London, June 27th 1981",
+"vchk": "2026-12-31",
+"year": 2018
+},
+{
+"date": "2018",
+"live": true,
+"mb": "a0c097e4-485c-4836-9901-aa59d8bbe0f4",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Bootleg Whiskey",
+"vchk": "2026-12-31",
+"year": 2018
+},
+{
+"archival": true,
+"date": "2018-07-20",
+"live": true,
+"mb": "fbd012ba-df85-4ef9-892b-8ca261789c79",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live 1962–1966: Rare Performances From the Copyright Collections",
+"year": 2018
+},
+{
+"date": "2018-12",
+"live": true,
+"mb": "5003aa6f-5bd4-4823-a1bc-106d2d136c22",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Gotta Serve Somebody",
+"vchk": "2026-12-31",
+"year": 2018
+},
+{
+"archival": true,
+"date": "2019",
+"live": true,
+"mb": "83a2032b-6808-414c-993b-62cda99afe0c",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2000-07-23: Saratoga Performing Arts Center, Saratoga Springs, NY, USA",
+"year": 2019
+},
+{
+"date": "2019",
+"live": true,
+"mb": "c1724186-1120-45d3-ad05-6a8106a4c552",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "San Francisco 1980",
+"vchk": "2026-12-31",
+"year": 2019
+},
+{
+"date": "2019-12-09",
+"live": true,
+"mb": "0ebc12a5-f1df-4816-bcd8-d7ffba11a901",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Candy Man (Live)",
+"vchk": "2026-12-31",
+"year": 2019
+},
+{
+"date": "2020",
+"live": true,
+"mb": "69bc603d-5a53-4017-984b-bc417f75170e",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "8th Beacon Theatre 2019",
+"vchk": "2026-12-31",
+"year": 2020
+},
+{
+"date": "2020-02",
+"live": true,
+"mb": "460196a2-40a6-4f4f-8a24-baf12edd5ad8",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Oslo 2019",
+"vchk": "2026-12-31",
+"year": 2020
+},
+{
+"archival": true,
+"date": "2020-05-18",
+"live": true,
+"mb": "a82eb9bb-68df-493b-bd8a-faed6389d59b",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2002‐02‐24 Austin, TX",
+"year": 2020
+},
+{
 "date": "2020-06-19",
 "mb": "43b12592-d808-44de-a5df-ebd7c6b2b75c",
 "sp": "1Qht64MPvWTWa0aMsqxegB",
 "title": "Rough and Rowdy Ways",
 "vinyl": true,
 "year": 2020
+},
+{
+"archival": true,
+"date": "2021",
+"mb": "3c28445c-4252-4d23-8a76-e162576fbe64",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Complete Nashville Sessions 1969",
+"year": 2021
+},
+{
+"date": "2021",
+"live": true,
+"mb": "cf5d3fe4-5d82-4e74-863f-78d3f6b601de",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Rough and Rowdy in Chicago",
+"vchk": "2026-12-31",
+"year": 2021
+},
+{
+"date": "2021-09-15",
+"live": true,
+"mb": "98389bd6-24a2-477e-83e9-d2bac4a7a883",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Recordings: I Ain’t Got No Home",
+"vchk": "2026-12-31",
+"year": 2021
+},
+{
+"archival": true,
+"date": "2021-12-22",
+"live": true,
+"mb": "4760f013-eb86-45f7-97ad-f681dc8c1f01",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Bob Dylan The Live Collection Vol. 5",
+"year": 2021
+},
+{
+"date": "2022",
+"live": true,
+"mb": "d416c916-1d54-4b2b-9ef1-7b6902ef7b41",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Rough and Rowdy in Milwaukee & Washington 2021",
+"vchk": "2026-12-31",
+"year": 2022
+},
+{
+"archival": true,
+"date": "2022-06-26",
+"live": true,
+"mb": "cb1d9798-79a6-48c0-b796-98a9ad58ae8d",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2022-06-22: Santa Barbara Bowl, Santa Barbara, CA, USA",
+"year": 2022
+},
+{
+"date": "2022-11",
+"live": true,
+"mb": "a54a6982-5006-44ae-a372-4ce2706d1301",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live at Wembley Stadium",
+"vchk": "2026-12-31",
+"year": 2022
+},
+{
+"archival": true,
+"date": "2023",
+"live": true,
+"mb": "32da9c48-29c6-4450-b35e-523bfaec0d98",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2023-06-15: Plaza de Toros Alicante, Alicante, Spain",
+"year": 2023
+},
+{
+"date": "2023",
+"live": true,
+"mb": "71836b4e-6e80-4ceb-abc6-e8db2d58feb3",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Rough and Rowdy in Granada & Lyon First & Perugia 2023",
+"vchk": "2026-12-31",
+"year": 2023
+},
+{
+"date": "2023",
+"live": true,
+"mb": "85600225-6068-40bf-ba50-1ada20e84402",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "All That There Is: Blind Willie McTell 1997-2017",
+"vchk": "2026-12-31",
+"year": 2023
+},
+{
+"date": "2023",
+"live": true,
+"mb": "de06cfc1-f365-4f1b-9f0f-a7913255aa12",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "New Orleans 1976 Soundboard",
+"vchk": "2026-12-31",
+"year": 2023
+},
+{
+"archival": true,
+"date": "2023-10-31",
+"live": true,
+"mb": "75ad3ebe-df5b-4248-ab84-43877cb9ae43",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2023-10-29: Salle Wilfred Pelletier, Place des Arts, Montreal, QC, Canada",
+"year": 2023
+},
+{
+"date": "2023-11-17",
+"live": true,
+"mb": "b32046a1-1646-4c77-84a2-d31c8ef0fcc0",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Another Budokan 1978",
+"vinyl": true,
+"year": 2023
+},
+{
+"date": "2023-11-17",
+"live": true,
+"mb": "d1b34b61-010d-4cbf-9dcf-28f8dd872427",
+"sp": "6LosaBGHSd97BYSVI7x4ni",
+"title": "The Complete Budokan 1978",
+"vchk": "2026-12-31",
+"year": 2023
+},
+{
+"date": "2024",
+"live": true,
+"mb": "05981500-0d5e-454d-889b-748ae23c8461",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Prague First 2024",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2024",
+"live": true,
+"mb": "1a1ac4c5-34a5-46b8-91db-29a84500a072",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Niagara Falls 2003",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2024",
+"live": true,
+"mb": "1eb8d7b5-0d9c-446e-97be-5e107a8d4a81",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Indianapolis First 2023",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024",
+"live": true,
+"mb": "4a5fe58b-ccb6-4362-8e04-98e0b9de606c",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-03-01: Au-Rene Theater, Fort Lauderdale, FL",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024",
+"live": true,
+"mb": "5b64ff05-5178-4905-bd4a-3e7e4075df1f",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Maple Leaf Blues: Toronto Broadcast 1975",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024",
+"live": true,
+"mb": "68ba4627-741e-4ca3-a589-4e921b93c44a",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-11-01: Windsor Hall, Boutnemouth, UK",
+"year": 2024
+},
+{
+"date": "2024",
+"live": true,
+"mb": "aef2c1d0-5e8a-4f0d-8b50-55112ad0b0ca",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Rough and Rowdy in Austin First & Second 2024",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2024",
+"live": true,
+"mb": "c7d4f72f-2f2a-4f2a-8d6e-b19642f761d0",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Only a River: Live 2023",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2024",
+"live": true,
+"mb": "cec35415-8fb5-4454-a12b-342752851af1",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The London Palladium 2022: Fourth Evening",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2024",
+"live": true,
+"mb": "f46dfc70-6f37-4388-8b5b-3617a8b8c71d",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Outlaw Music Festival 2024",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2024-06-05",
+"live": true,
+"mb": "8fd65549-e82d-4aea-9e8a-1fac72afe626",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Yes and Only: Tomorrow Is a Long Time - 1962-2008",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-10-21",
+"live": true,
+"mb": "cb7b4270-c953-47d2-ab47-e0e818a41a63",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-10-21: Porsche-Arena, Stuttgart, Germany",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-11-03",
+"live": true,
+"mb": "55e366fd-0662-4061-9dd4-2cfb62275698",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-11-03: M&S Bank Arena, Liverpool, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-11-09",
+"live": true,
+"mb": "6c6bf111-bcde-449a-8325-3439830c5709",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-11-09: The Civic Hall, Wolverhampton, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-11-10",
+"live": true,
+"mb": "44a5130d-2f1a-4688-b604-5c71afe7742b",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-11-10: The Civic Hall, Wolverhampton, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-11-14",
+"live": true,
+"mb": "6f290504-b2ef-4264-a354-ac83bb106f04",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-11-14: Royal Albert Hall, London, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2025",
+"live": true,
+"mb": "3c9f21ec-4220-4131-86e6-b626558a8b17",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live, New York, NY, Dec 8, 1975",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025",
+"live": true,
+"mb": "71e6c264-7295-42fa-bfe1-a882a1ab7901",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live, Lowell, MA, Nov 2, 1975",
+"year": 2025
+},
+{
+"date": "2025",
+"live": true,
+"mb": "4a47f1d9-551a-4e06-88da-b77e96d05071",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Outlaw Soundboards: Volume 3 - Mansfield/Camden",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025",
+"live": true,
+"mb": "507398f5-3581-4db9-b4f7-24688aff16ab",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Live On Air 1988",
+"year": 2025
+},
+{
+"date": "2025",
+"live": true,
+"mb": "6d3613ba-0c3c-4e8e-b4ad-4e6f940b5f3b",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Outlaw Soundboards: Volume 4 - Noblesville",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025",
+"live": true,
+"mb": "8d13c270-e161-4c10-96db-f030bb9a7300",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "1990-01-25: Praça da Apoteose, Rio de Janeiro, Brazil",
+"year": 2025
+},
+{
+"date": "2025",
+"live": true,
+"mb": "8e0c13ed-f797-4d71-969f-3be6f8889abf",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Outlaw Soundboards: Volume 2 - Buffalo",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"date": "2025",
+"live": true,
+"mb": "dba149a6-e116-42c8-a5d5-a2f4838ef506",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Outlaw Soundboards: Volume 1 - Jones Beach",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"date": "2025",
+"live": true,
+"mb": "f50a6f29-5128-4f95-af8f-a2cbe7c1f9a1",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Masters of War, Outlaw Tour 2025",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"date": "2025-03",
+"live": true,
+"mb": "d1d55831-694c-416e-bf95-dfb2dcf8d1a7",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Royal Albert Hall London Third 2024",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-03-30",
+"live": true,
+"mb": "bb7e9e21-d4d3-472c-82b6-1d6aeeb881d8",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "1990-01-12: Toad's Place, New Haven, CT",
+"year": 2025
+},
+{
+"date": "2025-05",
+"live": true,
+"mb": "d11449a6-316a-462b-bccb-3b3f632fcd5e",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "St. Louis, Outlaw Tour 2024",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-05-16",
+"live": true,
+"mb": "4943369d-4df8-4fd7-b2a0-e2c5a80b8933",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-05-15: North Island Credit Union Amphitheatre, Chula Vista, CA, USA",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-05-19",
+"live": true,
+"mb": "66d39a76-97f0-44de-abce-3857ef5dbf20",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-05-13: Talking Stick Resort Amphitheatre, Phoenix, AZ, USA",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-07-13",
+"live": true,
+"mb": "66f47564-cd0f-4272-ab4f-e8247cc347de",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-07-04: Germania Insurance Amphitheater, Austin, TX, USA",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-09-20",
+"live": true,
+"mb": "ed9ac7ec-a88d-46cd-8178-5cde8233e2e0",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-09-20: Farm Aid, Huntington Bank Stadium, Minneapolis, MN, USA",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-11-14",
+"live": true,
+"mb": "e4fa7886-2e6c-4205-9834-10c43dec3ccf",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-11-14: First Direct Bank Arena, Leeds, UK",
+"year": 2025
+},
+{
+"date": "2025-12",
+"live": true,
+"mb": "56beffe1-21ce-4c8d-8255-0e1fb0426eb6",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Glasgow Soundboards Volume 2",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"date": "2025-12",
+"live": true,
+"mb": "a1de090b-d7a9-4b07-9eda-eb09154023ec",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Glasgow Soundboards Volume 1",
+"vchk": "2026-12-31",
+"year": 2025
+},
+{
+"archival": true,
+"date": "2025-12-12",
+"live": true,
+"mb": "5172ecf6-3fe7-4e7b-bffc-d38bd81494de",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-11-20: Waterfront Hall, Belfast, Northern Ireland, UK",
+"year": 2025
+},
+{
+"date": "2026",
+"live": true,
+"mb": "6264f069-42fd-4569-a126-2e26fdc67291",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Rough and Rowdy in Glasgow First & Second 2025",
+"vchk": "2026-12-31",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026",
+"live": true,
+"mb": "e7861703-ec84-4b17-8798-0e01fc101581",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-04-29: Cowan Center, Tyler, TX, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-01-30",
+"live": true,
+"mb": "b8422b69-84f9-4021-ae68-23038d5d366c",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "1965-09-03: Hollywood Bowl, Los Angeles, CA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-03-31",
+"live": true,
+"mb": "1b7b4171-5a34-40e9-a08a-152991b5272c",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-03-30: Illinois Genesee Theatre, Waukegan, IL, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-05-02",
+"live": true,
+"mb": "8399d41a-d01d-49eb-883d-b4914533f9d1",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-05-01: Abilene Auditorium, Abilene, TX, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-06-08",
+"live": true,
+"mb": "2b22595b-e583-458d-9abe-a5d33df638af",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-06-07: Chateau Ste. Michelle Winery, Woodinville, WA, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-06-08",
+"live": true,
+"mb": "6a499645-f9c6-4630-aeab-c19753f8bb05",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-06-06: Chateau Ste. Michelle Winery, Woodinville, WA, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-06-14",
+"live": true,
+"mb": "ff3970e3-4646-4d2a-8196-aefe4f3c2707",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-06-13: Greek Theatre, Berkeley, CA, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-06-15",
+"live": true,
+"mb": "7b9c658e-1190-4803-ae1a-a9787b708aa8",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-06-14: Greek Theatre, Berkeley, CA, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-06-21",
+"live": true,
+"mb": "03b95305-124e-42a0-8e2f-c111689a7d09",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-06-17: Santa Barbara Bowl, Santa Barbara, CA, USA",
+"year": 2026
+},
+{
+"date": "2026-10-30",
+"live": true,
+"mb": "a92d2c5e-67e3-4908-ac81-5b873635ddbc",
+"sp": "2J3zhPxCigOnkG09eiZpPX",
+"title": "The Rolling Thunder Revue 1976: Fort Collins Colorado, May 23rd",
+"vchk": "2026-12-31",
+"year": 2026
+},
+{
+"date": "2026-11-06",
+"live": true,
+"mb": "a2bc6b54-cedc-47dd-82f1-32d71c4f0e5a",
+"sp": "0Ad99OHFX3OjhZ410joegz",
+"title": "The Rolling Thunder Revue: Fort Worth Texas 1976",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-11-06",
+"live": true,
+"mb": "a85455aa-76c1-4755-95b2-66c3ffd57619",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "The Rolling Thunder Revue: The 1976 Live Recordings (volume 3)",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-11-27",
+"live": true,
+"mb": "7d48bb6a-9770-4fe4-b966-4ca1b438b993",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2026-11-27: Utilita Arena, Sheffield, UK",
+"year": 2026
 }
 ],
 "Bob James": [
@@ -2873,7 +3730,7 @@
 "live": true,
 "mb": "4f512807-5f2f-3f28-b640-81afdca74f40",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1975-07-07: The Boarding House, San Francisco, CA, USA",
 "year": 2015
 },
@@ -2883,7 +3740,7 @@
 "live": true,
 "mb": "3f157c4f-fc76-414f-bddc-30721b5fd004",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Legendary FM Radio Broadcasts: Rufaro Stadium, Salisbury Zimbabwe 19th April 1980",
 "year": 2017
 },
@@ -2893,7 +3750,7 @@
 "live": true,
 "mb": "e11e1d6e-9949-45b3-b09a-02b94cfa381b",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Soundboard Archive",
 "year": 2026
 },
@@ -2903,7 +3760,7 @@
 "live": true,
 "mb": "f770c097-66f8-4a77-8bd6-f961ade1c4be",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Roots, Rock, Reggae: Live at the Hammersmith Odeon",
 "year": 2026
 }
@@ -2960,7 +3817,7 @@
 "date": "2019",
 "mb": "50ae5bb5-007f-42cf-b819-ec5d67b8811f",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Dream Awhile / The Most Beautiful Horn in the World",
 "year": 2019
 },
@@ -2980,7 +3837,7 @@
 "live": true,
 "mb": "20329787-a04c-4a5f-9a2b-36ed351bd4dc",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "North of the Great Divide: The Seattle Broadcast, 1986",
 "year": 2015
 },
@@ -2989,7 +3846,7 @@
 "live": true,
 "mb": "ef8acff6-0821-4480-9dc6-2b5d7b3be15a",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Bumbershoot Arts Festival 1985",
 "vchk": "2026-12-01",
 "year": 2016
@@ -3006,7 +3863,7 @@
 "live": true,
 "mb": "3af7140b-3115-475b-b7c1-6b198cd859a1",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Nobody's Girl",
 "vchk": "2026-12-01",
 "year": 2018
@@ -3016,7 +3873,7 @@
 "live": true,
 "mb": "588af508-88b9-428b-aa0a-7642a32e88f4",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Bonnie Raitt in Session: Can't Find My Way Home",
 "vchk": "2026-12-01",
 "year": 2018
@@ -3026,7 +3883,7 @@
 "live": true,
 "mb": "158bff42-3c1c-4f67-9ae5-dc05faafdb97",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Shadow on the Faces",
 "vchk": "2026-12-01",
 "year": 2020
@@ -3036,7 +3893,7 @@
 "live": true,
 "mb": "101a9921-9810-490a-bd25-0cbf077e534e",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Cryin' Mercy (Live, Sausalito '73)",
 "vchk": "2026-12-01",
 "year": 2020
@@ -3046,7 +3903,7 @@
 "live": true,
 "mb": "86a4362e-d4df-4ddc-a387-a34cd31487e3",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Washington DC Blues",
 "vchk": "2026-12-01",
 "year": 2021
@@ -3056,7 +3913,7 @@
 "live": true,
 "mb": "ae6ca22a-b844-422f-9106-58c5fba0d45c",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Big Easy Blues (Live New Orleans '77)",
 "vchk": "2026-12-01",
 "year": 2022
@@ -3067,7 +3924,7 @@
 "live": true,
 "mb": "bb5ff830-0e9c-4cfd-bc60-41e278981611",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Alright at Midnight (live 1976)",
 "year": 2022
 },
@@ -3084,7 +3941,7 @@
 "live": true,
 "mb": "b21b6a31-9882-4eec-abf6-ad42896407da",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "1974-12-17: PBS Soundstage, WTTW Studios, Chicago, IL",
 "year": 2025
 }
@@ -3105,7 +3962,7 @@
 "live": true,
 "mb": "cbf4c94d-331b-41b5-8486-f468c01619ec",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "The Legendary FM Radio Broadcasts: Live at the Long Beach Arena, CA 1977",
 "year": 2016
 },
@@ -3115,7 +3972,7 @@
 "live": true,
 "mb": "9d22c3c6-27b4-4233-b795-7e722e590244",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Live at The Agora Ballroom, Cleveland, Ohio, September 27th 1976, WMMR‐FM Broadcast (Remastered)",
 "year": 2019
 },
@@ -3124,7 +3981,7 @@
 "live": true,
 "mb": "203aa274-fb05-48d0-96bb-255cee2418f7",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Chasin’ That Dream (live Ohio ’76)",
 "vchk": "2026-12-01",
 "year": 2021
@@ -3135,7 +3992,7 @@
 "live": true,
 "mb": "33e17a56-262a-4740-b785-b83d9095277e",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Out in the Street (live 1977)",
 "year": 2022
 },
@@ -3144,7 +4001,7 @@
 "live": true,
 "mb": "915c19bb-edf8-4e19-be81-3dbc099636ba",
 "sp": "",
-"sp_tried": "2026-12-21",
+"sp_tried": "2026-12-31",
 "title": "Brave New World (Live)",
 "vchk": "2026-12-01",
 "year": 2025
@@ -3274,7 +4131,6 @@
 "live": true,
 "mb": "40720a9c-a77c-4db2-8d5b-9f40ddd34037",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1988‐04‐23: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
 "year": 2015
 },
@@ -3302,7 +4158,6 @@
 "live": true,
 "mb": "30a43a20-cca0-4fe2-a8d3-bad7686140f0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2005‐07‐31: Value City Arena, Columbus, OH, USA",
 "year": 2015
 },
@@ -3312,7 +4167,6 @@
 "live": true,
 "mb": "e56ef67a-b012-4a4b-82e6-06d4715e25e6",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2013‐07‐11: Ippodromo Delle Capannelle, Rome, Italy",
 "year": 2015
 },
@@ -3322,17 +4176,7 @@
 "live": true,
 "mb": "29d6e617-858d-4c9e-b77a-59c238f7f39c",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1975‐12‐21: Seneca Field House, Seneca College, Toronto, ON, Canada",
-"year": 2016
-},
-{
-"date": "2016",
-"live": true,
-"mb": "085bdaa1-f112-4b76-a7fd-09f88a34765c",
-"sp": "",
-"title": "The Ultimate Roots of Bruce Springsteen",
-"vchk": "2026-12-01",
 "year": 2016
 },
 {
@@ -3435,12 +4279,20 @@
 "year": 2016
 },
 {
+"date": "2016",
+"live": true,
+"mb": "085bdaa1-f112-4b76-a7fd-09f88a34765c",
+"sp": "",
+"title": "The Ultimate Roots of Bruce Springsteen",
+"vchk": "2026-12-01",
+"year": 2016
+},
+{
 "archival": true,
 "date": "2016-01-19",
 "live": true,
 "mb": "2b6343d4-bfed-4fe1-815f-709de612afc7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐01‐16: Consol Energy Center, Pittsburgh, PA, USA",
 "year": 2016
 },
@@ -3450,7 +4302,6 @@
 "live": true,
 "mb": "73eb3203-074c-44f5-9832-d6762d295d11",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐01‐19: United Center, Chicago, IL, USA",
 "year": 2016
 },
@@ -3460,7 +4311,6 @@
 "live": true,
 "mb": "1d51eced-e415-47d7-be69-5e511ae45a0f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐01‐27: Madison Square Garden, New York City, NY, USA",
 "year": 2016
 },
@@ -3470,7 +4320,6 @@
 "live": true,
 "mb": "370f36f9-1785-436e-83c8-6461e9f70ab2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐01‐29: Verizon Center, Washington, DC, USA",
 "year": 2016
 },
@@ -3480,7 +4329,6 @@
 "live": true,
 "mb": "64ffa105-8a32-480a-8a02-fdf2c67649d5",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐01‐31: Prudential Center, Newark, NJ, USA",
 "year": 2016
 },
@@ -3490,7 +4338,6 @@
 "live": true,
 "mb": "3f302be7-19ad-49b7-9dc0-a382816afb5d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐02: Air Canada Centre, Toronto, ON, Canada",
 "year": 2016
 },
@@ -3500,7 +4347,6 @@
 "live": true,
 "mb": "90212e50-8cba-42a9-888e-103b3fc32794",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐04: TD Garden, Boston, MA, USA",
 "year": 2016
 },
@@ -3510,7 +4356,6 @@
 "live": true,
 "mb": "f41dfab1-1e98-49af-a566-b52f4f4856e3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐08: Times Union Center, Albany, NY, USA",
 "year": 2016
 },
@@ -3520,7 +4365,6 @@
 "live": true,
 "mb": "bbb3f6ec-9d18-4745-95bd-5a6a43b025b2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐10: XL Center, Hartford, CT, USA",
 "year": 2016
 },
@@ -3530,7 +4374,6 @@
 "live": true,
 "mb": "122bf581-fb29-4066-b9d5-e7363f0c67f0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐12: Wells Fargo Center, Philadelphia, PA, USA",
 "year": 2016
 },
@@ -3540,7 +4383,6 @@
 "live": true,
 "mb": "fe8c1488-63e5-4181-ad23-f2befafd3f37",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐16: BB&T Center, Sunrise, FL, USA",
 "year": 2016
 },
@@ -3550,7 +4392,6 @@
 "live": true,
 "mb": "923cd76d-5180-4b74-a834-4e05a9765bb4",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐18: Philips Arena, Atlanta, GA, USA",
 "year": 2016
 },
@@ -3560,7 +4401,6 @@
 "live": true,
 "mb": "db008b29-87d8-409b-b690-ecf191cc12a1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐21: KFC Yum! Center, Louisville, KY, USA",
 "year": 2016
 },
@@ -3570,7 +4410,6 @@
 "live": true,
 "mb": "f90cae2f-ed23-4b47-b57c-35ff7c54ec8c",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐23: Quicken Loans Arena, Cleveland, OH, USA",
 "year": 2016
 },
@@ -3580,7 +4419,6 @@
 "live": true,
 "mb": "53d48dcc-6f44-4e2b-8bfd-849c75493e05",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐27: Blue Cross Arena at the War Memorial, Rochester, NY, USA",
 "year": 2016
 },
@@ -3590,7 +4428,6 @@
 "live": true,
 "mb": "6cb4a87c-2c7f-49c3-a40e-34d1d792e52d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐25: First Niagara Center, Buffalo, NY, USA",
 "year": 2016
 },
@@ -3600,7 +4437,6 @@
 "live": true,
 "mb": "4ea70348-93ea-456b-b5c0-5a28cc722445",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐02‐29: Xcel Energy Center, St. Paul, MN, USA",
 "year": 2016
 },
@@ -3610,7 +4446,6 @@
 "live": true,
 "mb": "04fed8d1-2758-483f-a0fb-fd12a2d1bd91",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐10: Talking Stick Resort Arena, Phoenix, AZ, USA",
 "year": 2016
 },
@@ -3620,7 +4455,6 @@
 "live": true,
 "mb": "23deefa5-aedd-4444-aafc-5fea60db1e44",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐13: Oracle Arena, Oakland, CA, USA",
 "year": 2016
 },
@@ -3630,7 +4464,6 @@
 "live": true,
 "mb": "7aea7c3b-8069-47d7-89e1-25d52b2f8a32",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐03: BMO Harris Bradley Center, Milwaukee, WI, USA",
 "year": 2016
 },
@@ -3640,7 +4473,6 @@
 "live": true,
 "mb": "e6e8855c-8696-4ba7-95a2-04e606a9f241",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐06: Chaifetz Arena, St. Louis, MO, USA",
 "year": 2016
 },
@@ -3650,7 +4482,6 @@
 "live": true,
 "mb": "aa18b9e5-f49c-4b76-a244-e7e2bb8fb4a5",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐15: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
 "year": 2016
 },
@@ -3660,7 +4491,6 @@
 "live": true,
 "mb": "baff3866-be72-4268-9624-6e03203488da",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐17: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
 "year": 2016
 },
@@ -3670,7 +4500,6 @@
 "live": true,
 "mb": "45ace75e-762f-4c77-9e28-efe66e04f67a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐19: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
 "year": 2016
 },
@@ -3680,7 +4509,6 @@
 "live": true,
 "mb": "f1eec830-f6f5-4e81-a6b6-eff0c954d889",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐22: Moda Center, Portland, OR, USA",
 "year": 2016
 },
@@ -3690,7 +4518,6 @@
 "live": true,
 "mb": "7c624461-2356-4d5b-a427-913a8b5ae2aa",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐24: KeyArena at Seattle Center, Seattle, WA, USA",
 "year": 2016
 },
@@ -3700,7 +4527,6 @@
 "live": true,
 "mb": "6d831159-1504-4ac7-a073-4d63f35511e8",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐23: Barclays Center, Brooklyn, NY, USA",
 "year": 2016
 },
@@ -3710,7 +4536,6 @@
 "live": true,
 "mb": "294cefbd-d582-4729-9643-5029b8eee6ec",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐28: Madison Square Garden, New York City, NY, USA",
 "year": 2016
 },
@@ -3720,7 +4545,6 @@
 "live": true,
 "mb": "906ac132-9226-4089-9e58-ff48422a6238",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐03‐31: Pepsi Center, Denver, CO, USA",
 "year": 2016
 },
@@ -3730,7 +4554,6 @@
 "live": true,
 "mb": "e5189369-d0a8-4b0c-8a1d-aa88c83103bd",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐03: Chesapeake Energy Arena, Oklahoma City, OK, USA",
 "year": 2016
 },
@@ -3740,7 +4563,6 @@
 "live": true,
 "mb": "bf2a49d1-eeae-49c4-8d21-d9987ca91266",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐07: Sprint Center, Kansas City, MO, USA",
 "year": 2016
 },
@@ -3750,7 +4572,6 @@
 "live": true,
 "mb": "e0c156ca-dd99-4b23-9209-895772d0f7db",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐05: American Airlines Center, Dallas, TX, USA",
 "year": 2016
 },
@@ -3760,7 +4581,6 @@
 "live": true,
 "mb": "7d23ceac-24ba-4024-93a1-4ab124d2483a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐14: The Palace of Auburn Hills, Auburn Hills, MI, USA",
 "year": 2016
 },
@@ -3770,7 +4590,6 @@
 "live": true,
 "mb": "8b65ccd0-1d21-428d-9c4e-4f636f002994",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐12: Schottenstein Center, Columbus, OH, USA",
 "year": 2016
 },
@@ -3780,7 +4599,6 @@
 "live": true,
 "mb": "fa2c02da-1038-4d6f-b164-c2c28860e9ae",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐18: Bryce Jordan Center, Penn State University, University Park, PA, USA",
 "year": 2016
 },
@@ -3790,7 +4608,6 @@
 "live": true,
 "mb": "60dd2992-c0cb-4c9f-8da0-1d57a2b159b5",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐20: Royal Farms Arena, Baltimore, MD, USA",
 "year": 2016
 },
@@ -3800,7 +4617,6 @@
 "live": true,
 "mb": "72a3699f-8d88-43cf-8f40-25a6a05e8794",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐04‐25: Barclays Center, Brooklyn, NY, USA",
 "year": 2016
 },
@@ -3810,7 +4626,6 @@
 "live": true,
 "mb": "be9c1f47-55d7-4683-aeb0-60fabb0f9375",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1990‐11‐16/17: Shrine Auditorium, Los Angeles, CA, USA",
 "year": 2016
 },
@@ -3820,7 +4635,6 @@
 "live": true,
 "mb": "3163248d-bb7b-444b-8e12-af92dd0fad23",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐14: Camp Nou, Barcelona, Spain",
 "year": 2016
 },
@@ -3830,7 +4644,6 @@
 "live": true,
 "mb": "06fddecf-bcb8-4cfa-8171-8a2d729b6df6",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐17: Estadio Anoeta, Donostia‐San Sebastian, Spain",
 "year": 2016
 },
@@ -3840,7 +4653,6 @@
 "live": true,
 "mb": "5403a5eb-ab59-476c-9b88-7fdfd21651cf",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐19: Bela Vista Park, Lisbon, Portugal",
 "year": 2016
 },
@@ -3850,7 +4662,6 @@
 "live": true,
 "mb": "bf7ba0fa-0e1f-40bd-b93d-208896bc04ab",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐21: Estadio Santiago Bernabeu, Madrid, Spain",
 "year": 2016
 },
@@ -3860,7 +4671,6 @@
 "live": true,
 "mb": "7f6f4152-d012-476f-a106-29f35b4df577",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐25: Etihad Stadium, Manchester, England, UK",
 "year": 2016
 },
@@ -3870,7 +4680,6 @@
 "live": true,
 "mb": "0e154611-bc9b-488b-b875-061950830587",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐29: Croke Park, Dublin, Ireland",
 "year": 2016
 },
@@ -3880,7 +4689,6 @@
 "live": true,
 "mb": "2fe87fef-b5b6-4747-9c87-7bcce76cbc3d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐05‐27: Croke Park, Dublin, Ireland",
 "year": 2016
 },
@@ -3890,7 +4698,6 @@
 "live": true,
 "mb": "a16285f5-8eff-4b95-a70a-9387617733a4",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐20: CASA Arena, Horsens, Denmark",
 "year": 2016
 },
@@ -3900,7 +4707,6 @@
 "live": true,
 "mb": "914db16d-42b4-4fbb-9ef8-30c108db9553",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐03: Ricoh Arena, Coventry, England, UK",
 "year": 2016
 },
@@ -3910,7 +4716,6 @@
 "live": true,
 "mb": "c12e5a93-dd3c-4ee4-b923-6de57cc2cb3d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐01: Hampden Park, Glasgow, Scotland, UK",
 "year": 2016
 },
@@ -3920,7 +4725,6 @@
 "live": true,
 "mb": "8c28ab77-e511-422c-8fd4-d25a6989aff0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐05: Wembley Stadium, London, England, UK",
 "year": 2016
 },
@@ -3930,7 +4734,6 @@
 "live": true,
 "mb": "c083a00f-9815-440e-8b08-6d6c5f5a26c1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐17: Olympiastadion, Munich, Germany",
 "year": 2016
 },
@@ -3940,7 +4743,6 @@
 "live": true,
 "mb": "ec999c5d-f56a-4c5f-bdb8-9a26ba2735b7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐14: Malieveld, The Hague, The Netherlands",
 "year": 2016
 },
@@ -3950,7 +4752,6 @@
 "live": true,
 "mb": "41949a22-416a-4280-b15e-3bc83b4d078b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐22: Telia Parken, Copenhagen, Denmark",
 "year": 2016
 },
@@ -3960,7 +4761,6 @@
 "live": true,
 "mb": "5631a3ec-0815-490d-81c5-51efcdfd8d7a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐19: Olympiastadion, Berlin, Germany",
 "year": 2016
 },
@@ -3970,7 +4770,6 @@
 "live": true,
 "mb": "1820a15c-ef94-4de1-9d49-c4de39964cba",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐25: Ullevi, Gothenburg, Sweden",
 "year": 2016
 },
@@ -3980,7 +4779,6 @@
 "live": true,
 "mb": "0012b0f1-e547-4d3b-bcd4-29bf21fc6109",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐27: Ullevi, Gothenburg, Sweden",
 "year": 2016
 },
@@ -3990,7 +4788,6 @@
 "live": true,
 "mb": "432a2d4e-90ec-41b8-aa21-0ed5e1fd4900",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐06‐29: Ullevaal Stadion, Oslo, Norway",
 "year": 2016
 },
@@ -4000,7 +4797,6 @@
 "live": true,
 "mb": "9167b818-7e57-44e5-bdd4-147641b9604e",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐03: Stadio Giuseppe Meazza, Milan, Italy",
 "year": 2016
 },
@@ -4010,7 +4806,6 @@
 "live": true,
 "mb": "33716519-0208-4844-8602-adcd34982acc",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐09: Festivalpark, Werchter, Belgium",
 "year": 2016
 },
@@ -4020,7 +4815,6 @@
 "live": true,
 "mb": "77b48415-c212-4b7a-a469-e9487d37c239",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐05: Stadio Giuseppe Meazza, Milan, Italy",
 "year": 2016
 },
@@ -4039,7 +4833,6 @@
 "live": true,
 "mb": "07916e6b-9361-47bc-b4ae-9103dd17f5a9",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐08‐23: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2016
 },
@@ -4049,7 +4842,6 @@
 "live": true,
 "mb": "04477a0d-17e3-4380-8ac9-3e254c3e28e3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐08‐25: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2016
 },
@@ -4059,7 +4851,6 @@
 "live": true,
 "mb": "2fde181e-1f31-4ff3-a522-bc58aac5f3e5",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐08‐30: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2016
 },
@@ -4069,7 +4860,6 @@
 "live": true,
 "mb": "d0b762b5-7eba-4ce7-9c77-13205fe498d6",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐08‐28: United Center, Chicago, IL, USA",
 "year": 2016
 },
@@ -4079,7 +4869,6 @@
 "live": true,
 "mb": "dba3963c-db83-42aa-a67e-10f6b94a3d80",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐09‐01: Nationals Park, Washington, DC, USA",
 "year": 2016
 },
@@ -4089,7 +4878,6 @@
 "live": true,
 "mb": "3718fce7-410b-4f14-ba1b-fe9a2646a880",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1978‐07‐01: Berkeley Community Theatre, Berkeley, CA, USA",
 "year": 2016
 },
@@ -4099,7 +4887,6 @@
 "live": true,
 "mb": "44a0f6ed-73a6-4612-8c82-85371a9e835f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐09‐05: Veterans United Home Loans Amphitheater, Virginia Beach, VA, USA",
 "year": 2016
 },
@@ -4109,7 +4896,6 @@
 "live": true,
 "mb": "286f5bff-7c1a-475c-8feb-671f10c43ce7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐09‐07: Citizens Bank Park, Philadelphia, PA, USA",
 "year": 2016
 },
@@ -4119,7 +4905,6 @@
 "live": true,
 "mb": "2c7ae26f-7f20-47f6-93fe-01d1b85528b3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐09‐09: Citizens Bank Park, Philadelphia, PA, USA",
 "year": 2016
 },
@@ -4129,7 +4914,6 @@
 "live": true,
 "mb": "f69dc0c3-64ab-4e12-9a07-7149ed37150f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐09‐11: Consol Energy Center, Pittsburgh, PA, USA",
 "year": 2016
 },
@@ -4139,7 +4923,6 @@
 "live": true,
 "mb": "8c239a31-c619-44af-9551-5f0afcfe6d77",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐09‐14: Gillette Stadium, Foxborough, MA, USA",
 "year": 2016
 },
@@ -4149,7 +4932,6 @@
 "live": true,
 "mb": "9b6d0d32-fc9d-4e48-a658-6ee8d301bde0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐11: AccorHotels Arena, Paris, France",
 "year": 2016
 },
@@ -4159,7 +4941,6 @@
 "live": true,
 "mb": "df557719-b77b-4f4b-876d-e462389726b1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐13: AccorHotels Arena, Paris, France",
 "year": 2016
 },
@@ -4178,7 +4959,6 @@
 "live": true,
 "mb": "2704a531-be98-4c05-8993-c0636f1610c4",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐16: Circus Maximus, Rome, Italy",
 "year": 2016
 },
@@ -4197,7 +4977,6 @@
 "live": true,
 "mb": "6cb92d96-af25-4124-b1c0-d5c16dcc4c75",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐23: Ullevi, Gothenburg, Sweden",
 "year": 2016
 },
@@ -4207,7 +4986,6 @@
 "live": true,
 "mb": "90db051c-8d2d-4863-baa4-7414a6cbf7a7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐26: Granåsen Arena, Trondheim, Norway",
 "year": 2016
 },
@@ -4217,7 +4995,6 @@
 "live": true,
 "mb": "29f17f49-b2c3-4218-a885-7ca007d2346d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐28: Frognerparken, Oslo, Norway",
 "year": 2016
 },
@@ -4227,7 +5004,6 @@
 "live": true,
 "mb": "aba3dd4a-c91c-43d3-85ec-715c5d73755c",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2016‐07‐31: Letzigrund, Zurich, Switzerland",
 "year": 2016
 },
@@ -4255,7 +5031,6 @@
 "live": true,
 "mb": "a3b01921-653f-4261-b559-791d37e4d547",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2009‐11‐22: HSBC Arena, Buffalo, NY, USA",
 "year": 2016
 },
@@ -4346,7 +5121,6 @@
 "live": true,
 "mb": "bdb26263-9865-4508-8d00-1f4b7ea69324",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐01‐22: Perth Arena, Perth, Australia",
 "year": 2017
 },
@@ -4356,7 +5130,6 @@
 "live": true,
 "mb": "e2a38eef-f93d-44e1-b164-3c388490caf3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐01‐25: Perth Arena, Perth, Australia",
 "year": 2017
 },
@@ -4366,7 +5139,6 @@
 "live": true,
 "mb": "4dc56ef4-6511-4bf1-9853-e0635d82b302",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐01‐27: Perth Arena, Perth, Australia",
 "year": 2017
 },
@@ -4376,7 +5148,6 @@
 "live": true,
 "mb": "bbb1a177-5930-4ea2-8c99-f0b0c10c11c2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐01‐30: Adelaide Entertainment Centre, Adelaide, Australia",
 "year": 2017
 },
@@ -4386,7 +5157,6 @@
 "live": true,
 "mb": "1b4df317-6025-494b-af21-7b3ce7b42323",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐02: Aami Park, Melbourne, Australia",
 "year": 2017
 },
@@ -4396,7 +5166,6 @@
 "live": true,
 "mb": "145cb817-689a-4575-9d6e-b4c41ab2069f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐04: Aami Park, Melbourne, Australia",
 "year": 2017
 },
@@ -4406,7 +5175,6 @@
 "live": true,
 "mb": "3f23fce7-9dd7-4993-ad46-016123afee51",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐07: Qudos Bank Arena, Sydney, Australia",
 "year": 2017
 },
@@ -4416,7 +5184,6 @@
 "live": true,
 "mb": "4dd4196d-092e-4908-9d1f-5150c5a1ea7d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐09: Qudos Bank Arena, Sydney, Australia",
 "year": 2017
 },
@@ -4426,7 +5193,6 @@
 "live": true,
 "mb": "c81b20af-9689-4cb3-a948-6a31fcac832d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐11: Hanging Rock, Macedon, Australia",
 "year": 2017
 },
@@ -4436,7 +5202,6 @@
 "live": true,
 "mb": "06d88f3b-bdd9-4423-b0f5-5ed311dce347",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐14: Brisbane Entertainment Centre, Brisbane, Australia",
 "year": 2017
 },
@@ -4446,7 +5211,6 @@
 "live": true,
 "mb": "79c319ef-6ff0-4618-bdab-59d06c85c68b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐16: Brisbane Entertainment Centre, Brisbane, Australia",
 "year": 2017
 },
@@ -4456,7 +5220,6 @@
 "live": true,
 "mb": "29ddc255-dded-4a93-b48a-587f1f2b803b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐18: Hope Estate, Hunter Valley, Australia",
 "year": 2017
 },
@@ -4466,7 +5229,6 @@
 "live": true,
 "mb": "5eff7069-ce2f-4c5f-9dc9-eab6b84f5057",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐25: Mt. Smart Stadium, Auckland, New Zealand",
 "year": 2017
 },
@@ -4476,7 +5238,6 @@
 "live": true,
 "mb": "f8bbc3ea-2454-42a6-b54c-710e2b4e0827",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2017‐02‐21: Ami Stadium, Christchurch, New Zealand",
 "year": 2017
 },
@@ -4504,7 +5265,6 @@
 "live": true,
 "mb": "405c9475-9525-431f-9181-24aa7bb7ebe7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2012‐07‐31: Olympiastadion, Helsinki, Finland",
 "year": 2017
 },
@@ -4523,7 +5283,6 @@
 "live": true,
 "mb": "7ddf2e1b-dba2-4093-892e-c6a90cb42332",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1977‐02‐08: Auditorium Theatre, Rochester, NY, USA",
 "year": 2017
 },
@@ -4533,7 +5292,6 @@
 "live": true,
 "mb": "b388583b-2c60-4d77-8126-ee6ded1a93cf",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1977‐02‐07: Palace Theatre, Albany, NY, USA",
 "year": 2017
 },
@@ -4543,7 +5301,6 @@
 "live": true,
 "mb": "f2e9e6b4-31e7-473f-a330-81292227f3bf",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1996‐03‐19: King’s Hall, Belfast, Northern Ireland, UK",
 "year": 2017
 },
@@ -4553,7 +5310,6 @@
 "live": true,
 "mb": "dd3e2a5c-0f4f-4c05-8f63-0fc585b52fb0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1978‐12‐08: The Summit, Houston, TX, USA",
 "year": 2017
 },
@@ -4563,7 +5319,6 @@
 "live": true,
 "mb": "71a1660b-429e-4097-ac93-0a7e5aa34ad4",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2000‐07‐01: Madison Square Garden, New York City, NY, USA",
 "year": 2017
 },
@@ -4582,7 +5337,6 @@
 "live": true,
 "mb": "a8b0fe84-f8de-4456-b0c8-4f747950edf9",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2006‐04‐30: New Orleans Fair Grounds, New Orleans, LA, USA",
 "year": 2017
 },
@@ -4592,7 +5346,6 @@
 "live": true,
 "mb": "e62df11a-8344-4437-8364-4ba4a5bea928",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1978‐12‐16: Winterland Ballroom, San Francisco, CA, USA",
 "year": 2018
 },
@@ -4629,7 +5382,6 @@
 "live": true,
 "mb": "b9f6ceeb-1132-4a73-a4ad-8ae64da6d3b1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2005‐08‐03: Van Andel Arena, Grand Rapids, MI, USA",
 "year": 2018
 },
@@ -4639,7 +5391,6 @@
 "live": true,
 "mb": "d012b8e0-3f4e-4be9-af9e-3b1dec9b181b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2007‐11‐19: TD Banknorth Garden, Boston, MA, USA",
 "year": 2018
 },
@@ -4649,7 +5400,6 @@
 "live": true,
 "mb": "7838176b-ebc5-4856-b651-d671b13cf09b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1996‐11‐08: Gymnasium, Saint Rose of Lima School, Freehold, NJ, USA",
 "year": 2018
 },
@@ -4659,7 +5409,6 @@
 "live": true,
 "mb": "7c083855-47af-40ca-bb1e-d084accd6b48",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2009‐11‐08: Madison Square Garden, New York City, NY, USA",
 "year": 2018
 },
@@ -4669,7 +5418,6 @@
 "live": true,
 "mb": "6fe1f902-7084-4347-bc3d-82442c214d13",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1999‐09‐30: United Center, Chicago, IL, USA",
 "year": 2018
 },
@@ -4688,7 +5436,6 @@
 "live": true,
 "mb": "6759373b-d8c1-4a12-b3aa-7b2cd4479b7a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2003‐06‐16: Olympiastadion, Helsinki, Finland",
 "year": 2018
 },
@@ -4698,7 +5445,6 @@
 "live": true,
 "mb": "8c3e64b9-4c7c-4903-ad9a-8bdeb1071b93",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2013‐07‐24: First Direct Arena, Leeds, England, UK",
 "year": 2018
 },
@@ -4708,7 +5454,6 @@
 "live": true,
 "mb": "c0c55173-27f5-4682-99f7-f378340475db",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1975‐10‐18, early show: The Roxy Theatre, West Hollywood, CA, USA",
 "year": 2018
 },
@@ -4727,7 +5472,6 @@
 "live": true,
 "mb": "40775087-fbd6-4f49-b236-bddb282a0103",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1988‐05‐23: Madison Square Garden, New York City, NY, USA",
 "year": 2019
 },
@@ -4737,7 +5481,6 @@
 "live": true,
 "mb": "f0631a2d-80ac-4a63-ac6d-d738d37c2d04",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2008‐04‐22: St. Pete Times Forum, Tampa, FL, USA",
 "year": 2019
 },
@@ -4747,7 +5490,6 @@
 "live": true,
 "mb": "a5c2479d-3d18-4abc-88c8-1d56b6f99505",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2005‐11‐22: Sovereign Bank Arena, Trenton, NJ, USA",
 "year": 2019
 },
@@ -4775,7 +5517,6 @@
 "live": true,
 "mb": "4287b0ce-8df3-4fc9-b4c5-0e8a9be124b1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1985‐09‐27: Los Angeles Memorial Coliseum, Los Angeles, CA, USA",
 "year": 2019
 },
@@ -4785,7 +5526,6 @@
 "live": true,
 "mb": "64e07b41-423b-41a9-9378-3456ca5e1822",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1992‐07‐25: Brendan Byrne Arena, East Rutherford, NJ, USA",
 "year": 2019
 },
@@ -4803,7 +5543,6 @@
 "live": true,
 "mb": "b9420272-66b4-4ec4-af75-084684860c95",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2012‐09‐22: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2019
 },
@@ -4813,7 +5552,6 @@
 "live": true,
 "mb": "077d9bb6-b821-40f1-836f-6b4883d4e77a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1999‐10‐23: Staples Center, Los Angeles, CA, USA",
 "year": 2019
 },
@@ -4822,7 +5560,6 @@
 "live": true,
 "mb": "fea22c65-1e03-4305-9cdc-108059b669f6",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "Western Stars: Songs From the Film",
 "vinyl": true,
 "year": 2019
@@ -4833,7 +5570,6 @@
 "live": true,
 "mb": "75e4d9f9-c688-41f5-8630-c35be3f9c920",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1996‐11‐24: Paramount Theatre, Asbury Park, NJ, USA",
 "year": 2019
 },
@@ -4842,7 +5578,6 @@
 "live": true,
 "mb": "a5d7be4c-d3b6-4dcf-8de2-6c932f5be457",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "Western Stars: A Film By Thom Zimny & Bruce Springsteen",
 "vchk": "2026-12-01",
 "year": 2019
@@ -4862,7 +5597,6 @@
 "live": true,
 "mb": "0db60c62-1f37-4da9-941b-ca34287dbb36",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1988‐03‐28: Joe Louis Arena, Detroit, MI, USA",
 "year": 2020
 },
@@ -4872,7 +5606,6 @@
 "live": true,
 "mb": "5d7b1bd7-f3b8-42b4-aa7d-5ee01d39f8ba",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1981‐07‐09: Brendan Byrne Arena, East Rutherford, NJ, USA",
 "year": 2020
 },
@@ -4891,7 +5624,6 @@
 "live": true,
 "mb": "a71267b5-4a9f-4713-a205-369bed6dacfe",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1999‐09‐25: First Union Center, Philadelphia, PA, USA",
 "year": 2020
 },
@@ -4901,7 +5633,6 @@
 "live": true,
 "mb": "4fc00a4f-0f6f-4b5a-9075-c2c5bc8da833",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1984‐08‐06: Brendan Byrne Arena, East Rutherford, NJ, USA",
 "year": 2020
 },
@@ -4919,7 +5650,6 @@
 "live": true,
 "mb": "91a9676e-a4ac-4b2b-a7ec-e44a35cafae4",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2008‐04‐28: Greensboro Coliseum, Greensboro, NC, USA",
 "year": 2020
 },
@@ -4929,7 +5659,6 @@
 "live": true,
 "mb": "eed72b19-20ef-4088-9062-95ca88842bac",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2009‐05‐04: Nassau Veterans Memorial Coliseum, Uniondale, NY, USA",
 "year": 2020
 },
@@ -4939,7 +5668,6 @@
 "live": true,
 "mb": "154a8cf5-1272-447e-833a-48e5b8d45e73",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2009‐11‐07: Madison Square Garden, New York City, NY, USA",
 "year": 2020
 },
@@ -4949,7 +5677,6 @@
 "live": true,
 "mb": "d2ead6d0-ee48-4915-9bdf-c4c628b32657",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2012‐11‐12: Xcel Energy Center, St. Paul, MN, USA",
 "year": 2021
 },
@@ -4959,7 +5686,6 @@
 "live": true,
 "mb": "58233237-0dc9-463a-8e06-ce0d804e2aac",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1997‐05‐18: Palais des Congrès Acropolis, Nice, France",
 "year": 2021
 },
@@ -4969,7 +5695,6 @@
 "live": true,
 "mb": "e853f01a-8176-47a3-bd3e-6fed6723256d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2000‐06‐27: Madison Square Garden, New York City, NY, USA",
 "year": 2021
 },
@@ -4979,7 +5704,6 @@
 "live": true,
 "mb": "6f18bd24-eff5-483b-802f-3775ed0d120e",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1988‐04‐28: Los Angeles Memorial Sports Arena, Los Angeles, CA, USA",
 "year": 2021
 },
@@ -4989,7 +5713,6 @@
 "live": true,
 "mb": "f3b1399f-f7ea-4d97-bf8c-75711817bfad",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1992‐12‐13: Boston Garden, Boston, MA, USA",
 "year": 2021
 },
@@ -4999,7 +5722,6 @@
 "live": true,
 "mb": "f6d67a2c-7a66-41e7-abbd-37c57401da4a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1985‐08‐22: Giants Stadium, East Rutherford, NJ, USA",
 "year": 2021
 },
@@ -5009,7 +5731,6 @@
 "live": true,
 "mb": "0cba9ecb-8044-44be-a3c5-12abe32b3086",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2012‐08‐15: Fenway Park, Boston, MA, USA",
 "year": 2021
 },
@@ -5019,7 +5740,6 @@
 "live": true,
 "mb": "c0960e3f-6405-4a64-bbe7-1b9ade44d3b4",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2008‐03‐20: Conseco Fieldhouse, Indianapolis, IN, USA",
 "year": 2021
 },
@@ -5038,7 +5758,6 @@
 "live": true,
 "mb": "ca5fb728-24dc-4370-8338-5730284084af",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "The Legendary 1979 No Nukes Concerts",
 "year": 2021
 },
@@ -5048,7 +5767,6 @@
 "live": true,
 "mb": "cf45749e-0307-45c1-8b7a-97ae7f79db82",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1975‐12‐12: Post Dome, C.W. Post College, Greenvale, NY, USA",
 "year": 2021
 },
@@ -5067,7 +5785,6 @@
 "live": true,
 "mb": "3b968517-d9b1-4c82-903f-7c5cdf3c149f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2000‐05‐22: Arrowhead Pond of Anaheim, Anaheim, CA, USA",
 "year": 2022
 },
@@ -5077,7 +5794,6 @@
 "live": true,
 "mb": "a39875a4-c5f9-4332-9571-cbb28d6b8b85",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1995‐12‐09: Tower Theater, Upper Darby, Philadelphia, PA, USA",
 "year": 2022
 },
@@ -5096,7 +5812,6 @@
 "live": true,
 "mb": "91e4cb11-47ef-4843-99bd-1bba48eca885",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1988‐05‐16: Madison Square Garden, New York City, NY, USA",
 "year": 2022
 },
@@ -5106,7 +5821,6 @@
 "live": true,
 "mb": "b5a4705e-66fd-49e9-99c3-c00ef0915749",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1981‐06‐04: Wembley Arena, London, England, UK",
 "year": 2022
 },
@@ -5116,7 +5830,6 @@
 "live": true,
 "mb": "228f622a-f519-46d1-9af7-028be6d4cec0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1984‐08‐19: Brendan Byrne Arena, East Rutherford, NJ, USA",
 "year": 2022
 },
@@ -5126,7 +5839,6 @@
 "live": true,
 "mb": "2e8aa22e-e2dd-438f-9fca-047e9278e9a9",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1978‐10‐01: Fox Theatre, Atlanta, GA, USA",
 "year": 2022
 },
@@ -5152,7 +5864,6 @@
 "date": "2022-11-11",
 "mb": "d6c1b942-edc7-4bca-bd34-6c43760272af",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "Only the Strong Survive: Covers, Vol. 1",
 "vinyl": true,
 "year": 2022
@@ -5172,7 +5883,6 @@
 "live": true,
 "mb": "c433b793-c11d-40c6-88f7-c42f9bcb9abd",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐01: Amalie Arena, Tampa, FL, USA",
 "year": 2023
 },
@@ -5182,7 +5892,6 @@
 "live": true,
 "mb": "b9133f9e-0427-4f39-8ebd-dcc94003a84b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐03: State Farm Arena, Atlanta, GA, USA",
 "year": 2023
 },
@@ -5192,7 +5901,6 @@
 "live": true,
 "mb": "988a74a4-7bca-4144-bca3-a40a4a58f6b8",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐05: Amway Center, Orlando, FL, USA",
 "year": 2023
 },
@@ -5202,7 +5910,6 @@
 "live": true,
 "mb": "1765e101-8a2a-4c67-a637-71b33dbfcec0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐07: Hard Rock Live, Hollywood, FL, USA",
 "year": 2023
 },
@@ -5212,7 +5919,6 @@
 "live": true,
 "mb": "8f84ba69-22c4-430e-a6cb-7948ee084df3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐10: American Airlines Center, Dallas, TX, USA",
 "year": 2023
 },
@@ -5222,7 +5928,6 @@
 "live": true,
 "mb": "73264d38-57f9-41bc-b13f-3cd70258986f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐14: Toyota Center, Houston, TX, USA",
 "year": 2023
 },
@@ -5232,7 +5937,6 @@
 "live": true,
 "mb": "56dc6c09-e674-462e-85b4-d4610173b933",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐16: Moody Center, Austin, TX, USA",
 "year": 2023
 },
@@ -5242,7 +5946,6 @@
 "live": true,
 "mb": "24c145eb-30e8-41c9-b8f0-4db4093f64b2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐18: T‐Mobile Center, Kansas City, MO, USA",
 "year": 2023
 },
@@ -5252,7 +5955,6 @@
 "live": true,
 "mb": "45f74cf9-e0be-436b-a196-a25a2b31587a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐21: BOK Center, Tulsa, OK, USA",
 "year": 2023
 },
@@ -5271,7 +5973,6 @@
 "live": true,
 "mb": "4895c6a0-51ab-4ba1-ac88-e584f18e2b4d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐02‐27: Climate Pledge Arena, Seattle, WA, USA",
 "year": 2023
 },
@@ -5281,7 +5982,6 @@
 "live": true,
 "mb": "9df07186-ea29-466b-9018-0d682252dcc2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐02: Ball Arena, Denver, CO, USA",
 "year": 2023
 },
@@ -5291,7 +5991,6 @@
 "live": true,
 "mb": "2915e3a3-bf14-4a3a-856d-a90986ffe3fa",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐05: Xcel Energy Center, Saint Paul, MN, USA",
 "year": 2023
 },
@@ -5301,7 +6000,6 @@
 "live": true,
 "mb": "97efe96e-9cbb-4a9f-b9d7-62e05c2d29a6",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐07: fiserv.forum, Milwaukee, WI, USA",
 "year": 2023
 },
@@ -5311,7 +6009,6 @@
 "live": true,
 "mb": "4284a09d-815f-4bb1-af4a-1d26640abd88",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐16: Wells Fargo Center, Philadelphia, PA, USA",
 "year": 2023
 },
@@ -5321,7 +6018,6 @@
 "live": true,
 "mb": "198abc4d-9c7f-4341-a752-7047d225d5d6",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐18: Bryce Jordan Center, University Park, PA, USA",
 "year": 2023
 },
@@ -5331,7 +6027,6 @@
 "live": true,
 "mb": "69d113cd-4c84-4dd9-ab1c-8ef538b93319",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐20: TD Garden, Boston, MA, USA",
 "year": 2023
 },
@@ -5341,7 +6036,6 @@
 "live": true,
 "mb": "b692cb23-14a3-4fb7-b455-7c93c19fcc24",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐23: Keybank Center, Buffalo, NY, USA",
 "year": 2023
 },
@@ -5351,7 +6045,6 @@
 "live": true,
 "mb": "89787537-e343-4914-8426-431f5096cf8b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐25: Greensboro Coliseum, Greensboro, NC, USA",
 "year": 2023
 },
@@ -5361,7 +6054,6 @@
 "live": true,
 "mb": "6aedd9c6-5128-4664-8ae4-066c20b45ebb",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐29: Little Caesars Arena, Detroit, MI, USA",
 "year": 2023
 },
@@ -5371,7 +6063,6 @@
 "live": true,
 "mb": "a5b32475-37fd-4939-ae98-eefdc04b7a84",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐03‐27: Capital One Arena, Washington, DC, USA",
 "year": 2023
 },
@@ -5381,7 +6072,6 @@
 "live": true,
 "mb": "2941f057-5ea1-496d-be95-fcdddc402af2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐01: Madison Square Garden, New York City, NY, USA",
 "year": 2023
 },
@@ -5391,7 +6081,6 @@
 "live": true,
 "mb": "9425579a-2258-478c-b939-4997511f155c",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐03: Barclays Center, Brooklyn, NY, USA",
 "year": 2023
 },
@@ -5401,7 +6090,6 @@
 "live": true,
 "mb": "0c3b48f0-55b7-4a1b-8cda-d5b750c2ff5f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐05: Rocket Mortgage Fieldhouse, Cleveland, OH, USA",
 "year": 2023
 },
@@ -5411,7 +6099,6 @@
 "live": true,
 "mb": "5c220486-16d8-4c2e-8edb-22b7eb515707",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐07: CFG Bank Arena, Baltimore, MD, USA",
 "year": 2023
 },
@@ -5421,7 +6108,6 @@
 "live": true,
 "mb": "3dff3b8b-267f-4b3b-b2ce-c500cf0f03b3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐09: UBS Arena, Belmont Park, NY, USA",
 "year": 2023
 },
@@ -5431,7 +6117,6 @@
 "live": true,
 "mb": "09f5e86d-9579-487a-8f2e-c8e7d45142b2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐11: UBS Arena, Belmont Park, NY, USA",
 "year": 2023
 },
@@ -5441,7 +6126,6 @@
 "live": true,
 "mb": "76284fde-a155-46b7-a95b-09b61790fc86",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐14: Prudential Center, Newark, NJ, USA",
 "year": 2023
 },
@@ -5451,7 +6135,6 @@
 "live": true,
 "mb": "48457d58-9732-4dfa-81bf-1871e05ec579",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐28: Estadi Olímpic Lluís Companys, Barcelona, Spain",
 "year": 2023
 },
@@ -5461,7 +6144,6 @@
 "live": true,
 "mb": "8280343a-2855-4db1-abc4-2d38afe58bfa",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐04‐30: Estadi Olímpic Lluís Companys, Barcelona, Spain",
 "year": 2023
 },
@@ -5471,7 +6153,6 @@
 "live": true,
 "mb": "463966be-a4f9-4f81-bfa0-0d443cb2af70",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐05: RDS Arena, Dublin, Ireland",
 "year": 2023
 },
@@ -5481,7 +6162,6 @@
 "live": true,
 "mb": "8d310cd3-f7ba-4957-8939-0c4c039ccc1b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐07: RDS Arena, Dublin, Ireland",
 "year": 2023
 },
@@ -5491,7 +6171,6 @@
 "live": true,
 "mb": "4d49ea5e-d856-4ace-922a-0d4ccd067c35",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐09: RDS Arena, Dublin, Ireland",
 "year": 2023
 },
@@ -5501,7 +6180,6 @@
 "live": true,
 "mb": "cc552952-b46e-4a8e-a7b7-209a14ee1234",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐13: Paris La Défense Arena, Nanterre, France",
 "year": 2023
 },
@@ -5511,7 +6189,6 @@
 "live": true,
 "mb": "bd4d93fc-1f73-4660-a2f7-fd85faff2b62",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐15: Paris La Défense Arena, Nanterre, France",
 "year": 2023
 },
@@ -5521,7 +6198,6 @@
 "live": true,
 "mb": "26d1dd35-f79d-4c02-8ae7-7e239883e8db",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐18: Parco Urbano Giorgio Bassani, Ferrara, Italy",
 "year": 2023
 },
@@ -5531,7 +6207,6 @@
 "live": true,
 "mb": "3164a18e-4ff7-4566-94ba-bcd1afcaebf3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐21: Circus Maximus, Rome, Italy",
 "year": 2023
 },
@@ -5550,7 +6225,6 @@
 "live": true,
 "mb": "4f01c560-0c6e-4d3b-b04f-8597f132e6a0",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐30: BT Murrayfield Stadium, Edinburgh, Scotland, UK",
 "year": 2023
 },
@@ -5560,7 +6234,6 @@
 "live": true,
 "mb": "ac95ffa1-f6b9-4819-a040-d7e0c78b9063",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐05‐27: Johan Cruijff ArenA, Amsterdam, The Netherlands",
 "year": 2023
 },
@@ -5570,7 +6243,6 @@
 "live": true,
 "mb": "10e737a1-9485-44e7-8ea7-5f3228d9773b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐11: Megaland, Landgraaf, The Netherlands",
 "year": 2023
 },
@@ -5580,7 +6252,6 @@
 "live": true,
 "mb": "1937bf39-949d-47d5-9c67-474883d4c423",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐13: Letzigrund, Zurich, Switzerland",
 "year": 2023
 },
@@ -5590,7 +6261,6 @@
 "live": true,
 "mb": "86c0e164-6a29-4358-acb5-c1e9c1003636",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐16: Villa Park, Birmingham, England, UK",
 "year": 2023
 },
@@ -5600,7 +6270,6 @@
 "live": true,
 "mb": "82515f1d-52a6-4e10-ba3d-5e582acea3a9",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐18: Festivalpark, Werchter, Belgium",
 "year": 2023
 },
@@ -5610,7 +6279,6 @@
 "live": true,
 "mb": "12d7bd61-e914-4666-8578-0f9b75442df5",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐21: Merkur Spielarena, Düsseldorf, Germany",
 "year": 2023
 },
@@ -5620,7 +6288,6 @@
 "live": true,
 "mb": "42f5d534-96c4-4484-a87b-fd4e6b8ec29f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐26: Ullevi, Gothenburg, Sweden",
 "year": 2023
 },
@@ -5630,7 +6297,6 @@
 "live": true,
 "mb": "5602e79d-e341-4a58-b0ff-d23e76ec5613",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐24: Ullevi, Gothenburg, Sweden",
 "year": 2023
 },
@@ -5640,7 +6306,6 @@
 "live": true,
 "mb": "44846055-74f5-4441-82e6-c528f109c5e1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐28: Ullevi, Gothenburg, Sweden",
 "year": 2023
 },
@@ -5650,7 +6315,6 @@
 "live": true,
 "mb": "b750cceb-8a26-4fe7-8f4b-abf5b8000c55",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐06‐30: Voldsløkka Stadion, Oslo, Norway",
 "year": 2023
 },
@@ -5669,7 +6333,6 @@
 "live": true,
 "mb": "5f481ebc-b5ff-4fad-9923-709d46c685d1",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐06: Hyde Park, London, England, UK",
 "year": 2023
 },
@@ -5679,7 +6342,6 @@
 "live": true,
 "mb": "98399972-80d6-400f-9654-c5a4f34bc82c",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐08: Hyde Park, London, England, UK",
 "year": 2023
 },
@@ -5689,7 +6351,6 @@
 "live": true,
 "mb": "216798c2-6308-49cf-9dee-745fd727422a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐11: Parken Stadium, Copenhagen, Denmark",
 "year": 2023
 },
@@ -5699,7 +6360,6 @@
 "live": true,
 "mb": "cefdadac-2b7b-4608-9f7d-ecce1f7c9f78",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐13: Parken Stadium, Copenhagen, Denmark",
 "year": 2023
 },
@@ -5709,7 +6369,6 @@
 "live": true,
 "mb": "147b247b-63fe-4b48-8c7d-43f9e96b6647",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐18: Ernst‐Happel‐Stadion, Vienna, Austria",
 "year": 2023
 },
@@ -5719,7 +6378,6 @@
 "live": true,
 "mb": "183116df-d931-4bda-b014-f5e9158bedf7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐15: Volksparkstadion, Hamburg, Germany",
 "year": 2023
 },
@@ -5729,7 +6387,6 @@
 "live": true,
 "mb": "d1324871-57c8-425c-b086-7e7cd65ed3ad",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐21: Hockenheimring, Hockenheim, Germany",
 "year": 2023
 },
@@ -5739,7 +6396,6 @@
 "live": true,
 "mb": "7a6f9fdd-6cb3-4bd4-825d-1a461302d5d9",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐23: Olympiastadion, Munich, Germany",
 "year": 2023
 },
@@ -5749,7 +6405,6 @@
 "live": true,
 "mb": "46006e42-3b80-420e-a02e-496985129585",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐07‐25: Prato Della Gerascia, Autodromo Di Monza, Monza, Italy",
 "year": 2023
 },
@@ -5759,7 +6414,6 @@
 "live": true,
 "mb": "0aa823d0-b159-4e29-baf4-0fb87988392e",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐08‐09: Wrigley Field, Chicago, IL, USA",
 "year": 2023
 },
@@ -5769,7 +6423,6 @@
 "live": true,
 "mb": "697967c0-7d35-4df7-8fb3-578c4459421b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐08‐11: Wrigley Field, Chicago, IL, USA",
 "year": 2023
 },
@@ -5779,7 +6432,6 @@
 "live": true,
 "mb": "371d75d2-f25b-489e-9ec5-c1e830f6ca1f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐08‐30: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2023
 },
@@ -5789,7 +6441,6 @@
 "live": true,
 "mb": "95e6b1dd-a623-4a5c-840e-094265b224e7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐08‐24: Gillette Stadium, Foxborough, MA, USA",
 "year": 2023
 },
@@ -5808,7 +6459,6 @@
 "live": true,
 "mb": "207c1871-46bb-41e0-815d-3a1105bc371e",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐09‐03: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2023
 },
@@ -5818,7 +6468,6 @@
 "live": true,
 "mb": "6e4fb9bd-8116-48f5-8ac4-459247bbc390",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2023‐09‐01: MetLife Stadium, East Rutherford, NJ, USA",
 "year": 2023
 },
@@ -5828,7 +6477,6 @@
 "live": true,
 "mb": "a6ecba5f-2eb9-435a-8b7a-0a1a3aa9a334",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2009‐10‐14: Wachovia Spectrum, Philadelphia, PA, USA",
 "year": 2023
 },
@@ -5838,7 +6486,6 @@
 "live": true,
 "mb": "9001a0da-fd27-4ccd-ba2f-54bf1b80afd7",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1999‐07‐15: Continental Airlines Arena, East Rutherford, NJ, USA",
 "year": 2023
 },
@@ -5848,7 +6495,6 @@
 "live": true,
 "mb": "7294802d-d154-4cea-a3d8-ea75aae420a3",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "1996‐09‐25: E.J. Thomas Performing Arts Hall, Akron, OH, USA",
 "year": 2024
 },
@@ -5876,7 +6522,6 @@
 "live": true,
 "mb": "13585d6a-7e43-4289-a9b2-06ece24e9f6f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐03‐19: Footprint Center, Phoenix, AZ, USA",
 "year": 2024
 },
@@ -5886,7 +6531,6 @@
 "live": true,
 "mb": "71a4a116-3823-4ab7-a7af-e5fa2b4cba78",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐03‐22: T‐Mobile Arena, Las Vegas, NV, USA",
 "year": 2024
 },
@@ -5896,7 +6540,6 @@
 "live": true,
 "mb": "b46adec1-6392-4e63-94a6-75a585e7fb7b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐03‐25: Pechanga Arena, San Diego, CA, USA",
 "year": 2024
 },
@@ -5906,7 +6549,6 @@
 "live": true,
 "mb": "a09f4b82-9792-4376-81b6-d67dca719786",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐03‐28: Chase Center, San Francisco, CA, USA",
 "year": 2024
 },
@@ -5916,7 +6558,6 @@
 "live": true,
 "mb": "6bcfa387-1bc6-47dd-b5a2-f8046ad9a87a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐03‐31: Chase Center, San Francisco, CA, USA",
 "year": 2024
 },
@@ -5935,7 +6576,6 @@
 "live": true,
 "mb": "58c03753-2bcf-4045-911c-84d99ba902e2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐04‐07: Kia Forum, Inglewood, CA, USA",
 "year": 2024
 },
@@ -5945,7 +6585,6 @@
 "live": true,
 "mb": "47ddbc55-fea1-4b0c-a51d-25521a92facb",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐04‐12: Mohegan Sun Arena, Uncasville, CT, USA",
 "year": 2024
 },
@@ -5955,7 +6594,6 @@
 "live": true,
 "mb": "d12948b7-bb3c-45de-95c3-1d005f63e83f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐04‐15: MVP Arena, Albany, NY, USA",
 "year": 2024
 },
@@ -5965,7 +6603,6 @@
 "live": true,
 "mb": "650d5a22-33ce-4ef1-9ee0-06333201d78d",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐04‐18: JMA Wireless Dome, Syracuse, NY, USA",
 "year": 2024
 },
@@ -5975,7 +6612,6 @@
 "live": true,
 "mb": "0c09024d-8bb9-491e-a61f-ee93644a0163",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐04‐21: Nationwide Arena, Columbus, OH, USA",
 "year": 2024
 },
@@ -5985,7 +6621,6 @@
 "live": true,
 "mb": "1515825a-70ed-4111-8cae-d69aca3131b2",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐05‐05: Principality Stadium, Cardiff, Wales, UK",
 "year": 2024
 },
@@ -5995,7 +6630,6 @@
 "live": true,
 "mb": "9cb6d66c-e2a1-4c4d-b463-ec4ba9dd1a1c",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐05‐09: Boucher Road Playing Fields, Belfast, Northern Ireland, UK",
 "year": 2024
 },
@@ -6005,7 +6639,6 @@
 "live": true,
 "mb": "87540753-e2b2-40bf-9fc3-3740ebf0be58",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐05‐12: Nowlan Park, Kilkenny, Ireland",
 "year": 2024
 },
@@ -6015,7 +6648,6 @@
 "live": true,
 "mb": "171a0ba0-8ec2-4d93-9d48-5b9767584708",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐05‐16: Páirc Uí Chaoimh, Cork, Ireland",
 "year": 2024
 },
@@ -6025,7 +6657,6 @@
 "live": true,
 "mb": "c7ec94f7-06a6-4f9e-941d-fc87eefa109b",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐05‐19: Croke Park, Dublin, Ireland",
 "year": 2024
 },
@@ -6035,7 +6666,6 @@
 "live": true,
 "mb": "2d50100f-ce56-43fc-bda0-d53d3267ab01",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐05‐22: Stadium of Light, Sunderland, England, UK",
 "year": 2024
 },
@@ -6045,7 +6675,6 @@
 "live": true,
 "mb": "7bc5453a-643d-4e48-8f81-70c2b0bbb80f",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐06‐12: Cívitas Metropolitano, Madrid, Spain",
 "year": 2024
 },
@@ -6055,7 +6684,6 @@
 "live": true,
 "mb": "4cb05871-06b8-42f0-ad2d-46b60f49287a",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐06‐14: Cívitas Metropolitano, Madrid, Spain",
 "year": 2024
 },
@@ -6065,7 +6693,6 @@
 "live": true,
 "mb": "655d40c1-4433-47e3-bec0-b7d77dd8b043",
 "sp": "",
-"sp_tried": "2026-12-21",
 "title": "2024‐06‐17: Cívitas Metropolitano, Madrid, Spain",
 "year": 2024
 },
@@ -6610,6 +7237,15 @@
 "year": 2026
 },
 {
+"date": "2026-05-29",
+"live": true,
+"mb": "cb4402cc-6f87-41b2-bf75-d02d91f8b6a2",
+"sp": "",
+"title": "Live From Asbury Park 2024",
+"vchk": "2026-12-31",
+"year": 2026
+},
+{
 "archival": true,
 "date": "2026-05-29",
 "live": true,
@@ -6751,6 +7387,15 @@
 "mb": "dfa991ae-eca7-4f61-a6c5-117207c7a802",
 "sp": "",
 "title": "2009‐11‐15: Bradley Center, Milwaukee, WI, USA",
+"year": 2026
+},
+{
+"archival": true,
+"date": "2026-12-23",
+"live": true,
+"mb": "9d44e76a-dedf-43e1-8727-eecf4f7ad24e",
+"sp": "",
+"title": "1978‐07‐08: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA",
 "year": 2026
 }
 ],
@@ -7039,7 +7684,6 @@
 "live": true,
 "mb": "9fce1bb0-a3f0-4673-9d89-2a1f03583cdf",
 "sp": "",
-"sp_tried": "2026-12-15",
 "title": "Fizz: Live At Nottingham, 19/03/1977",
 "year": 2018
 },
@@ -7049,7 +7693,6 @@
 "live": true,
 "mb": "e5504fd8-c5a2-4622-91ba-db600f329ce0",
 "sp": "",
-"sp_tried": "2026-12-15",
 "title": "1970-11: Rockpalast, Soest, West Germany",
 "year": 2020
 },
@@ -7115,6 +7758,30 @@
 "sp": "5f5TLVrU072ehsbSwxO6tl",
 "title": "Live in Arles 1975",
 "year": 2026
+}
+],
+"Caravan Palace": [
+{
+"date": "2015-10-16",
+"mb": "1346c819-d57b-4c38-aa55-1e599dfc3645",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "<|°_°|>",
+"year": 2015
+},
+{
+"date": "2019-08-30",
+"mb": "72761833-3392-43e8-8b57-466dc7420e3c",
+"sp": "3YtyKfYxHzyzYhw4yoQ6Hw",
+"title": "Chronologic",
+"year": 2019
+},
+{
+"date": "2024-03-01",
+"mb": "463b5349-13ed-40a6-838f-04d2abedb7a7",
+"sp": "4li43Kruh0Mrh0SGsIipvU",
+"title": "Gangbusters Melody Club",
+"year": 2024
 }
 ],
 "Carly Simon": [
@@ -7663,7 +8330,6 @@
 "date": "2022-03-04",
 "mb": "66d130fa-6fb5-469c-b02a-1b827ab9d8f5",
 "sp": "",
-"sp_tried": "2026-12-15",
 "title": "Topical Dancer",
 "year": 2022
 }
@@ -10382,21 +11048,21 @@
 "year": 2015
 },
 {
-"archival": true,
-"date": "2015",
-"live": true,
-"mb": "d29b1f4f-00b5-48da-9db2-9a5db264a173",
-"sp": "",
-"title": "Day in Day Out: Radio Broadcast, Australia 1987",
-"year": 2015
-},
-{
 "date": "2015",
 "live": true,
 "mb": "c710f297-eed6-4a08-a956-8d642a41c692",
 "sp": "",
 "title": "Slinky Secrets",
 "vchk": "2026-12-01",
+"year": 2015
+},
+{
+"archival": true,
+"date": "2015",
+"live": true,
+"mb": "d29b1f4f-00b5-48da-9db2-9a5db264a173",
+"sp": "",
+"title": "Day in Day Out: Radio Broadcast, Australia 1987",
 "year": 2015
 },
 {
@@ -10580,6 +11246,7 @@
 {
 "archival": true,
 "date": "2020-04-17",
+"live": true,
 "mb": "82b80cde-d17b-419d-8018-231135bf8148",
 "sp": "7eMXWxMOHtAoliVQfVpdpl",
 "title": "ChangesNowBowie",
@@ -11086,6 +11753,13 @@
 "sp": "",
 "title": "Eponymous (Version 2021)",
 "year": 2021
+},
+{
+"date": "2023-01-27",
+"mb": "3ad9c072-7fe3-4f37-8d64-3e17171a9765",
+"sp": "",
+"title": "Forest Sounds: Rain, Birds, Wind and Relaxing Music",
+"year": 2023
 },
 {
 "date": "2023-10-26",
@@ -17873,6 +18547,15 @@
 "mb": "e55fd50e-b1af-4e73-aa54-e9833620dc12",
 "sp": "",
 "title": "BABE: ELABORATIO A Tribute To My Mother",
+"year": 2026
+}
+],
+"Haute & Freddy": [
+{
+"date": "2026-03-13",
+"mb": "c8819c92-9d77-4a24-8d1c-6863172e2cee",
+"sp": "3iyn2K7YlhKie8qrmUV6lS",
+"title": "Big Disgrace",
 "year": 2026
 }
 ],
@@ -28295,6 +28978,55 @@
 "year": 2026
 }
 ],
+"Noah Kahan": [
+{
+"date": "2019-06-14",
+"mb": "df0965b7-96b6-4951-a9a4-a4d1c3b6c632",
+"sp": "6XhMsl7S48ZnVSPgXKk8rU",
+"title": "Busyhead",
+"year": 2019
+},
+{
+"date": "2021-09-17",
+"mb": "7aaf9cfc-14f7-4add-a5de-4b82be82afd2",
+"sp": "0b693AisoJYg4Ilj10LkYG",
+"title": "I Was / I Am",
+"year": 2021
+},
+{
+"date": "2022-10-14",
+"mb": "14fc4370-9b90-411b-a02e-6c6d5a8799fc",
+"sp": "1fMRg0CNLKdnrXD0WPc2Ju",
+"title": "Stick Season",
+"year": 2022
+},
+{
+"date": "2024-08-30",
+"live": true,
+"mb": "c4474d91-8323-4eac-8630-e1b765c8770d",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Noah Kahan: Live from Fenway Park",
+"vchk": "2026-12-31",
+"year": 2024
+},
+{
+"date": "2026-04-24",
+"mb": "09d6c4af-2545-468e-8b44-4d5eb3e9aa85",
+"sp": "0Z3OB3LqpoGkwx7ZLfiDYi",
+"title": "The Great Divide",
+"year": 2026
+},
+{
+"date": "2026-12-11",
+"live": true,
+"mb": "4d65ce71-a49c-4538-b3ef-44fb9c8a7fb8",
+"sp": "4eHk96hxicH4Av7NKLh72e",
+"title": "Live From The Great Divide",
+"vchk": "2026-12-31",
+"year": 2026
+}
+],
 "Norah Jones": [
 {
 "date": "2016-10-05",
@@ -36877,6 +37609,98 @@
 "year": 2025
 }
 ],
+"Sufjan Stevens": [
+{
+"date": "2015-03-31",
+"mb": "21666540-83c8-4c54-9be1-0363a0848f33",
+"sp": "64xtjfsPHNHch0CZ7fPTjS",
+"title": "Carrie & Lowell",
+"year": 2015
+},
+{
+"archival": true,
+"date": "2015-09-16",
+"live": true,
+"mb": "854cca1e-b757-4044-89ca-7f178fddcc35",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2015‐09‐16: Admiralspalast, Berlin, Germany",
+"year": 2015
+},
+{
+"archival": true,
+"date": "2016-07-18",
+"live": true,
+"mb": "748bd7fb-497c-49a3-9096-10ffa405ac31",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2016‐07‐18: Red Rocks Amphitheatre, Denver, CO, USA",
+"year": 2016
+},
+{
+"date": "2017-04-28",
+"live": true,
+"mb": "f57139b0-4b87-4a1a-a42d-a837f4e91f51",
+"sp": "3xuObdpsMyG6pInICz9M2I",
+"title": "Carrie & Lowell Live",
+"vchk": "2026-12-31",
+"year": 2017
+},
+{
+"date": "2017-06-09",
+"mb": "339ee657-7aa0-485e-b294-30a481bafc82",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Planetarium",
+"year": 2017
+},
+{
+"archival": true,
+"date": "2017-07-10",
+"live": true,
+"mb": "888f5ec0-26dc-4689-892a-4367464117c2",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2017‐07‐10: Planetarium, Philharmonie de Paris, Paris, France",
+"year": 2017
+},
+{
+"date": "2020-03-23",
+"mb": "ccb0ba19-90a4-4ad4-ba4a-0e19ba09c348",
+"sp": "1juVCzBeCE5Nzx0iqXZ8kU",
+"title": "Aporia",
+"year": 2020
+},
+{
+"date": "2020-09-25",
+"mb": "cfc20ba0-8c55-46c2-ba3e-745a9a76ce40",
+"sp": "2Bd6trS7kIZOXujYdVP8Xd",
+"title": "The Ascension",
+"year": 2020
+},
+{
+"date": "2021-05-06",
+"mb": "1b4e4b31-7f62-4b27-a8f9-e230f7073cc4",
+"sp": "1VSVlgMLuUyNGf6WFRwC12",
+"title": "Convocations",
+"year": 2021
+},
+{
+"date": "2021-09-24",
+"mb": "56b4b3e0-70a6-421d-bf3e-34e46787cbf5",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "A Beginner’s Mind",
+"year": 2021
+},
+{
+"date": "2023-10-06",
+"mb": "56dba069-d0a1-4353-b786-db6fc8269139",
+"sp": "2KqSL3vLfyVO7rrZJL9tUs",
+"title": "Javelin",
+"year": 2023
+}
+],
 "Sugar Minott": [
 {
 "archival": true,
@@ -39878,6 +40702,112 @@
 "year": 2025
 }
 ],
+"The Last Dinner Party": [
+{
+"archival": true,
+"date": "2022-02-19",
+"live": true,
+"mb": "6148b474-5d16-4ebf-83ba-4a7cbf10a110",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2022-02-19: AMP Studios, London, UK",
+"year": 2022
+},
+{
+"archival": true,
+"date": "2022-04-20",
+"live": true,
+"mb": "68aa723f-730c-41ed-a9d3-0112e89ef5a3",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2022-04-20: XOYO, London, UK",
+"year": 2022
+},
+{
+"archival": true,
+"date": "2022-11-15",
+"live": true,
+"mb": "2d10df76-0807-4811-a5ce-81e53fc3f174",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2022-11-15: The Moth Club, London, UK",
+"year": 2022
+},
+{
+"date": "2024-02-02",
+"mb": "e279319c-2121-44c5-a93a-204492bfe7a6",
+"sp": "1ycq58KRtWt3wFtbuIkvLn",
+"title": "Prelude to Ecstasy",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-09-21",
+"live": true,
+"mb": "fe2196d0-ec16-49eb-953b-84909b704c97",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-09-21: Victoria Warehouse, Manchester, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-09-24",
+"live": true,
+"mb": "d2f88447-3e1b-456b-9443-bb4d1d75564a",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-09-24: Leeds Academy, Leeds, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-10-11",
+"live": true,
+"mb": "e04d4b59-1810-4957-9229-1d8171c6cdc8",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-10-11: Victoria Warehouse, Manchester, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-10-12",
+"live": true,
+"mb": "a74c50d0-9e32-43c1-896b-76eba1a0ade9",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2024-10-12: Mountford Hall, Liverpool, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-10-24",
+"live": true,
+"mb": "16e75e79-7980-4d83-97a5-b9c729ebaac0",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-10-23, late show: The Dome, Liverpool, UK",
+"year": 2024
+},
+{
+"archival": true,
+"date": "2024-10-24",
+"live": true,
+"mb": "c9225198-2fed-4d0f-a8d1-3dad39ea74aa",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "2025-10-23, early show: The Dome, Liverpool, UK",
+"year": 2024
+},
+{
+"date": "2025-10-17",
+"mb": "12d66726-482c-40ce-9336-44c34cebc07e",
+"sp": "3xxkjx6Hgl8sWpNfuqhHtD",
+"title": "From the Pyre",
+"year": 2025
+}
+],
 "The Linda Lindas": [
 {
 "date": "2022-04-08",
@@ -40253,6 +41183,18 @@
 "sp": "",
 "title": "Park West, Chicago, Il. May 25th, 1979 (remastered, live on Broadcasting)",
 "year": 2025
+}
+],
+"The Power Station": [
+{
+"archival": true,
+"date": "2026-04-18",
+"live": true,
+"mb": "d2e80bb8-6ea6-41d2-a2e3-828cc5a8c6c3",
+"sp": "",
+"sp_tried": "2026-12-31",
+"title": "Power Mad: Live at the Spectrum, Philadelphia, PA, 21/8/85",
+"year": 2026
 }
 ],
 "The Pretenders": [
@@ -45063,13 +46005,13 @@
 "ri": "2026-11-24"
 },
 "Alabama Shakes": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "40419b33-18e9-4d5a-a674-30b4bb14bac2",
 "ri": "2026-11-24"
 },
 "Alanis Morissette": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "4bdcee62-4902-4773-8cd1-e252e2e31225",
 "ri": "2026-11-24"
@@ -45078,25 +46020,25 @@
 "tried": "2026-12-18"
 },
 "Alfred Hitchcock": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1980,
 "mbid": "8d7f18e2-5574-46e5-9f47-7fee356f7754",
 "ri": "2026-11-24"
 },
 "Alice Cooper": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "ee58c59f-8e7f-4430-b8ca-236c4d3745ae",
 "ri": "2026-11-24"
 },
 "Alicia Keys": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "8ef1df30-ae4f-4dbd-9351-1a32b208a01e",
 "ri": "2026-11-24"
 },
 "America": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "34cf95c7-4be9-4efd-a48a-c2ea4a0bb114",
 "ri": "2026-11-24"
@@ -45107,13 +46049,13 @@
 "ri": "2026-11-08"
 },
 "Amy Winehouse": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2011,
 "mbid": "dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3",
 "ri": "2026-11-24"
 },
 "Amyl & The Sniffers": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "0f74b263-65bf-4027-9708-45aadf40122d",
 "ri": "2026-11-24"
@@ -45127,13 +46069,13 @@
 ]
 },
 "Anita Baker": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "02349767-d5ac-4528-892d-17b6d40107a1",
 "ri": "2026-11-24"
 },
 "Anita O'Day": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2006,
 "mbid": "9516242e-ab62-4e6e-8404-c453668567c2",
 "ri": "2026-11-23"
@@ -45152,13 +46094,13 @@
 "ri": "2026-11-24"
 },
 "Arctic Monkeys": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
 "ri": "2026-11-24"
 },
 "Aretha Franklin": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2018,
 "mbid": "2f9ecbed-27be-40e6-abca-6de49d50299e",
 "ri": "2026-11-24"
@@ -45169,61 +46111,61 @@
 "ri": "2026-11-08"
 },
 "Art Blakey & The Jazz Messengers": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1990,
 "mbid": "209ddf15-ee0a-41a1-a1f5-6f4c0409d2ee",
 "ri": "2026-11-24"
 },
 "B.B. King": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2015,
 "mbid": "dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
 "ri": "2026-11-24"
 },
 "Babatunde Olatunji": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2003,
 "mbid": "afe0acea-f6be-418a-b1dd-3ef0e06c3672",
 "ri": "2026-11-24"
 },
 "Baby Grand": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1978,
 "mbid": "0a267ea1-11e3-4b23-8958-9914fbce017b",
 "ri": "2026-11-24"
 },
 "Bad Brains": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "e919b253-da5b-4aae-a444-6a368376a2d6",
 "ri": "2026-11-24"
 },
 "Bad Company": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2023,
 "mbid": "0053dbd9-bfbc-4e38-9f08-66a27d914c38",
 "ri": "2026-11-24"
 },
 "Bad Religion": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "149e6720-4e4a-41a4-afca-6d29083fc091",
 "ri": "2026-11-23"
 },
 "Barbra Streisand": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "56cd15a1-0d74-438b-8244-c96ffe1cae03",
 "ri": "2026-11-24"
 },
 "Barenaked Ladies": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "86e736b4-93e2-40ff-9e1c-fb7c63fef5f6",
 "ri": "2026-11-24"
 },
 "Barry White": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2003,
 "mbid": "b904d624-9e05-4398-8f4f-88fbcf022f79",
 "ri": "2026-11-23"
@@ -45235,25 +46177,25 @@
 "ri": "2026-11-23"
 },
 "Be Your Own Pet": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2008,
 "mbid": "4849dbcf-4192-434c-825b-077c9057c119",
 "ri": "2026-11-23"
 },
 "Beach House": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "d5cc67b8-1cc4-453b-96e8-44487acdebea",
 "ri": "2026-11-23"
 },
 "Beastie Boys": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2014,
 "mbid": "9beb62b2-88db-4cea-801e-162cd344ee53",
 "ri": "2026-11-23"
 },
 "Bee Gees": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2003,
 "mbid": "bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
 "ri": "2026-11-23"
@@ -45262,25 +46204,25 @@
 "tried": "2026-12-15"
 },
 "Belle And Sebastian": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "e5c7b94f-e264-473c-bb0f-37c85d4d5c70",
 "ri": "2026-11-23"
 },
 "Berlin": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "c7cb9a2e-ff57-4bb8-bd2c-83524e18e369",
 "ri": "2026-11-23"
 },
 "Beth Orton": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "214d84a5-e9e5-4432-af95-8c84da7ba4c0",
 "ri": "2026-11-23"
 },
 "Betty Davis": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2022,
 "mbid": "bb17dc42-ecaf-42ca-aa35-b23207573060",
 "ri": "2026-11-23"
@@ -45292,13 +46234,13 @@
 "ri": "2026-11-23"
 },
 "Big Brother & The Holding Company": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "3cf5a3be-25ef-4408-98fe-e66fee536be1",
 "ri": "2026-11-23"
 },
 "Big Head Todd and the Monsters": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "92e7d285-906a-4e0e-b0db-a79bc80d1e5a",
 "ri": "2026-11-23"
@@ -45310,19 +46252,19 @@
 "ri": "2026-11-23"
 },
 "Bill Withers": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2020,
 "mbid": "fd1a2d9d-9bb6-44de-83a3-41560658aba9",
 "ri": "2026-11-23"
 },
 "Billie Eilish": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
 "ri": "2026-11-23"
 },
 "Billie Holiday": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1959,
 "mbid": "d59c4cda-11d9-48db-8bfe-b557ee602aed",
 "ri": "2026-11-23"
@@ -45331,19 +46273,19 @@
 "same": true
 },
 "Billy Idol": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "47c8f88b-987a-4b64-9175-2b1b57809727",
 "ri": "2026-11-23"
 },
 "Billy Joel": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "64b94289-9474-4d43-8c93-918ccc1920d1",
 "ri": "2026-11-23"
 },
 "Bing Crosby & Rosemary Clooney": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1977,
 "mbid": "2437980f-513a-44fc-80f1-b90d9d7fcf8f",
 "with": [
@@ -45354,25 +46296,25 @@
 "tried": "2026-12-15"
 },
 "Björk": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "87c5dedd-371d-4a53-9f7f-80522fb7f3cb",
 "ri": "2026-11-23"
 },
 "Black Moon": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2006,
 "mbid": "7057a0c4-481f-48c8-9c64-28d8400539ea",
 "ri": "2026-11-23"
 },
 "Black Pumas": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "dd569857-d15e-4dbe-baad-b46a5ffe34a0",
 "ri": "2026-11-23"
 },
 "Blo": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1982,
 "mbid": "2b90d4c2-34f6-4e65-bcf3-917b18a88c57",
 "ri": "2026-11-23"
@@ -45384,19 +46326,19 @@
 "ri": "2026-11-23"
 },
 "Blur": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "ba853904-ae25-4ebb-89d6-c44cfbd71bd2",
 "ri": "2026-11-23"
 },
 "Bob Dylan": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "72c536dc-7137-4477-a521-567eeb840fa8",
 "ri": "2026-11-23"
 },
 "Bob Geldof": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "b16373b3-bae0-4926-bb17-1d68c4f7b052",
 "ri": "2026-11-23"
@@ -45407,13 +46349,13 @@
 "ri": "2026-11-08"
 },
 "Bob Marley & The Wailers": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1981,
 "mbid": "c296e10c-110a-4103-9e77-47bfebb7fb2e",
 "ri": "2026-11-23"
 },
 "Bob Moses": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "7ce3d484-d681-437c-8d33-913261d0ad51",
 "ri": "2026-11-23"
@@ -45425,78 +46367,78 @@
 "tried": "2026-12-18"
 },
 "Bob Welch": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2012,
 "mbid": "c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
 "ri": "2026-11-23"
 },
 "Bobby Hackett": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1976,
 "mbid": "92ffa91d-bc56-4da9-947a-e5659c40f561",
 "ri": "2026-11-23"
 },
 "Bonnie Raitt": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "0f0da09c-3940-4cb5-879f-4cea28907810",
 "ri": "2026-11-23"
 },
 "Book Of Love": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "874b3a85-db6e-49f2-b8bf-747ca5c10d27"
 },
 "Boston": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "0d8b0d50-e4cf-4da4-965d-f24c58ec3268",
 "ri": "2026-11-23"
 },
 "Bratmobile": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "d6dfbc0b-d737-49df-be8e-517b85985bcb",
 "ri": "2026-11-23"
 },
 "Breakestra": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "ff031437-a78e-46f4-88a1-ab876bf0725d",
 "ri": "2026-11-23"
 },
 "Bruce Hornsby And The Range": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1991,
 "mbid": "b548040e-b631-4bdd-ab75-045293e448b7",
 "ri": "2026-11-23"
 },
 "Bruce Springsteen": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "70248960-cb53-4ea4-943a-edb18f7d336f",
 "ri": "2026-11-23"
 },
 "Buddy Guy": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "4336a134-d091-4e54-9967-c7c433db6d4e",
 "ri": "2026-11-23"
 },
 "Buena Vista Social Club": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2015,
 "mbid": "2a85ecff-41e9-4be1-aca6-c87054a4c334",
 "ri": "2026-11-23"
 },
 "Bukue One": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "7aed4d48-709a-44f3-bdb5-d3e96b89ab12",
 "ri": "2026-11-23"
 },
 "Bully": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "6d5c33ee-5357-4eee-8420-e50aec54982b",
 "ri": "2026-11-23"
@@ -45510,13 +46452,13 @@
 "ri": "2026-11-08"
 },
 "Buzzcocks": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "31e9c35b-2675-4632-8596-f9bd9286f6c8",
 "ri": "2026-11-23"
 },
 "Byland": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "c1183d3c-1a1e-43ff-8bf9-1d3778d12399",
 "ri": "2026-11-23"
@@ -45533,9 +46475,14 @@
 "ri": "2026-11-08"
 },
 "Can": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1991,
 "mbid": "13501c7d-d181-45ba-af52-5f101d8516a0"
+},
+"Caravan Palace": {
+"chk": "2026-12-31",
+"end": 0,
+"mbid": "72eabb1a-4d2c-4de6-90f2-671b2cada42b"
 },
 "Carlton Patterson & King Tubby": {
 "chk": "2026-12-24",
@@ -45543,13 +46490,13 @@
 "mbid": "30ac2055-06ae-4e50-8a3e-fd0f3e8bbd65"
 },
 "Carly Simon": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "c4df30f5-5487-4806-9189-b69c9f27532c",
 "ri": "2026-11-23"
 },
 "Carole King": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "bf6c29f5-b69f-4842-9031-37f9645d365d",
 "ri": "2026-11-23"
@@ -45564,55 +46511,55 @@
 "tried": "2026-12-15"
 },
 "Cat Stevens": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "e2345fdf-2be7-47c5-a6dd-be64353ad134",
 "ri": "2026-11-23"
 },
 "Caterina Valente": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2024,
 "mbid": "f8914fed-92f4-4aad-b087-aa29ed509452",
 "ri": "2026-11-23"
 },
 "Cecilio & Kapono": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2000,
 "mbid": "22f61f67-0ce0-498e-8809-61eabf8a0f4e",
 "ri": "2026-11-23"
 },
 "Celia Cruz": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2003,
 "mbid": "7b8e1188-9ca4-4aa5-8393-172de6fa04de",
 "ri": "2026-11-23"
 },
 "Chaka Khan": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "900e9144-019d-4043-86cb-ec0e127c39d0",
 "ri": "2026-11-23"
 },
 "Champaign": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "524ce360-117c-4911-8344-9c303e353ca0",
 "ri": "2026-11-23"
 },
 "Chappell Roan": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "56a55378-f155-48de-80a5-d80104221267",
 "ri": "2026-11-23"
 },
 "Charles Kuralt": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "ab010df8-44de-45d0-8e47-1a75d9f0902d",
 "ri": "2026-11-23"
 },
 "Charles Mingus": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1979,
 "mbid": "f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
 "ri": "2026-11-23"
@@ -45623,19 +46570,19 @@
 "mbid": "5c1fc72f-5bb3-4f87-8155-17dabca1d16b"
 },
 "Charli XCX": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
 "ri": "2026-11-23"
 },
 "Charlie Parker": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1955,
 "mbid": "c7356af9-9ea6-4a78-a55b-c73775716312",
 "ri": "2026-11-23"
 },
 "Charlotte Adigéry & Bolis Pupul": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "602d121e-b374-405d-9d06-164be173eddd",
 "with": [
@@ -45646,13 +46593,13 @@
 "tried": "2026-12-18"
 },
 "Chic": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "a4ed036b-5f18-439c-b1e1-96d205bab255",
 "ri": "2026-11-23"
 },
 "Chicago": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "3f5be744-e867-42fb-8913-5fd69e4099b5",
 "ri": "2026-11-23"
@@ -45669,7 +46616,7 @@
 "ri": "2026-11-23"
 },
 "Chris Isaak": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "479497d4-e7c2-4e78-972e-56e78fac3995",
 "ri": "2026-11-23"
@@ -45678,25 +46625,30 @@
 "tried": "2026-12-15"
 },
 "Chvrches": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "6a93afbb-257f-4166-b389-9f2a1e5c5df8",
 "ri": "2026-11-23"
 },
 "Cigarettes After Sex": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "34557d8f-ee4a-44ab-ae6e-49bb8ac604d0",
 "ri": "2026-11-23"
 },
 "Cleo Sol": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "37e87694-b263-4ff4-839f-463f78cfef54",
 "ri": "2026-11-23"
 },
+"Cocteau Twins": {
+"chk": "2026-12-31",
+"end": 1997,
+"mbid": "000fc734-b7e1-4a01-92d1-f544261b43f5"
+},
 "Coldplay": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
 "ri": "2026-11-23"
@@ -45705,79 +46657,79 @@
 "tried": "2026-12-15"
 },
 "Commodores": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "900ab237-327b-44e2-87e4-73250bbe025a",
 "ri": "2026-11-23"
 },
 "Common": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "c0a1179b-b14a-4d68-a3c1-1fdab16ed602",
 "ri": "2026-11-23"
 },
 "Coolio": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2022,
 "mbid": "cc30e630-8c75-4d78-b205-8e2edc6bdaa7",
 "ri": "2026-11-23"
 },
 "Count Basie": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1984,
 "mbid": "0dbd6300-efdc-420b-857e-895e18fad317",
 "ri": "2026-11-23"
 },
 "Count Basie Orchestra": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "885f0f99-e945-4181-9990-bff2762ef9b8",
 "ri": "2026-11-23"
 },
 "Counting Crows": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "a0327dc2-dc76-44d5-aec6-47cd2dff1469",
 "ri": "2026-11-23"
 },
 "Country Joe & The Fish": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1970,
 "mbid": "5c57506f-9967-4503-9dc0-0b9254b6697b",
 "ri": "2026-11-23"
 },
 "Cowboy Junkies": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "b52211f1-49a2-4cd2-8535-dd1ba37ea90b",
 "ri": "2026-11-23"
 },
 "Crass": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1984,
 "mbid": "c7437df4-6fac-4c89-99ae-f8640f268222",
 "ri": "2026-11-23"
 },
 "Cream": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1968,
 "mbid": "04cd0cfd-bfd1-4c36-bc38-95c35e2c045f",
 "ri": "2026-11-23"
 },
 "Creedence Clearwater Revival": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1972,
 "mbid": "109958eb-a335-4c5e-907e-597ff4c6af46",
 "ri": "2026-11-23"
 },
 "Crosby, Stills & Nash": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2016,
 "mbid": "cfafad90-b736-4c74-8ded-f3f4d7b2c792",
 "ri": "2026-11-23"
 },
 "Crosby, Stills, Nash & Young": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2015,
 "mbid": "46a782ea-4308-476b-abd1-a91b197f3037",
 "ri": "2026-11-23"
@@ -45797,61 +46749,61 @@
 ]
 },
 "Curtis Mayfield": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1999,
 "mbid": "4dca4bb2-23ba-4103-97e6-5810311db33a",
 "ri": "2026-11-23"
 },
 "Cyndi Lauper": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "7bd9e20e-74b9-446a-a2ed-a223f82a36e7",
 "ri": "2026-11-23"
 },
 "DIIV": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "b5ff61dd-0154-4e80-b46b-c733f87db602",
 "ri": "2026-11-23"
 },
 "DMX": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2021,
 "mbid": "f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8",
 "ri": "2026-11-23"
 },
 "Dada": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "0c90c74b-a53b-4740-a508-c0669b2cb74d",
 "ri": "2026-11-23"
 },
 "Dadawah": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "e92ba74d-aea3-46cb-b7b1-915852eb1e42",
 "ri": "2026-11-23"
 },
 "Daft Punk": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2021,
 "mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56",
 "ri": "2026-11-23"
 },
 "Damu The Fudgemunk": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "c0170663-daf4-4445-8ee8-64e0415d38a8",
 "ri": "2026-11-23"
 },
 "Daryl Hall & John Oates": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2024,
 "mbid": "debabff3-2559-46e5-862d-ef2a906d7010",
 "ri": "2026-11-23"
 },
 "Dave Grusin": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "7915b61a-da59-4e4e-83d3-bde7a24bd1ba",
 "ri": "2026-11-23"
@@ -45862,72 +46814,72 @@
 "ri": "2026-11-08"
 },
 "Dave Matthews Band": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "07e748f1-075e-428d-85dc-ce3be434e906",
 "ri": "2026-11-23"
 },
 "Dave McKenna Quartet Featuring Zoot Sims": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2008,
 "mbid": "a048dfa0-5ce1-40ca-bcdf-56f9d56b32ae"
 },
 "David Bowie": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2016,
 "mbid": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
 "ri": "2026-11-23"
 },
 "David Byrne": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "d4659efb-b8eb-4f03-95e9-f69ce35967a9",
 "ri": "2026-11-23"
 },
 "Dawn Richard": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "1a10b34d-293a-42f6-856c-fb44d19210f6",
 "ri": "2026-11-23"
 },
 "Dead Kennedys": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1986,
 "mbid": "37c78aeb-d196-42b5-b991-6afb4fc9bc2e",
 "ri": "2026-11-23"
 },
 "Deadmau5": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "4a00ec9d-c635-463a-8cd4-eb61725f0c60",
 "ri": "2026-11-23"
 },
 "Dean Martin": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1995,
 "mbid": "5e6c760b-42e0-4df4-a221-0269355da00a",
 "ri": "2026-11-23"
 },
 "Death Cab for Cutie": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "0039c7ae-e1a7-4a7d-9b49-0cbc716821a6",
 "ri": "2026-11-23"
 },
 "Deborah Harry": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "2e229823-0fc2-438b-aacb-5de02bd0b9b7",
 "ri": "2026-11-23"
 },
 "Deep Forest": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "67468e38-0c90-4318-b2d2-0c18b7b1e144",
 "ri": "2026-11-23"
 },
 "Deep Sea Diver": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "18a627eb-c6e8-4175-b947-9322d8deb938",
 "ri": "2026-11-23"
@@ -45936,43 +46888,43 @@
 "tried": "2026-12-15"
 },
 "Delvon Lamarr Organ Trio": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "d70f3879-b92c-4948-a430-fc25d2e3c52d",
 "ri": "2026-11-23"
 },
 "Depeche Mode": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
 "ri": "2026-11-23"
 },
 "Derek And The Dominos": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 1971,
 "mbid": "2155a81a-f0c6-417a-9b16-2f86f98bb8bc",
 "ri": "2026-11-23"
 },
 "Desmond Dekker": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 2006,
 "mbid": "8ac5bea6-3a62-4e28-9df7-03f24d4c06fc",
 "ri": "2026-11-23"
 },
 "Devo": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "d2db1078-c170-4e22-b261-14f3ad60a690",
 "ri": "2026-11-23"
 },
 "Diana Krall": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
 "ri": "2026-11-23"
 },
 "Diana Ross": {
-"chk": "2026-12-21",
+"chk": "2026-12-31",
 "end": 0,
 "mbid": "60d41417-feda-4734-bbbf-7dcc30e08a83",
 "ri": "2026-11-23"
@@ -46498,6 +47450,11 @@
 "end": 0,
 "mbid": "fd23e684-270f-4507-9cb0-a0e0d7854d16",
 "ri": "2026-11-23"
+},
+"Haute & Freddy": {
+"chk": "2026-12-31",
+"end": 0,
+"mbid": "44130072-d72e-4926-8cb7-6163189bc9b0"
 },
 "Heart": {
 "chk": "2026-12-21",
@@ -47541,6 +48498,11 @@
 "No Lovely Thing": {
 "tried": "2026-12-15"
 },
+"Noah Kahan": {
+"chk": "2026-12-31",
+"end": 0,
+"mbid": "a2a3f910-b188-43e7-81d0-f1ac2a2f3e12"
+},
 "Norah Jones": {
 "chk": "2026-12-24",
 "end": 0,
@@ -48295,6 +49257,11 @@
 "mbid": "835a6d9c-fea0-4a71-ae52-9c4da946433a",
 "ri": "2026-11-23"
 },
+"Sufjan Stevens": {
+"chk": "2026-12-31",
+"end": 0,
+"mbid": "01d3c51b-9b98-418a-8d8e-37f6fab59d8c"
+},
 "Sugar Minott": {
 "chk": "2026-12-28",
 "end": 2010,
@@ -48646,6 +49613,11 @@
 "The Kitchen Sisters": {
 "tried": "2026-12-15"
 },
+"The Last Dinner Party": {
+"chk": "2026-12-31",
+"end": 0,
+"mbid": "2f0c90b1-84d5-47f1-ad75-ad8d30f53f70"
+},
 "The Linda Lindas": {
 "chk": "2026-12-28",
 "end": 0,
@@ -48739,6 +49711,11 @@
 "end": 0,
 "mbid": "299278d3-25dd-4f30-bae4-5b571c28034d",
 "ri": "2026-11-24"
+},
+"The Power Station": {
+"chk": "2026-12-31",
+"end": 1985,
+"mbid": "9b0534f9-8582-40b9-b34b-17aed3a638f0"
 },
 "The Pretenders": {
 "chk": "2026-12-24",
@@ -49224,6 +50201,6 @@
 },
 "first_year": 2015,
 "match_version": 2,
-"updated": "2026-12-28",
+"updated": "2026-12-31",
 "version": 2
 }
